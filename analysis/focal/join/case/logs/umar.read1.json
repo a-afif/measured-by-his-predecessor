@@ -1,0 +1,19 @@
+{
+ "caliph": "umar",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 109,
+ "turns": 6,
+ "is_error": false,
+ "context": 54666,
+ "output_tokens": 11614,
+ "cache_read_input_tokens": 48998,
+ "cost_usd_at_list_price": 0.6796473000000001,
+ "models": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "permission_denials": 0,
+ "entries": 293,
+ "reply": "14 groups, 29 exchanges in them, 19 doubts."
+}

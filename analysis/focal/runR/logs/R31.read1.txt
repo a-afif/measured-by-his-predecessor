@@ -1,0 +1,29 @@
+R31 read1 | context 87651 | output 53211 | cache read 122909 | turns 6 | seconds 354 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 8, part 2 has 9. That makes 37 encounters in all: 19 in part 1 and 18 in part 2. I ran no check.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R31-02**: A man, and an unnamed "they" in two other rows, urge Umar to name a successor. I logged them as one encounter, though they may be different moments.
+- **R31-03**: The passage does not say what Umar had stated. The matter value `a measure of the caliph` is a best fit.
+- **R31-04**: I read "ajjilna" as a request to be sent out, and logged two encounters (granted, then refused). I coded the Najran people as `a petitioner`. Ali's replies are not encounters with Umar, so I left them out.
+- **R31-05**: I logged no encounter. The only objection, "do you appoint a man of Thaqif…", comes from unnamed speakers. A reader could log it.
+- **R31-06**: The passage never names the caliph. I took Umar from who Umm Kulthum is. Whether it is an encounter at all is borderline, and coding the response as `penalises or exiles` is doubtful, because he also repaid her costs.
+- **R31-07**:
+  - The tellings of Ammar's beating differ on the cause, so I logged several encounters under one occasion key.
+  - R09492 does not name the caliph.
+  - Umm Salama's words in R02526 are unclear, so I left them out.
+  - I coded Hisham, the people, Ali, Aisha and Umm Salama in R03243 as separate encounters.
+- **R31-08**: The man's ban from Madinah could be read as exile. I coded the response as `lets pass or pardons`.
+- **R31-09 and R31-17**: Uthman's pulpit speech both defends and blames. I coded it `rebukes`, the later value on list D.
+- **R31-11**: The collector threw down the keys and Uthman gave them to Zayd. I did not code this as removal, and coded the response `explains or persuades`.
+- **R31-12**:
+  - The tellings differ on who flogged first and whether removal followed, so I split them into separate encounters with one occasion key.
+  - I took al-Jarud as a Companion (as the one who brought the matter and in R31-16) and as a provincial group when speaking with his men.
+  - R00854 does not name the caliph, and I set its `fixed_penalty` to yes although its response is removal.
+- **R31-14**: The passage breaks off mid-sentence, so I coded `no response reported`.
+--- the check:
+ ~ R31-08, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R31-10, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R31-11, encounter 1: the summary has 56 words (the sheet allows 45)
+ ~ R31-12, encounter 3: fixed penalty marked, but the response is 'removes from office'
+R31 read1: OK | events 17 | with an encounter 15 | encounters 37 | quotations exact 35, near 2, not found 0 | warnings 4

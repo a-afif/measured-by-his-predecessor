@@ -1,0 +1,61 @@
+n,event_id,decision,case_id,in_reading,official,answer,row,words,response,side,report_unit,story_unit,official_unit,kind,doubt,note
+1,EV-UMA-FIS-01-E60,not a case,,,,,,,,,,,,an order or instruction,no,Abu Musa is told to set the land tax on the districts of al-Ahwaz and Istakhr as on the rest of Iraq (al-Ya'qubi).
+2,EV-UMA-FIS-01-E81,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,Abu Ubaydah refers the Syrians' offer of alms on their horses and slaves; Umar rules.
+3,EV-UMA-FIS-01-E82,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,"Sa'd refers the share of Qays ibn Makshuh, who arrived after the victory; Umar rules."
+4,EV-UMA-FIS-02-E30,not a case,,,,,,,,,,,,an order or instruction,no,"The commander reports the conquest of Makran and asks about the elephants; Umar questions the messenger about the land, forbids crossing beyond it and orders the elephants sold. A decision on expansion; no fault."
+5,EV-UMA-FIS-02-E54,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,The Christians of Banu Taghlib: al-Walid ibn Uqbah refers them and Umar rules (Sayf); in the other telling a man of theirs pleads with Umar.
+6,EV-UMA-FIS-03-E09,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,Amr refers the standing of Alexandria and three villages; Umar rules.
+7,EV-UMA-FIS-03-E32,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,"A letter to Amr on the stipends of those who gave the Pledge under the Tree, and on his own."
+8,EV-UMA-FIS-03-E38,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,Amr refers the case of a man who put out his own eye by accident; Umar rules.
+9,EV-UMA-FIS-03-E43,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,Umar answers the letters of Anas ibn al-Hulays and Abu al-Hayyaj on the standing of the people of the Sawad (Sayf).
+10,EV-UMA-FIS-04-E55,not a case,,,,,,,,,,,,an order or instruction,no,Jaz' ibn Mu'awiyah and Hurqus ibn Zuhayr are told to hold what they have taken; Jaz' is given leave to bring the land under cultivation (Sayf).
+11,EV-UMA-FIS-05-E11,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,"Sa'd refers the spoils taken by Zuhrah; Umar rules that the slayer has the spoils (Sayf). The affair of case TU3, told here without a fault."
+12,EV-UMA-FIS-05-E58,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,The valuing of camels in the spoils of Kirman is referred; Umar rules (Sayf).
+13,EV-UMA-FIS-05-E82,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,Amr refers the offer of the ruler of Alexandria about the captives; Umar rules.
+14,EV-UMA-FIS-06-E04,not a case,,,,,,,,,,,,an order or instruction,no,A letter to the commanders on who is liable to the poll tax and on the marking of the protected people.
+15,EV-UMA-FIS-06-E33,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,"The settlement with Banu Taghlib: referred by Umayr ibn Sa'd in one telling, pleaded by one of their men in another, concluded with their envoys in Sayf's."
+16,EV-UMA-LEAD-01-E08,not a case,,,,,,,,,,,,an order or instruction,no,Orders for the advance on Isfahan (Sayf).
+17,EV-UMA-LEAD-01-E36,not a case,,,,,,,,,,,,an order or instruction,no,A letter of counsel to Abu Musa.
+18,EV-UMA-LEAD-01-E38,not a case,,,,,,,,,,,,an order or instruction,no,"A letter to Abu Musa that the leader does not judge on his own knowledge, on surmise or on a doubt."
+19,EV-UMA-LEAD-01-E50,not a case,,,,,,,,,,,,an order or instruction,no,A letter to Abu Musa whose content the row does not give.
+20,EV-UMA-LEAD-02-E15,not a case,,,,,,,,,,,,an order or instruction,no,Letters on garrisoning Antioch.
+21,EV-UMA-LEAD-02-E35,not a case,,,,,R02078,ألم أقل لكم لا تجلبوا إلينا من العلوج أحدا فغلبتموني,,,,,,a collective reproach,yes,"Umar used to write to the commanders of the armies not to bring adult captives to Madinah; stabbed by the slave of al-Mughirah, he says to those present, and in one telling to al-Abbas, that he had told them not to. Al-Mughirah had asked leave for the man and been given it. A reproach to many, of none as holder of an office: left out in doubt."
+22,EV-UMA-LEAD-02-E52,not a case,,,,,,,,,,,,an appointment,no,Al-Nu'man ibn Muqarrin asks to be moved from the tax of Kaskar to the campaign; Umar writes to Sa'd to send him.
+23,EV-UMA-LEAD-02-E53,not a case,,,,,,,,,,,,an order or instruction,no,"A letter to al-Nu'man on the gathering at Nahawand, with cautions for the march."
+24,EV-UMA-LEAD-02-E54,not a case,,,,,,,,,,,,an order or instruction,no,A letter on consulting the veteran fighters and giving them no command (Sayf).
+25,EV-UMA-LEAD-03-E03,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,A letter to Ammar on the cooked grape drink brought from Syria: a ruling for his people.
+26,EV-UMA-LEAD-03-E07,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,Amr will not divide the conquered land before he writes to Umar; Umar tells him to leave it undivided.
+27,EV-UMA-LEAD-03-E23,not a case,,,,,,,,,,,,a question or consultation,no,"The custom of the Nile: Amr refuses it and writes to Umar, who answers that he did right and sends a note to be cast into the river."
+28,EV-UMA-LEAD-03-E27,not a case,,,,,R06078,فكتب إليه عمر لا تجعل بيني وبينك ماء,,,,,,a correction with no fault stated,yes,"Al-Ya'qubi's telling: the army lays out al-Jizah, Amr reports it, and Umar tells him to put no water between them and himself. The same row has Amr asking leave to raid the rest of Ifriqiyah and Umar refusing, a decision on expansion. Something the official chose is undone with no word that a fault was done: left out in doubt; the like event on Uthman's side is counted as borderline (BW3)."
+29,EV-UMA-LEAD-03-E46,not a case,,,,,,,,,,,,an order or instruction,no,"The rates taken on traders, in a letter of Umar that Anas ibn Malik shows the man he sends to Aylah."
+30,EV-UMA-LEAD-03-E64,new case,NUW1,,Hurqus ibn Zuhayr,2,R00778,وبلغ عمر أن حرقوصا نزل جبل الأهواز والناس يختلفون إليه,rebukes,firmer,R00778,R00778,Hurqus ibn Zuhayr,,no,"It reaches Umar that his commander at al-Ahwaz has settled on a height that people can reach only with hardship; he writes to him to come down to the plain and not to burden a Muslim or a protected man, with a warning. No one is named as teller (answer 2). Sayf's report. Hurqus is not among the cases of the reading's official row."
+31,EV-UMA-LEAD-04-E01,not a case,,,,,,,,,,,,an order or instruction,no,"A letter to Iyad ibn Ghanm with news of reinforcement, and his march on the Jazirah (Ibn A'tham)."
+32,EV-UMA-LEAD-04-E112,not a case,,,,,,,,,,,,an order or instruction,no,Written instructions to Shurayh on the sources of judgment.
+33,EV-UMA-LEAD-04-E114,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,Shurayh refers a child claimed by two men; Umar rules.
+34,EV-UMA-LEAD-04-E17,not a case,,,,,,,,,,,,a letter to the people,no,A letter to the provinces that Khalid was not removed out of displeasure or for a breach of trust (Sayf). The removal itself is in the reading.
+35,EV-UMA-LEAD-04-E32,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,On who is liable to the poll tax.
+36,EV-UMA-LEAD-04-E53,not a case,,,,,,,,,,,,an order or instruction,no,Qutbah ibn Qatadah reports his raiding; Umar approves and tells him to hold his place.
+37,EV-UMA-LEAD-04-E57,not a case,,,,,,,,,,,,an order or instruction,no,Counsel to Sa'd at his dispatch and the order to halt at Zarud (Sayf).
+38,EV-UMA-LEAD-04-E61,not a case,,,,,,,,,,,,an order or instruction,no,Orders to Sa'd to post a man facing the Gulf and to muster and order the army (Sayf).
+39,EV-UMA-LEAD-04-E64,not a case,,,,,,,,,,,,an order or instruction,no,A reply telling Sa'd to hold his position.
+40,EV-UMA-LEAD-04-E72,not a case,,,,,,,,,,,,an order or instruction,no,Instructions to Sa'd on leaving the families behind with a guard (Sayf).
+41,EV-UMA-LEAD-04-E76,not a case,,,,,,,,,,,,an order or instruction,no,Al-Qa'qa' is to be posted at Hulwan after Jalula (Sayf).
+42,EV-UMA-LEAD-04-E79,not a case,,,,,,,,,,,,an order or instruction,no,Sa'd reports a gathering of the enemy; Umar names the commander to send (Sayf).
+43,EV-UMA-LEAD-04-E86,not a case,,,,,,,,,,,,an order or instruction,no,Al-Qa'qa' is sent from Kufa to relieve Abu Ubaydah (Sayf).
+44,EV-UMA-LEAD-04-E97,not a case,,,,,,,,,,,,an order or instruction,no,Sa'd is told to stay at al-Mada'in and to send the Syrian troops back (Ibn A'tham).
+45,EV-UMA-LEAD-05-E04,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,His agent at al-Ta'if refers the tithe on orchard fruit; Umar rules.
+46,EV-UMA-LEAD-05-E47,not a case,,,,,,,,,,,,an order or instruction,no,Orders to the commanders in Palestine (Sayf).
+47,EV-UMA-LEAD-05-E83,not a case,,,,,,,,,,,,a ruling or sharing of wealth,no,"Urwah al-Bariqi writes that they judged the eye of a riding animal at half its price; Umar rules a quarter. A point of law, with no word that a fault was done."
+48,EV-UMA-LEAD-05-E87,not a case,,,,,,,,,,,,an order or instruction,no,"A letter to Utbah ibn Farqad on dress and hardiness, in al-Baladhuri's telling, with no fault stated. The affair of the sweetmeat is in the reading (OU137)."
+49,EV-UMA-LEAD-05-E93,not a case,,,,,,,,,,,,an appointment,no,Utbah ibn Ghazwan is sent to Basra.
+50,EV-UMA-LEAD-06-E10,not a case,,,,,,,,,,,,an order or instruction,no,"The call for help in the year of the drought to Yazid ibn Abi Sufyan and Abu Musa; both answer, and Umar takes Abu Musa's advice."
+51,EV-UMA-OFF-Arabia-01-E13,a telling of a case found outside,NU2,,Uthman ibn Abi al-As,,R09087,فلما رجع الجيش كتب إلى عمر يعلمه ذلك، فكتب إليه عمر: يا أخا ثقيف حملت دودا على عود,,,,,,,no,Row R09087 holds the same passage of al-Baladhuri as case NU2 (row R09088). The other rows are the appointment. It adds nothing in any unit.
+52,EV-UMA-OFF-Arabia-01-E23,not a case,,,,,,,,,,,,an order or instruction,no,Written instructions to Ya'la ibn Umayyah on the shares of the land of Najran.
+53,EV-UMA-OFF-Basra-01-E17,not a case,,,,,R00457,فكتب إليه عمر: اجمع للناس موضعا واحدا، ولا تفرقهم,,,,,,a correction with no fault stated,yes,Utbah ibn Ghazwan describes where he has settled; Umar writes to him to gather the people in one place and not to scatter them. The rest is his dispatch and counsel. Something the official chose is corrected with no word that a fault was done: left out in doubt; the like event on Uthman's side is counted as borderline (BW3).
+54,EV-UMA-OFF-Basra-01-E24,not a case,,,,,,,,,,,,an order or instruction,no,Utbah is told to heed al-Ahnaf; commanders are sent back to their districts (Sayf).
+55,EV-UMA-OFF-Kufa-01-E25,not a case,,,,,,,,,,,,an appointment,no,"Jarir and al-Muthanna dispute the command; Umar sets Sa'd over both. The affair of case TU2, told here without a fault."
+56,EV-UMA-OFF-Kufa-01-E41,not a case,,,,,,,,,,,,an appointment,no,The officers over the land tax of the Euphrates and the Tigris ask to be excused and are replaced (Sayf).
+57,EV-UMA-OFF-Persia-01-E07,not a case,,,,,,,,,,,,an appointment,no,Abd Allah ibn Budayl is sent to Isfahan.
+58,EV-UMA-OFF-Syria-01-E49,not a case,,,,,,,,,,,,an appointment,no,Yazid ibn Abi Sufyan is set over Syria.
+59,EV-UMA-OFF-Syria-01-E53,not a case,,,,,,,,,,,,an appointment,no,Mu'awiyah is given Yazid's post after his death.
+60,EV-UMA-OFF-genera-02-E65,not a case,,,,,,,,,,,,an appointment,no,"Umar asks Kufa, Basra and Syria each for their best man and sets them over the land tax."

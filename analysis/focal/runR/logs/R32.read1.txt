@@ -1,0 +1,24 @@
+R32 read1 | context 47677 | output 24802 | cache read 73680 | turns 6 | seconds 169 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9, and part 2 has 9.
+
+Encounters: part 1 has 13 and part 2 has 14, so 27 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R32-01:** The people who ask Uthman whether they should fight are unnamed. I logged them as `other`.
+- **R32-02:** Ubayy's answer to Umar was logged as `a measure of the caliph`, but the matter is a doubtful fit.
+- **R32-04:** Ali's words in R03158 sit in brackets and may be a narrator's gloss. I logged them as a second encounter with no response reported.
+- **R32-05:** Iyad's retention was logged as `an alleged fault of an official`. The people who raised it are unnamed.
+- **R32-06 and R32-13:** Penalties on named men (Qudama, and in R32-13 also Rabia and Ubaydullah), but the passages give no offence and no one putting anything. I logged no encounter. This is doubtful.
+- **R32-07:** Whether Amr's removal followed his refusal is read from the order of events in R08929. R05898 and R05981 tell it differently.
+- **R32-08:** The passage does not say what Umar did about the woman's complaint of lack of support. I logged Umar's words to his son as `rebukes`. Aslam's office is unclear, so he is `other`.
+- **R32-10:** Ali's stopping of Uthman was logged as `accepts and changes`, though the passage does not say outright that Uthman gave it up. Ka'b's matter is not stated, so it is `other`.
+- **R32-11:** Umar both struck Sa'id and promised not to remove him. I took the later value, `penalises or exiles`.
+- **R32-12:** The two tellings differ, so I wrote two encounters under one `occasion_key`.
+- **R32-14:** This may fall under the sheet's exclusion of dealings in the field. I treated it as a request for leave from the commanders.
+- **R32-15:** The offers by Abu Hurayra and Ibn Umar are logged as offers to act. Salit ibn Salit's report that Uthman forbade fighting is not logged, because no one's asking is told.
+- **R32-16:** I logged Humran as `an official` in both encounters, because of his post as scribe.
+- **R32-17:** The passage does not say what Aisha said, so the matter is a guess.
+- **R32-18:** I logged no encounter, because the passage does not say the matter reached Umar.
+--- the check:
+R32 read1: OK | events 18 | with an encounter 15 | encounters 25 | quotations exact 25, near 0, not found 0 | warnings 0

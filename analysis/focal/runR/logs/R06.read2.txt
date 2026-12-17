@@ -1,0 +1,27 @@
+R06 read2 | context 52715 | output 29196 | cache read 122063 | turns 7 | seconds 191 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9, part 2 has 9.
+
+Encounters: 9 in part 1 and 13 in part 2, so 22 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R06-01**: Aisha "spoke at length", but the passage does not say what she said or that it reached Uthman. I logged no encounter for her.
+- **R06-02**: The passage does not give what Khalid said. I logged it as an alleged fault of an official, with a rebuke, because Umar threatened removal in words. The passage also breaks off.
+- **R06-04**: The Ansar are placed as Companions from general knowledge. Their offer to pay is logged as a measure of the caliph, with the response "declines".
+- **R06-06 and R06-07**: R06-06 has the besiegers' demand that he step down, which I logged as a criticism of the caliph. In R06-07 Uthman retells the rebels' three demands in a speech. In R06-07 he also says he had already done some of what they asked, so I took the later response in list D, "explains or persuades".
+- **R06-08**: I logged three encounters (Abu al-Darda, Yazid, Amr). Amr's has "no response reported" because the passage breaks off. Amr's office is not stated.
+- **R06-09**: Umar shares Sad's wealth on removing him, but no fault is named. I logged no encounter.
+- **R06-10**: I placed the people of Najran as petitioners, because they are neither officials nor critics.
+- **R06-11**: Umar consulted people, but his own view was to leave the land and Bilal and others pressed against it. I logged it as an encounter.
+- **R06-12**: The two envoys who report the plot are placed as officials (envoys). The Yazid ibn Qais episode is not an encounter, because his words went to al-Qaqa.
+- **R06-13**: The penalty is Uthman's conditional order, which Al-Walid carried out. Who sent Kab to Dunbawand is unclear.
+- **R06-14**: I logged three encounters (Amir, Al-Walid, Humran). Humran is placed as an envoy-official and Marwan as "other".
+- **R06-15**: The passage begins and ends mid-talk. The speakers and Al-Walid's offence are not named, so the penalty is not marked as fixed.
+- **R06-16**: Jahjah is placed as a Companion from general knowledge.
+- **R06-17**: Ibn Masud's office is not stated. I placed him as an official and logged Umar's endorsement as "lets pass or pardons", though "explains or persuades" is possible.
+- **R06-18**: The passage opens mid-sentence. The caliph (Uthman) and who wrote the letter are read from context, so `while_caliph` is "unclear". I logged the response as "penalises or exile
+--- the check:
+ ~ R06-04, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R06-07, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R06-11, encounter 1: the summary has 49 words (the sheet allows 45)
+R06 read2: OK | events 18 | with an encounter 15 | encounters 22 | quotations exact 22, near 0, not found 0 | warnings 3

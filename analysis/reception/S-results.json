@@ -1,0 +1,658 @@
+{
+ "n_units": 902,
+ "n_reports": 902,
+ "about": {
+  "neither": 469,
+  "Uthman": 147,
+  "Umar": 281,
+  "both": 5
+ },
+ "Uthman": {
+  "Sayf": {
+   "crit_left_weak": [
+    12,
+    14
+   ],
+   "fav_left_weak": [
+    36,
+    40
+   ],
+   "fisher_p": 0.6433169494212779,
+   "crit_weak_part": [
+    12,
+    14
+   ],
+   "fav_weak_part": [
+    37,
+    40
+   ],
+   "crit_upheld": [
+    1,
+    13
+   ],
+   "fav_upheld": [
+    4,
+    40
+   ],
+   "crit_rejected": [
+    0,
+    14
+   ],
+   "fav_rejected": [
+    4,
+    40
+   ],
+   "p_part": 0.5954289472602458,
+   "p_upheld": 1.0,
+   "p_rejected": 0.5626258889299957
+  },
+  "al-Waqidi": {
+   "crit_left_weak": [
+    20,
+    20
+   ],
+   "fav_left_weak": [
+    4,
+    4
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    20,
+    20
+   ],
+   "fav_weak_part": [
+    4,
+    4
+   ],
+   "crit_upheld": [
+    0,
+    20
+   ],
+   "fav_upheld": [
+    0,
+    4
+   ],
+   "crit_rejected": [
+    3,
+    20
+   ],
+   "fav_rejected": [
+    0,
+    4
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "Ibn al-Kalbi": {
+   "crit_left_weak": [
+    1,
+    1
+   ],
+   "fav_left_weak": [
+    0,
+    0
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    1,
+    1
+   ],
+   "fav_weak_part": [
+    0,
+    0
+   ],
+   "crit_upheld": [
+    0,
+    1
+   ],
+   "fav_upheld": [
+    0,
+    0
+   ],
+   "crit_rejected": [
+    1,
+    1
+   ],
+   "fav_rejected": [
+    0,
+    0
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "al-Mada'ini": {
+   "crit_left_weak": [
+    2,
+    2
+   ],
+   "fav_left_weak": [
+    1,
+    1
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    2,
+    2
+   ],
+   "fav_weak_part": [
+    1,
+    1
+   ],
+   "crit_upheld": [
+    0,
+    2
+   ],
+   "fav_upheld": [
+    0,
+    1
+   ],
+   "crit_rejected": [
+    0,
+    2
+   ],
+   "fav_rejected": [
+    0,
+    1
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "Ibn Ishaq": {
+   "crit_left_weak": [
+    2,
+    2
+   ],
+   "fav_left_weak": [
+    0,
+    0
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    2,
+    2
+   ],
+   "fav_weak_part": [
+    0,
+    0
+   ],
+   "crit_upheld": [
+    0,
+    2
+   ],
+   "fav_upheld": [
+    0,
+    0
+   ],
+   "crit_rejected": [
+    2,
+    2
+   ],
+   "fav_rejected": [
+    0,
+    0
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "other named": {
+   "crit_left_weak": [
+    13,
+    14
+   ],
+   "fav_left_weak": [
+    4,
+    4
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    12,
+    14
+   ],
+   "fav_weak_part": [
+    3,
+    4
+   ],
+   "crit_upheld": [
+    0,
+    13
+   ],
+   "fav_upheld": [
+    0,
+    4
+   ],
+   "crit_rejected": [
+    4,
+    14
+   ],
+   "fav_rejected": [
+    0,
+    4
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 0.5241830065359477
+  },
+  "no chain": {
+   "crit_left_weak": [
+    0,
+    0
+   ],
+   "fav_left_weak": [
+    1,
+    1
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    0,
+    0
+   ],
+   "fav_weak_part": [
+    1,
+    1
+   ],
+   "crit_upheld": [
+    0,
+    0
+   ],
+   "fav_upheld": [
+    0,
+    1
+   ],
+   "crit_rejected": [
+    0,
+    0
+   ],
+   "fav_rejected": [
+    0,
+    1
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "ALL": {
+   "crit_left_weak": [
+    50,
+    53
+   ],
+   "fav_left_weak": [
+    46,
+    50
+   ],
+   "fisher_p": 0.7103303564266946,
+   "crit_weak_part": [
+    49,
+    53
+   ],
+   "fav_weak_part": [
+    46,
+    50
+   ],
+   "crit_upheld": [
+    1,
+    51
+   ],
+   "fav_upheld": [
+    4,
+    50
+   ],
+   "crit_rejected": [
+    10,
+    53
+   ],
+   "fav_rejected": [
+    4,
+    50
+   ],
+   "p_part": 0.9999999999999999,
+   "p_upheld": 0.2046885100881222,
+   "p_rejected": 0.15151507335550485
+  }
+ },
+ "Umar": {
+  "Sayf": {
+   "crit_left_weak": [
+    11,
+    11
+   ],
+   "fav_left_weak": [
+    59,
+    66
+   ],
+   "fisher_p": 0.5843966309597879,
+   "crit_weak_part": [
+    10,
+    11
+   ],
+   "fav_weak_part": [
+    56,
+    69
+   ],
+   "crit_upheld": [
+    0,
+    11
+   ],
+   "fav_upheld": [
+    7,
+    66
+   ],
+   "crit_rejected": [
+    0,
+    11
+   ],
+   "fav_rejected": [
+    4,
+    69
+   ],
+   "p_part": 0.6785274121031631,
+   "p_upheld": 0.5843966309597878,
+   "p_rejected": 1.0
+  },
+  "al-Waqidi": {
+   "crit_left_weak": [
+    0,
+    0
+   ],
+   "fav_left_weak": [
+    11,
+    11
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    0,
+    0
+   ],
+   "fav_weak_part": [
+    10,
+    11
+   ],
+   "crit_upheld": [
+    0,
+    0
+   ],
+   "fav_upheld": [
+    0,
+    11
+   ],
+   "crit_rejected": [
+    0,
+    0
+   ],
+   "fav_rejected": [
+    0,
+    11
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "Ibn al-Kalbi": {
+   "crit_left_weak": [
+    0,
+    0
+   ],
+   "fav_left_weak": [
+    1,
+    1
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    0,
+    0
+   ],
+   "fav_weak_part": [
+    1,
+    1
+   ],
+   "crit_upheld": [
+    0,
+    0
+   ],
+   "fav_upheld": [
+    0,
+    1
+   ],
+   "crit_rejected": [
+    0,
+    0
+   ],
+   "fav_rejected": [
+    0,
+    1
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "al-Mada'ini": {
+   "crit_left_weak": [
+    1,
+    1
+   ],
+   "fav_left_weak": [
+    16,
+    17
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    1,
+    1
+   ],
+   "fav_weak_part": [
+    15,
+    18
+   ],
+   "crit_upheld": [
+    0,
+    1
+   ],
+   "fav_upheld": [
+    1,
+    17
+   ],
+   "crit_rejected": [
+    0,
+    1
+   ],
+   "fav_rejected": [
+    0,
+    18
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "Ibn Ishaq": {
+   "crit_left_weak": [
+    2,
+    2
+   ],
+   "fav_left_weak": [
+    5,
+    6
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    2,
+    2
+   ],
+   "fav_weak_part": [
+    3,
+    6
+   ],
+   "crit_upheld": [
+    0,
+    2
+   ],
+   "fav_upheld": [
+    1,
+    6
+   ],
+   "crit_rejected": [
+    1,
+    2
+   ],
+   "fav_rejected": [
+    1,
+    6
+   ],
+   "p_part": 0.4642857142857143,
+   "p_upheld": 1.0,
+   "p_rejected": 0.46428571428571425
+  },
+  "other named": {
+   "crit_left_weak": [
+    2,
+    2
+   ],
+   "fav_left_weak": [
+    29,
+    39
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    2,
+    2
+   ],
+   "fav_weak_part": [
+    27,
+    41
+   ],
+   "crit_upheld": [
+    0,
+    2
+   ],
+   "fav_upheld": [
+    4,
+    33
+   ],
+   "crit_rejected": [
+    1,
+    2
+   ],
+   "fav_rejected": [
+    1,
+    41
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 0.09191583610188261
+  },
+  "no chain": {
+   "crit_left_weak": [
+    0,
+    0
+   ],
+   "fav_left_weak": [
+    3,
+    3
+   ],
+   "fisher_p": 1.0,
+   "crit_weak_part": [
+    0,
+    0
+   ],
+   "fav_weak_part": [
+    3,
+    5
+   ],
+   "crit_upheld": [
+    0,
+    0
+   ],
+   "fav_upheld": [
+    0,
+    3
+   ],
+   "crit_rejected": [
+    0,
+    0
+   ],
+   "fav_rejected": [
+    0,
+    5
+   ],
+   "p_part": 1.0,
+   "p_upheld": 1.0,
+   "p_rejected": 1.0
+  },
+  "ALL": {
+   "crit_left_weak": [
+    16,
+    16
+   ],
+   "fav_left_weak": [
+    124,
+    143
+   ],
+   "fisher_p": 0.22072706244141807,
+   "crit_weak_part": [
+    15,
+    16
+   ],
+   "fav_weak_part": [
+    115,
+    151
+   ],
+   "crit_upheld": [
+    0,
+    16
+   ],
+   "fav_upheld": [
+    13,
+    137
+   ],
+   "crit_rejected": [
+    2,
+    16
+   ],
+   "fav_rejected": [
+    6,
+    151
+   ],
+   "p_part": 0.20062871561905254,
+   "p_upheld": 0.36296490137057547,
+   "p_rejected": 0.171442871974221
+  }
+ },
+ "S3": {
+  "Umar / weak transmitter placed sound / neutral": 22,
+  "Umar / weak transmitter placed sound / favourable": 14,
+  "Umar / weak transmitter placed sound / critical": 1,
+  "Umar / named chain left weak / neutral": 8,
+  "Uthman / weak transmitter placed sound / neutral": 4,
+  "Uthman / weak transmitter placed sound / critical": 2,
+  "Uthman / weak transmitter placed sound / favourable": 3,
+  "Umar / named chain left weak / favourable": 25,
+  "Umar / named chain left weak / critical": 2,
+  "Uthman / named chain left weak / neutral": 10,
+  "Uthman / named chain left weak / critical": 12,
+  "Uthman / named chain left weak / favourable": 3
+ },
+ "agreement": {
+  "about": [
+   0.9365079365079365,
+   0.8976234003656307,
+   126
+  ],
+  "direction": [
+   0.9047619047619048,
+   0.856423891368341,
+   126
+  ],
+  "about+direction": [
+   0.9047619047619048,
+   0.8634393063583815,
+   126
+  ],
+  "direction where about agrees": [
+   0.9333333333333333,
+   0.894829097283085,
+   60
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+R19 read1 | context 75626 | output 43023 | cache read 111319 | turns 6 | seconds 291 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Part 1 has 9 lines and 14 encounters. Part 2 has 9 lines and 12 encounters. That makes 26 encounters in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R19-02:** I logged no encounter, because Umar only gives a general speech. It could be read as an encounter with unnamed officials.
+- **R19-03:**
+  - The accused brother is unnamed, and the passage does not say he held an office. I coded him as `other` and the matter as `other`.
+  - The four witnesses are coded as `other`.
+  - The witnesses' treatment is told two ways: threatened in R03196, struck in R03197. I logged both as separate encounters with one `occasion_key`.
+- **R19-04:** I logged Marqush's case as an encounter, since she is brought before Umar for her own offence. It could also be read as a question of law put to others.
+- **R19-05:** I logged no encounter. The speaker after Umar's charge to Hunayy is unclear in R01997 and R08529.
+- **R19-06:** The line given to Umar ibn al-Khattab has an unclear speaker and time, so I did not log it. I split the group reported by Uthman from the Companions who urged him to kill them.
+- **R19-07, R19-09, R19-14:** I did not log the killing-scene intruders. Muhammad ibn Abi Bakr seizing Uthman's beard is logged and coded `rebukes` for consistency. R19-09 also merges R03412 and R01483 into one encounter with the Egyptians.
+- **R19-09:** R03300 and R09503 tell Ali's confrontation with Uthman differently, so I logged them as separate encounters. R03300 is the group asking for Marwan, coded `a request` and `declines`. R09503 is Ali alone, coded `a criticism of the caliph himself` and `explains or persuades`.
+- **R19-11:** I split the three-day pledge from the Egyptians' later letter question, which has no reported answer.
+- **R19-12:** The reason for "stretch out your hand" is not told. I coded `lets pass or pardons` from the narrator's "he was satisfied".
+- **R19-13:** R09169 tells Sa'd's removal with no complaint, so I left it out of `rows`.
+- **R19-14:** The demand for Marwan could also be read as a complaint against an official.
+- **R19-15:** Umar's treatment of Ayad ibn Ghanm is not on the response list. I coded it `rebukes`. R06350 does not tell his return to office, and R01085 does.
+- **R19-16:** Uthman's reply to Talha is a threat to cut the man's stipend. I coded it `declines`, and the pronoun in that threat is ambiguous.
+- **R19-17:** The dihqans' statement passed on by Uthman ibn Hunayf is coded `a request`, and Umar's
+--- the check:
+ ~ R19-08, encounter 1: the summary has 52 words (the sheet allows 45)
+ ~ R19-09, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R19-15, encounter 1: the summary has 48 words (the sheet allows 45)
+R19 read1: OK | events 18 | with an encounter 15 | encounters 26 | quotations exact 26, near 0, not found 0 | warnings 3

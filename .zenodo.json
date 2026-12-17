@@ -1,0 +1,35 @@
+{
+  "title": "Measured by His Predecessor: census of early reports, readings, decision files and code",
+  "upload_type": "dataset",
+  "description": "<p>The data, method documents and code behind the article <em>Measured by His Predecessor: Leading, Succession and Reputation under Umar ibn al-Khattab and Uthman ibn Affan</em> (Afif and Afif, manuscript, Islamic University of Madinah, 2026).</p><p>The article compares how the early Arabic tradition tells the leading of two Rightly Guided Caliphs, Umar ibn al-Khattab and Uthman ibn Affan, may God be pleased with them, and keeps what the tradition tells apart from what is established by reports graded sound.</p><p>This record holds: a census of 9,648 reports on the two reigns in early Arabic works, grouped into 3,188 events; the automated readings of those reports in Arabic, with their coding sheets and the rules fixed before each reading; a reading of two modern collections of sound reports (1,485 reports, 515 occasions); the two authors' own coding of 145 cases and their reading of 59 matters of oversight; the decision files; the logs of every text quoted; and the Python code that selected, joined, counted and tested the data and drew the figures.</p><p>Not in this record: the printed works and their scans (under copyright), the Arabic corpus itself (OpenITI, https://doi.org/10.5281/zenodo.3082463) and the text of the article. The readings were made by large language models working on frozen coding sheets; README.md says how the readings were made and how to read the data with care.</p><p>Licences: data and documents under CC BY-NC-SA 4.0; the program code in method/scripts under the MIT License; material of others stays under its own terms (see LICENSE.md).</p>",
+  "creators": [
+    {
+      "name": "Afif, Abdulrahman Mohsen",
+      "affiliation": "Islamic University of Madinah"
+    },
+    {
+      "name": "Afif, Abdulrahim Mohsen",
+      "affiliation": "Islamic University of Madinah"
+    }
+  ],
+  "keywords": [
+    "Rightly Guided Caliphs",
+    "Umar ibn al-Khattab",
+    "Uthman ibn Affan",
+    "leadership succession",
+    "oversight",
+    "hadith criticism",
+    "early Islamic history",
+    "content analysis"
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.3082463",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}

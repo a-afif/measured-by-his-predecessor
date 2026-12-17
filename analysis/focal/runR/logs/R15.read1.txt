@@ -1,0 +1,34 @@
+R15 read1 | context 72209 | output 37834 | cache read 107595 | turns 6 | seconds 257 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 8, part 2 has 9.
+
+Encounters: part 1 has 15 and part 2 has 20, so 35 in all.
+
+The sheet did not foresee these cases, or I could not place them with confidence:
+- **R15-02:** Umar's remark on a bedouin deputy over the townsmen is told in two ways. R00468 and R06027 read as a rebuke, and R09022 as a hearing that ends with him letting it pass. I wrote two encounters with one `occasion_key`. In R09021 it is not clear who speaks the remark.
+- **R15-03:** The man's demand ("I ask the Book of God") is not spelled out. I coded it `a request`, with Uthman's reply as `rebukes`. His person kind is `other`.
+- **R15-04:** Jabala ibn Amr and Jahjah al-Ghifari are not shown as Companions in the passages, so both are `other`. R03238 does not tell Uthman's answer to Jabala.
+- **R15-05:** I logged al-Hurmuzan, a captive, as a person whose conduct is taken up (`other`, `lets pass or pardons`). I also logged Umar's threat to Anas as a second encounter.
+- **R15-06:** The crowd at Mina is the one who brought the woman. The quotation stops short because a footnote number follows it.
+- **R15-07:** Uthman's order to Abu Dharr to stop is coded `rebukes`. This is a judgement call. Marwan's office is not shown, so he is `other`.
+- **R15-08:** Uthman's only words to Muhammad ibn Abi Bakr ask him to let go of his beard. I coded that `no response reported`.
+- **R15-09:** R02081 has Umar order Abu Lulu to pay with no reason given, so I coded it `declines` and gave it its own encounter. Four encounters are judgement calls:
+  - Abd al-Rahman refuses the succession and Umar turns to the six (`accepts and changes`).
+  - Hafsa asks to enter (`rebukes`, because he then tells her not to weep).
+  - Kab al-Ahbar tells him to make his will (`no response reported`).
+  - The people tell him to name a successor (`explains or persuades`).
+- **R15-11:** The rows call the man a Jew (R06508, R06796) or a Christian (R08655). I added Muadh's plea as a separate request. Awf's response is coded `lets pass or pardons` because nothing was done against him.
+- **R15-12:** The passage does not say what Ali said to Uthman. I coded his intercession as `a request` that Uthman granted.
+- **R15-16:** The passage opens mid-poem and does not name the poet. I read that he held office from the removal.
+
+R15-14 and R15-17 have no encounter.
+--- the check:
+ ~ R15-01, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R15-04, encounter 3: the summary has 47 words (the sheet allows 45)
+ ~ R15-06, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R15-08, encounter 1: the summary has 51 words (the sheet allows 45)
+ ~ R15-09, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R15-09, encounter 8: the summary has 48 words (the sheet allows 45)
+ ~ R15-10, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R15-15, encounter 1: the summary has 48 words (the sheet allows 45)
+R15 read1: OK | events 17 | with an encounter 15 | encounters 32 | quotations exact 31, near 1, not found 0 | warnings 8

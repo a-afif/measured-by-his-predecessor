@@ -1,0 +1,41 @@
+{
+ "batch": "U16",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 172,
+ "turns": 27,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 75860,
+ "cache_read_input_tokens": 219523,
+ "output_tokens": 25435,
+ "context": 75872,
+ "cost_usd_at_list_price": 0.5799579000000001,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 22,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 25435,
+   "cacheReadInputTokens": 219523,
+   "cacheCreationInputTokens": 75860,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 20,
+ "images": 21,
+ "parts_written": [
+  "U16.p1.jsonl",
+  "U16.p2.jsonl",
+  "U16.p3.jsonl"
+ ],
+ "reply": "I wrote all three part files, so the batch is finished.\n\n**Lines written**\n- Part 1: 19 lines (reports 921–939), of which 7 are acts of leading: 924, 925, 927, 928, 931, 936, 937.\n- Part 2: 26 lines (reports 940–965), of which 8 are acts of leading: 941, 944, 945, 946, 947, 948, 949, 950.\n- Part 3: 1 line (report 966), which is an act of leading.\n\n**Footnote words I could not read with confidence**\n- Digits in report numbers and page references in the footnotes were copied as printed. I am less sure of these two: 948 (ابن أبي شيبة 6/471-33017) and 937 (عبد الرزاق 7/352-13449).\n- The 941 verdict is printed as `رجاله ثقات «وإسناده صحيح»`, with the quotation marks around only the second part. I copied it as printed.\n\n**What the sheet did not foresee**\n- Several judgement calls were made under the doubt rule, and the `cautions` field flags them:\n  - 925 (Abu Musa asked for proof of his hadith), 931 (the boy's mushaf reading) and 924 (the stoning address) are borderline between an act of leading and a point of law or reading.\n  - 927 is read as a request even though the report does not say Sirin came to Umar.\n  - 937 is read as \"accepts and changes\" only from \"Umar was at ease with my view\".\n- Reports 945–946 and 949 are Umar's statements of how fay is shared, with no occasion shown, so I took them as `giving or withholding` with `while_caliph` \"unclear\". Reports 947–949 look like one happening and share an occasion key.\n- Report 966 names no objectors (\"some of the Badr elders\"), so I recorded them as Companions.\n- The top of printed page 357 continues a report that began before this batch, so I did not log it.\n- Page 361 has an unnumbered cross-reference to Umar's words to the Prophet about the hijab. It is not an act of leading, so I did not log it.\n- Printed pages 374 and 376 are blank or carry only a mark. Page 375 carries only the title of chapter 17. The tail page (377) opens with report 967, which I did not log."
+}

@@ -1,0 +1,44 @@
+{
+ "batch": "R12",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 157,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 54322,
+ "cache_read_input_tokens": 90091,
+ "output_tokens": 21789,
+ "context": 54330,
+ "cost_usd_at_list_price": 0.44438479999999997,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1732,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 21789,
+   "cacheReadInputTokens": 90091,
+   "cacheCreationInputTokens": 54322,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 10,
+ "parts": 2,
+ "characters": 64593,
+ "parts_written": [
+  "R12.part1.jsonl",
+  "R12.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 1 line, and part 2 has 9 lines.\n\nEncounters: 18 in all. Part 1 has 6, and part 2 has 12.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R12-01:**\n  - R09531 has Uthman call Muhammad a liar, so it is logged as a separate `rebukes` encounter. It shares an `occasion_key` with the main telling, which is logged as `explains or persuades`.\n  - R03002 breaks off and R02968 has short unnamed entrants. I did not log either.\n  - I coded the Marwan demand in R09353 as `a request`.\n  - I put Muhammad ibn Abi Bakr and the intruders under `a critic from the provinces`.\n  - I put Naila under `other` for her offer to remove her veil, which I coded as `a measure of the caliph`.\n- **R12-02:** R06950 names only \"a man of Thaqif\". I merged it with the Sufyan passages.\n- **R12-03:**\n  - The striking of Ammar has no named subject, so I read it as Uthman.\n  - Aisha's encounter has no response reported.\n  - I merged Amr's two tellings and coded the response as `rebukes`.\n- **R12-04:** The kind of the group is uncertain. I took it from the spokesman and from R01682.\n- **R12-05:**\n  - Ammar's response is coded as `no response reported`, because Uthman only summons him.\n  - I logged a second encounter with Ibn Abi Sarh, for his request to punish Ammar. I coded Uthman's answer as `rebukes`, and that code is uncertain.\n- **R12-06:** I logged only R02334. The other three rows do not show his words reaching Uthman.\n- **R12-07:**\n  - The matter is uncertain. Ali questions Uthman about the letter, and the Companions ask for Marwan. I coded one encounter as `a request` with the response `declines`.\n  - Marwan's office is not stated.\n- **R12-08:** I merged R06908 with R06586, though it may tell a second man. I put the bedouin under `other`.\n- **R12-09:** The speaker is unnamed.\n- **R12-10:**\n  - I took Zumayl as the person, with the men of Abd as `brought_by`.\n  - I did not log a separate encounter for Manzur ibn Sayyar, whom Ibn Darra first names."
+}

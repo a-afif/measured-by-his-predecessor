@@ -1,0 +1,24 @@
+R28 read1 | context 51633 | output 24686 | cache read 82383 | turns 6 | seconds 169 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9, part 2 has 9.
+Encounters: part 1 has 17, part 2 has 10, so 27 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R28-01:** Muawiya speaks to the Companions, not to Uthman, so I did not log him.
+- **R28-02:** I did not log Abd al-Rahman's refusal of Umar's offer, or Ali's remark in R03990. I am unsure of the matter code for Kab al-Ahbar and for Ibn Umar.
+- **R28-05:** Talha's words are only an answer to Uthman's questions, so the matter code is uncertain.
+- **R28-06:** I did not log Ibn Salam, who speaks to the crowd and not to Uthman. The person kind for the three men who entered is a judgement.
+- **R28-07:** It is unclear whether the demand for Marwan was spoken to Uthman. It could also be read as a complaint about Marwan.
+- **R28-08:** I logged Umar's wife as a second encounter under the rule that he takes up a person's conduct himself. Its codes are uncertain.
+- **R28-12:** The codes for Abu al-Darda (kind, matter, response) are uncertain. Umar does not fault him, and the passage shows only agreement and weeping.
+- **R28-17:** The tellings differ: R08434 has Uthman call Sasaa a liar, and R08446 does not. R02466 may be a separate occasion. What Sasaa said is not told, so the matter code is uncertain.
+- **R28-09, R28-11, R28-14, R28-15, R28-18:** I logged no encounter in these.
+--- the check:
+ ~ R28-01, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R28-02, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R28-02, encounter 2: the summary has 46 words (the sheet allows 45)
+ ~ R28-10, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R28-12, encounter 3: the summary has 48 words (the sheet allows 45)
+ ~ R28-13, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R28-13, encounter 2: the summary has 47 words (the sheet allows 45)
+R28 read1: OK | events 18 | with an encounter 13 | encounters 27 | quotations exact 27, near 0, not found 0 | warnings 7

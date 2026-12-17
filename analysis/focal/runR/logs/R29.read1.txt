@@ -1,0 +1,27 @@
+R29 read1 | context 64775 | output 35687 | cache read 97778 | turns 6 | seconds 246 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9.
+
+Encounters: part 1 has 15 (R29-01: 1, R29-02: 1, R29-03: 2, R29-04: 2, R29-05: 1, R29-06: 1, R29-07: 2, R29-08: 1, R29-09: 3). Part 2 has 10 (R29-10 to R29-17: 1 each, R29-18: 2). That makes 25 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R29-04:** Forty lashes are ordered, but the passage doesn't name the offence, so I set `fixed_penalty` to `no`. Ubaydallah ibn Adi is coded as `other`, and al-Walid as `an official`, which comes from outside knowledge.
+- **R29-06:** It is doubtful whether Sharhabil's question about his removal is an objection or only a query. I logged it as an encounter.
+- **R29-07:** The pelting of Uthman is logged as an encounter with `no response reported`, because it was done before him. His freedmen's beating of the speakers is not coded as his response.
+- **R29-09:** Ibn Maslama's refusal to turn the Egyptians back a second time is not logged. I merged R08710 and R03283 into the first encounter, although they tell only the sending of envoys.
+- **R29-10:** The passage begins in mid-sentence. Umar strikes Said, then keeps him in office, and I took the later value, `penalises or exiles`.
+- **R29-11:** The passage doesn't name the father of Ibn Abbas. I coded `declines` because Uthman first agrees and then draws back.
+- **R29-12:** I coded the owners of the dog as `a petitioner` under `brought_by_kind`.
+- **R29-13:** The sheet has no clear case for this. I coded the claimant as `a petitioner` with the matter `other`, and the response as `accepts and changes`.
+- **R29-16:** Barring access to the well is coded as `penalises or exiles`.
+- **R29-17:** Uthman's prayer that the man die of thirst is coded as `rebukes`.
+- **R29-18:** Amr's remarks to Uthman about the governor of Egypt are logged as an official accused with Uthman defending him. This is a doubtful placing.
+--- the check:
+ ~ R29-07, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R29-08, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R29-10, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R29-11, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R29-14, encounter 1: the summary has 53 words (the sheet allows 45)
+ ~ R29-17, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R29-18, encounter 2: the summary has 47 words (the sheet allows 45)
+R29 read1: OK | events 18 | with an encounter 18 | encounters 24 | quotations exact 24, near 0, not found 0 | warnings 7

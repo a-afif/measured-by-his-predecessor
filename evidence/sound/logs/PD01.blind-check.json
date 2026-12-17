@@ -1,0 +1,40 @@
+{
+ "batch": "PD01",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 355,
+ "turns": 27,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 10,
+ "cache_creation_input_tokens": 106906,
+ "cache_read_input_tokens": 170318,
+ "output_tokens": 53226,
+ "context": 106916,
+ "cost_usd_at_list_price": 0.9771221,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1748,
+   "outputTokens": 23,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 53226,
+   "cacheReadInputTokens": 170318,
+   "cacheCreationInputTokens": 106906,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 20,
+ "images": 22,
+ "parts_written": [
+  "PD01.p1.jsonl",
+  "PD01.p2.jsonl"
+ ],
+ "reply": "Both files are written, with no checks run.\n\n**Lines written**\n- Part 1 (`PD01.p1.jsonl`, reports 108–138): 31 lines, 18 of them acts of leading. The other 13 are 12 short lines plus a full line for 137, which is an objection made away from the caliph.\n- Part 2 (`PD01.p2.jsonl`, reports 432–454): 23 lines, 9 of them acts of leading. Of the other 14, 434 and 435 are full comparison lines that also record an objection, 440, 441, 442, 446 and 447 are full lines for objections made away from the caliph, and 7 are short lines.\n\n**Footnote text I could not read with confidence**\n- 451: the Ibn Abi Shayba number string, written as `37376-37691`.\n- 440: the word `تحسر` in the quote, copied as it looks.\n- 450: at the foot of p.311 the footnote ends with a reference to note (471). The next page begins with a sentence about Umar's Rabadha himā and Ibn Hajar. I did not copy it as a verdict on 450.\n- 435: the end of the footnote, on p.306, is a fragment. The verdict I copied is `الأثر «صحيح»`.\n\n**Not foreseen by the sheet, or doubtful**\n- 432 prints `أخره` for `أخرجه`. I copied it as printed.\n- 442: the Haythami verdict on p.309 is on a different report of Hudhayfa and Abu Mas'ud, so I left it out.\n- 439+: the unnumbered passage on p.307, where Ibn Sa'd tells of Uthman removing al-Walid and appointing Sa'id and the Kufans then turning Sa'id out. I did not log it, because Uthman's act is only the setting. Say if you want it logged.\n- Doubtful act calls:\n  - 110 is a hadith narrated from the pulpit, taken as `instructing`.\n  - 115, 122 and 123 are not logged as acts.\n  - 137 is Ka'b's wish about the mosque, kept as an objection made away from the caliph.\n  - 449 is read as `consulting`, with Ali narrating and Uthman asking.\n- 432 and 433 are about Umar, so `caliph` is `Umar` on them. 434 and 435 are comparisons, with `caliph` `Uthman`.\n- 129: nothing on the page shows when Ali sent the document, so `while_caliph` is `unclear`.\n- 130: the report is entered as a refusal (`declines`)."
+}

@@ -1,0 +1,41 @@
+{
+ "batch": "U13",
+ "reading": "read2",
+ "date": "2026-11-29",
+ "seconds": 418,
+ "turns": 31,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 120883,
+ "cache_read_input_tokens": 299118,
+ "output_tokens": 64382,
+ "context": 120895,
+ "cost_usd_at_list_price": 1.1574773999999999,
+ "models": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 64382,
+   "cacheReadInputTokens": 299118,
+   "cacheCreationInputTokens": 120883,
+   "contextWindow": 1000000
+  },
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 18,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 24,
+ "images": 25,
+ "parts_written": [
+  "U13.p1.jsonl",
+  "U13.p2.jsonl",
+  "U13.p3.jsonl"
+ ],
+ "reply": "All three part files are written.\n\n| Part | Lines written | Acts of leading |\n|---|---|---|\n| 1 | 17 (reports 398–413, plus a second 404) | 9 |\n| 2 | 20 (reports 414–433) | 17 |\n| 3 | 31 (reports 434–464) | 20 |\n\n**Pages with nothing to log:** printed pages 164 to 166 and 174 to 176 are blank, title or chapter-heading pages. The tail page (printed 185) is a chapter-title page, so nothing from it was logged.\n\n**Not read with confidence:**\n- Report 442: the volume and page of the Abd al-Razzaq reference, `(4/ 784)`. It could be 384.\n- Report 450: the repeated page numbers in `الطبقات (3/ 323، 324)`.\n- Report 418: whether the footnote reads `رجاله ثقات وإسناده صحيح` with the conjunction.\n- Report 421: the footnote reads `…إسناده صحيح الدارقطني (3/ 62)`, with no verb before the name.\n- Report 414: the footnote has a bare `«صحيح»` after the Ibn Abi Shayba chain. I kept it as a second verdict.\n\n**Not foreseen by the sheet:**\n- **Second 404:** the page prints a second report as `404 (ز)`, so I used `404 (ز)` as its `report_no`.\n- **Same-number footnotes:** reports 463 and 464 both carry the mark (5), with two footnotes both numbered (5). I assigned them in order and noted it in 464's `cautions`.\n- **Editor's notes:** pages 163 and 182 carry long editorial additions (an \"إفادة\" note, and a note on bran in the footnote that runs on from 453). I did not log them.\n- **Ellipsis in `grading_text`:** for 404 (ز) the verdict sentence is separated from `قلت` by a long passage about narrators, so I used `قلت: ... فالأثر «حسن إن شاء الله»`.\n- **Ibn Kathir's verdict (403):** the footnote gives the verdict `وقال: إسناده صحيح` without naming the judge in that clause. It is the quoted Ibn Kathir.\n- **Companions not stated:** the pages never say that Shaybah (401), Ubayd Allah (421) or Ubada (438) were Companions, so I wrote \"not stated to be a Companion\". For the same reason `person_kind` is `other` in 401 and 438.\n- **Unnamed man in 407:** the body gives no name for the man who sold wine. The footnote names Samura, but the page does not call him an official, so I used `other`.\n- **Doubtful calls:** I chose an act where the report is a private-law ruling given as a public address or prohibition (418, 420, 425, 431, 458). Each is marked in its `cautions`."
+}

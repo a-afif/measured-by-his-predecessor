@@ -1,0 +1,334 @@
+{
+ "caliph": "uthman",
+ "reading": "read2",
+ "groups": [
+  {
+   "person": "al-Walid ibn Uqba",
+   "group": [
+    "OT069",
+    "OT087",
+    "OT122",
+    "OT134",
+    "OT186",
+    "OT196",
+    "OT232",
+    "OT233",
+    "OT246",
+    "OT290",
+    "OT316"
+   ],
+   "why": "Testimony that he drank wine, summons, flogging and removal from Kufa."
+  },
+  {
+   "person": "the Kufan witnesses against al-Walid",
+   "group": [
+    "OT197",
+    "OT198",
+    "OT234"
+   ],
+   "why": "Witnesses bring testimony of drinking; Uthman threatens, drives off, strikes them."
+  },
+  {
+   "person": "Abu Dharr",
+   "group": [
+    "OT028",
+    "OT254"
+   ],
+   "why": "Report of his words about earlier caliphs; sent away to Syria."
+  },
+  {
+   "person": "Abd Allah ibn Masud",
+   "group": [
+    "OT143",
+    "OT061"
+   ],
+   "why": "Refusal to hand over his Quran copy; summoned and put out roughly."
+  },
+  {
+   "person": "Abd Allah ibn al-Arqam",
+   "group": [
+    "OT026",
+    "OT036"
+   ],
+   "why": "Treasurer objects to payments and gives back the keys."
+  },
+  {
+   "person": "Abd Allah ibn Sad ibn Abi Sarh",
+   "group": [
+    "OT029",
+    "OT039"
+   ],
+   "why": "Egyptians' complaint; undertaking to remove him and appoint someone they approve."
+  },
+  {
+   "person": "the Egyptians who returned with the letter",
+   "group": [
+    "OT106",
+    "OT056",
+    "OT075",
+    "OT279",
+    "OT219",
+    "OT202"
+   ],
+   "why": "Return with intercepted letter; denial; demand he step down, refused."
+  },
+  {
+   "person": "the Egyptians on their first coming",
+   "group": [
+    "OT054",
+    "OT105",
+    "OT247"
+   ],
+   "why": "Objections on pasture, Quran copies, exiles; Uthman answers each."
+  },
+  {
+   "person": "the Egyptians on their first coming",
+   "group": [
+    "OT055",
+    "OT110"
+   ],
+   "why": "Charge of absence from Badr and the pledge of Ridwan, answered."
+  },
+  {
+   "person": "the Egyptian delegation",
+   "group": [
+    "OT092",
+    "OT153"
+   ],
+   "why": "First coming with demands; envoys satisfy them and they go home."
+  },
+  {
+   "person": "Said ibn al-As",
+   "group": [
+    "OT003",
+    "OT032"
+   ],
+   "why": "Kufans led by al-Ashtar ask his removal; Abu Musa chosen."
+  },
+  {
+   "person": "the people of Kufa",
+   "group": [
+    "OT101",
+    "OT004"
+   ],
+   "why": "Kufans turn back Said and ask for Abu Musa; Uthman confirms him."
+  },
+  {
+   "person": "al-Ashtar and his Kufan companions",
+   "group": [
+    "OT191",
+    "OT192"
+   ],
+   "why": "Uthman's letter to al-Ashtar's party and their written answer."
+  },
+  {
+   "person": "al-Ashtar and the Kufans sent away",
+   "group": [
+    "OT146",
+    "OT083"
+   ],
+   "why": "Complaint from Kufa; Uthman orders the group sent to Muawiya in Syria."
+  },
+  {
+   "person": "the Kufan letter-writers and their bearer al-Anzi",
+   "group": [
+    "OT085",
+    "OT252"
+   ],
+   "why": "Kufan letter; bearer questioned, refuses to name writers."
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "OT048",
+    "OT136",
+    "OT141"
+   ],
+   "why": "Amr urges repentance or stepping aside; Uthman taunts his removal from Egypt."
+  },
+  {
+   "person": "Muawiya",
+   "group": [
+    "OT005",
+    "OT171"
+   ],
+   "why": "Urges Uthman to come to Syria or accept an army; refused."
+  },
+  {
+   "person": "Muawiya",
+   "group": [
+    "OT012",
+    "OT077"
+   ],
+   "why": "Presses for leave for the sea raid; Uthman finally allows it."
+  },
+  {
+   "person": "Sasaa ibn Suhan",
+   "group": [
+    "OT025",
+    "OT274"
+   ],
+   "why": "Speaks for besiegers citing verse on those driven out; Uthman rebuts."
+  },
+  {
+   "person": "Ammar ibn Yasir",
+   "group": [
+    "OT139",
+    "OT295"
+   ],
+   "why": "Objects to Uthman's giving of wealth; beaten until he faints."
+  },
+  {
+   "person": "Dabi ibn al-Harith",
+   "group": [
+    "OT114",
+    "OT330"
+   ],
+   "why": "Lampooned the dog owners and their mother; punished on their appeal."
+  }
+ ],
+ "maybe": [
+  {
+   "maybe": [
+    "OT067",
+    "OT069"
+   ],
+   "why": "Humran's inquiry may be a stage of the wine case; not certain."
+  },
+  {
+   "maybe": [
+    "OT093",
+    "OT029"
+   ],
+   "why": "Ibn Udays' account of governor's conduct may belong to the same complaint."
+  },
+  {
+   "maybe": [
+    "OT248",
+    "OT029"
+   ],
+   "why": "Unnamed governor of Egypt; identity and proceeding unclear."
+  },
+  {
+   "maybe": [
+    "OT142",
+    "OT045"
+   ],
+   "why": "Ammar alone versus Ammar with his companions; group differs."
+  },
+  {
+   "maybe": [
+    "OT205",
+    "OT105"
+   ],
+   "why": "OT205 mixes pasture objection and letter episode."
+  },
+  {
+   "maybe": [
+    "OT184",
+    "OT106"
+   ],
+   "why": "Besiegers at door claiming letter; not clearly the Egyptian group."
+  },
+  {
+   "maybe": [
+    "OT147",
+    "OT054"
+   ],
+   "why": "Different set of charges and outcome; perhaps another tradition."
+  },
+  {
+   "maybe": [
+    "OT040",
+    "OT153"
+   ],
+   "why": "Request for Muhammad ibn Abi Bakr may be in same document."
+  },
+  {
+   "maybe": [
+    "OT335",
+    "OT324",
+    "OT032"
+   ],
+   "why": "Kufan complaints of Said; which occasion unclear."
+  },
+  {
+   "maybe": [
+    "OT051",
+    "OT238"
+   ],
+   "why": "Muawiya's complaint; outcomes differ (back to Kufa or to Hims)."
+  },
+  {
+   "maybe": [
+    "OT007",
+    "OT004"
+   ],
+   "why": "Earlier stage before Said was blocked; may be separate proceeding."
+  },
+  {
+   "maybe": [
+    "OT174",
+    "OT327"
+   ],
+   "why": "Abu Dharr strikes Kab; outcomes differ, may be different occasions."
+  },
+  {
+   "maybe": [
+    "OT066",
+    "OT071"
+   ],
+   "why": "Both reported by Humran but charges and outcomes differ."
+  },
+  {
+   "maybe": [
+    "OT041",
+    "OT005"
+   ],
+   "why": "First telling is a letter, perhaps another time."
+  },
+  {
+   "maybe": [
+    "OT156",
+    "OT228"
+   ],
+   "why": "Ali sent to turn Egyptians back; which coming is unclear."
+  },
+  {
+   "maybe": [
+    "OT078",
+    "OT267"
+   ],
+   "why": "Ali bids him repent; possibly different occasions."
+  },
+  {
+   "maybe": [
+    "OT103",
+    "OT272"
+   ],
+   "why": "Muhammad ibn Abi Bakr's entry; could be distinct moments."
+  },
+  {
+   "maybe": [
+    "OT140",
+    "OT151"
+   ],
+   "why": "Aisha displays Prophet's relics; occasions and causes differ."
+  },
+  {
+   "maybe": [
+    "OT116",
+    "OT182",
+    "OT115"
+   ],
+   "why": "Dagger attacker; identity and outcomes uncertain."
+  },
+  {
+   "maybe": [
+    "OT161",
+    "OT162"
+   ],
+   "why": "Jabala's door threat and chain demand may be separate encounters."
+  }
+ ]
+}

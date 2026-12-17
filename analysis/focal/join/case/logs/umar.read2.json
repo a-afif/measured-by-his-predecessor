@@ -1,0 +1,19 @@
+{
+ "caliph": "umar",
+ "reading": "read2",
+ "date": "2026-11-29",
+ "seconds": 101,
+ "turns": 6,
+ "is_error": false,
+ "context": 53219,
+ "output_tokens": 10183,
+ "cache_read_input_tokens": 48975,
+ "cost_usd_at_list_price": 0.6393507,
+ "models": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "permission_denials": 0,
+ "entries": 293,
+ "reply": "There are 14 groups, holding 29 exchanges, and 13 doubts."
+}

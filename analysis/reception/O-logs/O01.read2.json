@@ -1,0 +1,18 @@
+{
+ "batch": "O01.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 96,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 57919,
+ "cache_read_input_tokens": 74180,
+ "output_tokens": 15773,
+ "context": 57927,
+ "cost_usd_at_list_price": 0.39699260000000003,
+ "sheet_sha256": "ec850fce35c9089e70275bcfd1186c8a34df2d9e6609fb48fd92dd0d0ee75286",
+ "passages": 58,
+ "written": true,
+ "reply": "I coded 58 passages and wrote them to `out.jsonl`. One is `report` (O0027, where the author says he dislikes mentioning an account about Ali, Banu Najiya and Musqala). One is `poetry_list` (O0026, a list of captives' names he won't give), and the other 56 are `not_omission`.\n\nTwo choices could be argued either way:\n- **O0026:** I coded it `poetry_list` because the thing left out is a list of names. You could call it `report` instead.\n- **O0033:** the \"I dislike repeating it\" speaker is a narrator inside a report, not the author, so I coded it `not_omission`.\n\nIn a few quotes I joined the words around the found phrase and left out the `~~` line markers. O0014 and O0042 keep a `%~%` marker because it sits inside the poem lines."
+}

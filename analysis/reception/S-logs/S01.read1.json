@@ -1,0 +1,18 @@
+{
+ "batch": "S01.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 80,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 55540,
+ "cache_read_input_tokens": 74821,
+ "output_tokens": 11574,
+ "context": 55548,
+ "cost_usd_at_list_price": 0.3455504,
+ "sheet_sha256": "6c53ae46033829fe9733fca17bea9c951726e6c4424ec5debfad15ff2fbef7c9",
+ "passages": 57,
+ "written": true,
+ "reply": "I wrote 57 reports to `out.jsonl`, one JSON line each, in the order given.\n\n- **Umar:** 1 critical (R0028) and 7 favourable (R0006, R0016, R0020, R0031, R0040, R0049, R0052).\n- **Uthman:** 5 critical (R0004, R0005, R0027, R0041, R0046) and 4 favourable (R0017, R0023, R0024, R0029).\n\nI left punctuation out of the quotes, so a few differ from the source by a semicolon or comma. I also stripped vowel marks from them, including shadda (the doubling mark)."
+}

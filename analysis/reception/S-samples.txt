@@ -1,0 +1,1 @@
+seed 20261129; batches 16; second reading (a tenth, rounded up): S01 S07

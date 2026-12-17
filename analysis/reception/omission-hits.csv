@@ -1,0 +1,633 @@
+hit,work,phrase,mark_before,offset
+O0001,0182AbuYusufYacqub.Kharaj,شنيع,V01P121,189922
+O0002,0200SayfIbnCumar.Fitna,طويت,V01P060,32745
+O0003,0200SayfIbnCumar.Fitna,الكف عن,V01P086,62007
+O0004,0200SayfIbnCumar.Fitna,الكف عن,V01P150,129787
+O0005,0200SayfIbnCumar.Fitna,الكف عن,V01P179,159921
+O0006,0211CabdRazzaqSancani.Musannaf,طويت,V00P000,489452
+O0007,0211CabdRazzaqSancani.Musannaf,طويت,V00P000,1233445
+O0008,0211CabdRazzaqSancani.Musannaf,طويت,V00P000,1252218
+O0009,0211CabdRazzaqSancani.Musannaf,طويت,V00P000,1252449
+O0010,0211CabdRazzaqSancani.Musannaf,طويت,V03P258,1253646
+O0011,0211CabdRazzaqSancani.Musannaf,أعرضت عن,V05P374,2336586
+O0012,0224QasimIbnSallam.Amwal,الكف عن,V00P000,184718
+O0013,0224QasimIbnSallam.Amwal,الكف عن,V00P000,205508
+O0014,0230IbnSacd.TabaqatKubra,طويت,V02P0250,1104259
+O0015,0230IbnSacd.TabaqatKubra,طويت,V04P0004,1982221
+O0016,0230IbnSacd.TabaqatKubra,أعرضت عن,V04P0137,2216743
+O0017,0230IbnSacd.TabaqatKubra,أمسكنا عن,V04P0211,2346513
+O0018,0230IbnSacd.TabaqatKubra,الكف عن,V05P0101,2641840
+O0019,0230IbnSacd.TabaqatKubra,طويت,V08P0244,4689688
+O0020,0235IbnAbiShayba.Musannaf,أمسكت عن,V02P027,1325242
+O0021,0235IbnAbiShayba.Musannaf,أمسكت عن,V00P000,1325748
+O0022,0235IbnAbiShayba.Musannaf,أعرضت عن,V06P179,7169774
+O0023,0235IbnAbiShayba.Musannaf,طويت,V00P000,7552672
+O0024,0235IbnAbiShayba.Musannaf,الكف عن,V00P000,7746110
+O0025,0235IbnAbiShayba.Musannaf,نكف عن,V00P000,9089480
+O0026,0240IbnKhayyatCusfuri.Tarikh,أكره ذكر,V01P117,70323
+O0027,0240IbnKhayyatCusfuri.Tarikh,نكره ذكر,V01P191,152713
+O0028,0240IbnKhayyatCusfuri.Tarikh,أمسكنا عن,V01P256,225199
+O0029,0240IbnKhayyatCusfuri.Tarikh,الكف عن,V01P257,226625
+O0030,0251IbnZanjawayh.Amwal,الكف عن,V00P000,237890
+O0031,0251IbnZanjawayh.Amwal,الكف عن,V00P000,266804
+O0032,0257IbnCabdHakam.FutuhMisr,الكف عن,V01P251,349200
+O0033,0262CumarIbnShabba.TarikhMadina,أكره ذكر,V04P1155,1097325
+O0034,0276IbnQutaybaDinawari.ImamaWaSiyasa,لا يحتمل,V01P079,148213
+O0035,0276IbnQutaybaDinawari.ImamaWaSiyasa,لا يحتمل,V01P079,148246
+O0036,0276IbnQutaybaDinawari.ImamaWaSiyasa,تركت ذكر,V01P128,238592
+O0037,0276IbnQutaybaDinawari.ImamaWaSiyasa,أضربت عن,V01P129,241067
+O0038,0276IbnQutaybaDinawari.ImamaWaSiyasa,أمسكت عن,V02P232,435537
+O0039,0276IbnQutaybaDinawari.ImamaWaSiyasa,الكف عن,V02P252,473324
+O0040,0276IbnQutaybaDinawari.ImamaWaSiyasa,لا يحتمل,V02P253,474543
+O0041,0279Baladhuri.AnsabAshraf,أمسكنا عن,V01P384,537731
+O0042,0279Baladhuri.AnsabAshraf,طويت,V02P289,1064733
+O0043,0279Baladhuri.AnsabAshraf,الكف عن,V02P390,1161746
+O0044,0279Baladhuri.AnsabAshraf,أضربت عن,V02P487,1240056
+O0045,0279Baladhuri.AnsabAshraf,الكف عن,V03P036,1281421
+O0046,0279Baladhuri.AnsabAshraf,تركت ذكر,V03P169,1385735
+O0047,0279Baladhuri.AnsabAshraf,لا يحتمل,V04P183,1747494
+O0048,0279Baladhuri.AnsabAshraf,الكف عن,V05P174,2136034
+O0049,0279Baladhuri.AnsabAshraf,الكف عن,V05P189,2154555
+O0050,0279Baladhuri.AnsabAshraf,الكف عن,V05P229,2200406
+O0051,0279Baladhuri.AnsabAshraf,لا يحتمل,V05P243,2216685
+O0052,0279Baladhuri.AnsabAshraf,نكف عن,V05P321,2313535
+O0053,0279Baladhuri.AnsabAshraf,الإمساك عن,V05P518,2562563
+O0054,0279Baladhuri.AnsabAshraf,الكف عن,V05P536,2586102
+O0055,0279Baladhuri.AnsabAshraf,طوينا,V06P261,2708513
+O0056,0279Baladhuri.AnsabAshraf,الإمساك عن,V06P375,2825593
+O0057,0279Baladhuri.AnsabAshraf,الإمساك عن,V06P389,2841244
+O0058,0279Baladhuri.AnsabAshraf,الكف عن,V08P037,3440034
+O0059,0279Baladhuri.AnsabAshraf,أمسكت عن,V08P170,3565630
+O0060,0279Baladhuri.AnsabAshraf,أعرضت عن,V08P199,3599763
+O0061,0279Baladhuri.AnsabAshraf,لا يحتمل,V08P279,3684063
+O0062,0279Baladhuri.AnsabAshraf,أمسكت عن,V08P295,3703051
+O0063,0279Baladhuri.AnsabAshraf,الكف عن,V08P329,3742694
+O0064,0279Baladhuri.AnsabAshraf,لا يحتمل,V08P394,3809457
+O0065,0279Baladhuri.AnsabAshraf,لا يحتمل,V09P077,3906372
+O0066,0279Baladhuri.AnsabAshraf,أكره ذكر,V09P449,4281231
+O0067,0279Baladhuri.AnsabAshraf,الإمساك عن,V10P021,4318677
+O0068,0279Baladhuri.AnsabAshraf,لا يليق,V10P046,4347530
+O0069,0279Baladhuri.AnsabAshraf,طويت,V10P286,4617316
+O0070,0279Baladhuri.AnsabAshraf,أعرضت عن,V11P391,5248562
+O0071,0279Baladhuri.AnsabAshraf,طويت,V12P212,5464049
+O0072,0279Baladhuri.AnsabAshraf,أمسكت عن,V12P220,5472012
+O0073,0279Baladhuri.AnsabAshraf,لا يحتمل,V12P298,5551370
+O0074,0279Baladhuri.AnsabAshraf,الكف عن,V12P322,5579288
+O0075,0279Baladhuri.AnsabAshraf,طويت,V13P236,5894741
+O0076,0279Baladhuri.AnsabAshraf,طويت,V13P325,5974407
+O0077,0279Baladhuri.FutuhBuldan,الكف عن,V01P402,557096
+O0078,0282AbuHanifaDinawari.AkhbarTiwal,لا يليق,V01P102,130362
+O0079,0282AbuHanifaDinawari.AkhbarTiwal,الكف عن,V01P343,431636
+O0080,0292Yacqubi.Tarikh,سكتنا عن,V02P167,556843
+O0081,0306Wakic.AkhbarQudat,لا يحتمل,V01P374,355578
+O0082,0306Wakic.AkhbarQudat,أمسكت عن,V02P123,520958
+O0083,0306Wakic.AkhbarQudat,سكتنا عن,V03P051,917097
+O0084,0310Tabari.Tarikh,تركنا ذكر,V01P056,64100
+O0085,0310Tabari.Tarikh,أعرضنا عن,V01P077,90993
+O0086,0310Tabari.Tarikh,تركنا ذكر,V01P077,91100
+O0087,0310Tabari.Tarikh,تركنا ذكر,V01P145,170488
+O0088,0310Tabari.Tarikh,تركنا ذكر,V01P556,709995
+O0089,0310Tabari.Tarikh,طويت,V01P558,712561
+O0090,0310Tabari.Tarikh,الكف عن,V02P127,976166
+O0091,0310Tabari.Tarikh,شنيعة,V02P142,997809
+O0092,0310Tabari.Tarikh,الكف عن,V02P172,1039465
+O0093,0310Tabari.Tarikh,كرهت ذكر,V02P556,1516591
+O0094,0310Tabari.Tarikh,أمسكنا عن,V03P035,1674259
+O0095,0310Tabari.Tarikh,طويت,V03P452,2233454
+O0096,0310Tabari.Tarikh,سكتنا عن,V03P509,2319830
+O0097,0310Tabari.Tarikh,نكف عن,V03P519,2334513
+O0098,0310Tabari.Tarikh,لا يحتمل,V04P162,2704960
+O0099,0310Tabari.Tarikh,طويت,V04P242,2817991
+O0100,0310Tabari.Tarikh,كرهت ذكر,V04P282,2872214
+O0101,0310Tabari.Tarikh,شنيعة,V04P285,2876381
+O0102,0310Tabari.Tarikh,لا يليق,V04P288,2879024
+O0103,0310Tabari.Tarikh,طويت,V04P350,2968199
+O0104,0310Tabari.Tarikh,أعرضت عن,V04P355,2975890
+O0105,0310Tabari.Tarikh,لبشاعته,V04P355,2975916
+O0106,0310Tabari.Tarikh,أعرضنا عن,V04P364,2989940
+O0107,0310Tabari.Tarikh,الكف عن,V04P421,3075329
+O0108,0310Tabari.Tarikh,الكف عن,V04P495,3187901
+O0109,0310Tabari.Tarikh,الكف عن,V04P539,3247881
+O0110,0310Tabari.Tarikh,كرهت ذكر,V04P556,3271422
+O0111,0310Tabari.Tarikh,لا يحتمل,V04P556,3271445
+O0112,0310Tabari.Tarikh,الكف عن,V04P570,3292984
+O0113,0310Tabari.Tarikh,سكت عن ذكر,V05P185,3554398
+O0114,0310Tabari.Tarikh,لا يحتمل,V05P188,3558915
+O0115,0310Tabari.Tarikh,أمسكت عن,V05P358,3778911
+O0116,0310Tabari.Tarikh,لا يحتمل,V05P364,3787602
+O0117,0310Tabari.Tarikh,نكف عن,V05P376,3806596
+O0118,0310Tabari.Tarikh,تركت ذكر,V05P401,3846212
+O0119,0310Tabari.Tarikh,الكف عن,V05P444,3911242
+O0120,0310Tabari.Tarikh,نكف عن,V05P484,3970865
+O0121,0310Tabari.Tarikh,نكف عن,V05P484,3971006
+O0122,0310Tabari.Tarikh,الكف عن,V06P063,4265966
+O0123,0310Tabari.Tarikh,الكف عن,V06P066,4271596
+O0124,0310Tabari.Tarikh,لا يحتمل,V06P119,4347970
+O0125,0310Tabari.Tarikh,طوينا,V06P299,4599253
+O0126,0310Tabari.Tarikh,أمسكت عن,V06P301,4602731
+O0127,0310Tabari.Tarikh,أعرضت عن,V06P312,4616670
+O0128,0310Tabari.Tarikh,الكف عن,V06P372,4698707
+O0129,0310Tabari.Tarikh,الكف عن,V07P094,5141756
+O0130,0310Tabari.Tarikh,لا يحتمل,V07P127,5189105
+O0131,0310Tabari.Tarikh,طويت,V07P285,5419541
+O0132,0310Tabari.Tarikh,طويت,V07P285,5419550
+O0133,0310Tabari.Tarikh,الكف عن,V07P300,5442762
+O0134,0310Tabari.Tarikh,كره ذكر,V07P325,5483588
+O0135,0310Tabari.Tarikh,شنيع,V07P408,5608639
+O0136,0310Tabari.Tarikh,الكف عن,V07P532,5791191
+O0137,0310Tabari.Tarikh,الكف عن,V07P532,5791224
+O0138,0310Tabari.Tarikh,الكف عن,V08P013,5986063
+O0139,0310Tabari.Tarikh,أمسكت عن,V08P033,6010972
+O0140,0310Tabari.Tarikh,الكف عن,V08P047,6028169
+O0141,0310Tabari.Tarikh,طويت,V08P054,6035195
+O0142,0310Tabari.Tarikh,أمسكت عن,V08P226,6278493
+O0143,0310Tabari.Tarikh,طوينا,V08P315,6392708
+O0144,0310Tabari.Tarikh,الإمساك عن,V08P380,6484605
+O0145,0310Tabari.Tarikh,أمسكت عن,V08P382,6488671
+O0146,0310Tabari.Tarikh,الكف عن,V08P382,6489002
+O0147,0310Tabari.Tarikh,الكف عن,V08P586,6771083
+O0148,0310Tabari.Tarikh,طويت,V08P588,6774834
+O0149,0310Tabari.Tarikh,الإمساك عن,V08P639,6837138
+O0150,0310Tabari.Tarikh,لا يحتمل,V09P020,6894901
+O0151,0310Tabari.Tarikh,أمسكت عن,V09P053,6944515
+O0152,0310Tabari.Tarikh,الإمساك عن,V09P239,7198712
+O0153,0310Tabari.Tarikh,كرهت ذكر,V09P251,7216497
+O0154,0310Tabari.Tarikh,تركت ذكر,V09P288,7267667
+O0155,0310Tabari.Tarikh,الإمساك عن,V09P420,7464068
+O0156,0310Tabari.Tarikh,الإمساك عن,V09P486,7564254
+O0157,0310Tabari.Tarikh,الكف عن,V09P531,7624613
+O0158,0310Tabari.Tarikh,الكف عن,V09P546,7645194
+O0159,0314IbnActhamKufi.Futuh,أمسكت عن,V01P094,125587
+O0160,0314IbnActhamKufi.Futuh,نكف عن,V01P144,193639
+O0161,0314IbnActhamKufi.Futuh,نمسك عن,V02P361,516447
+O0162,0314IbnActhamKufi.Futuh,الكف عن,V02P390,557902
+O0163,0314IbnActhamKufi.Futuh,الكف عن,V02P466,657784
+O0164,0314IbnActhamKufi.Futuh,تركنا ذكر,V02P487,687095
+O0165,0314IbnActhamKufi.Futuh,لا يحتمل,V02P507,712503
+O0166,0314IbnActhamKufi.Futuh,نكف عن,V04P288,1146631
+O0167,0314IbnActhamKufi.Futuh,لا يليق,V04P294,1153809
+O0168,0314IbnActhamKufi.Futuh,نكف عن,V04P335,1204651
+O0169,0314IbnActhamKufi.Futuh,لا يحتمل,V05P045,1281238
+O0170,0314IbnActhamKufi.Futuh,نكف عن,V05P056,1295641
+O0171,0314IbnActhamKufi.Futuh,لا يحتمل,V05P152,1411518
+O0172,0314IbnActhamKufi.Futuh,لا يحتمل,V06P305,1616646
+O0173,0314IbnActhamKufi.Futuh,الكف عن,V06P306,1617670
+O0174,0314IbnActhamKufi.Futuh,الكف عن,V06P322,1641441
+O0175,0314IbnActhamKufi.Futuh,الإمساك عن,V06P361,1697989
+O0176,0314IbnActhamKufi.Futuh,طويت,V08P233,2039829
+O0177,0314IbnActhamKufi.Futuh,سكت عن ذكر,V08P310,2161672
+O0178,0314IbnActhamKufi.Futuh,لا يحتمل,V08P381,2259185
+O0179,0314IbnActhamKufi.Futuh,الكف عن,V08P388,2268830
+O0180,0314IbnActhamKufi.Futuh,لا يحتمل,V08P388,2268910
+O0181,0331Jahshiyari.Wuzara,أمسكت عن,V01P235,238737
+O0182,0331Jahshiyari.Wuzara,طويت,V01P248,251121
+O0183,0331Jahshiyari.Wuzara,الإمساك عن,V01P264,268181
+O0184,0346Mascudi.MurujDhahab,أعرضنا عن,V01P038,120732
+O0185,0346Mascudi.MurujDhahab,أعرضنا عن,V01P038,121056
+O0186,0346Mascudi.MurujDhahab,أعرضنا عن,V01P039,122006
+O0187,0346Mascudi.MurujDhahab,أعرضنا عن,V01P045,141867
+O0188,0346Mascudi.MurujDhahab,أعرضنا عن,V01P046,143887
+O0189,0346Mascudi.MurujDhahab,أعرضنا عن,V01P085,259885
+O0190,0346Mascudi.MurujDhahab,أعرضنا عن,V01P088,272419
+O0191,0346Mascudi.MurujDhahab,أعرضنا عن,V01P094,292319
+O0192,0346Mascudi.MurujDhahab,أعرضنا عن,V01P113,346641
+O0193,0346Mascudi.MurujDhahab,طويت,V01P127,386371
+O0194,0346Mascudi.MurujDhahab,أعرضنا عن,V01P132,400713
+O0195,0346Mascudi.MurujDhahab,لا يحتمل,V01P133,402240
+O0196,0346Mascudi.MurujDhahab,شنيع,V01P155,470234
+O0197,0346Mascudi.MurujDhahab,أعرضنا عن,V01P167,504561
+O0198,0346Mascudi.MurujDhahab,أعرضنا عن,V01P183,555661
+O0199,0346Mascudi.MurujDhahab,شنيعة,V01P199,603257
+O0200,0346Mascudi.MurujDhahab,أعرضنا عن,V01P211,641400
+O0201,0346Mascudi.MurujDhahab,أعرضنا عن,V01P218,660752
+O0202,0346Mascudi.MurujDhahab,لا يحتمل,V01P249,758827
+O0203,0346Mascudi.MurujDhahab,أعرضنا عن,V01P251,767685
+O0204,0346Mascudi.MurujDhahab,لا يحتمل,V01P254,776987
+O0205,0346Mascudi.MurujDhahab,لا يحتمل,V01P259,792702
+O0206,0346Mascudi.MurujDhahab,أعرضنا عن,V01P261,799274
+O0207,0346Mascudi.MurujDhahab,أعرضنا عن,V01P266,814124
+O0208,0346Mascudi.MurujDhahab,أعرضنا عن,V01P266,816574
+O0209,0346Mascudi.MurujDhahab,أعرضنا عن,V01P269,825274
+O0210,0346Mascudi.MurujDhahab,أعرضنا عن,V01P270,828693
+O0211,0346Mascudi.MurujDhahab,أعرضنا عن,V01P290,890892
+O0212,0346Mascudi.MurujDhahab,تركنا ذكر,V01P290,892269
+O0213,0346Mascudi.MurujDhahab,أكره ذكر,V01P355,1086105
+O0214,0346Mascudi.MurujDhahab,تركنا ذكر,V01P369,1125564
+O0215,0346Mascudi.MurujDhahab,لا يحتمل,V01P380,1159663
+O0216,0346Mascudi.MurujDhahab,لا يحتمل,V01P406,1237849
+O0217,0346Mascudi.MurujDhahab,أمسكت عن,V01P437,1333523
+O0218,0346Mascudi.MurujDhahab,لا يحتمل,V01P478,1454130
+O0219,0346Mascudi.MurujDhahab,الكف عن,V01P486,1478390
+O0220,0346Mascudi.MurujDhahab,أمسكت عن,V01P499,1518708
+O0221,0346Mascudi.MurujDhahab,طويت,V02P004,1533132
+O0222,0346Mascudi.MurujDhahab,طويت,V02P076,1735201
+O0223,0346Mascudi.MurujDhahab,طوينا,V02P094,1789925
+O0224,0346Mascudi.MurujDhahab,الكف عن,V02P096,1795662
+O0225,0346Mascudi.MurujDhahab,الكف عن,V02P101,1810727
+O0226,0346Mascudi.MurujDhahab,أعرضنا عن,V02P109,1836573
+O0227,0350MuhammadKindi.WulatMisr,الكف عن,V01P080,100465
+O0228,0463IbnCabdBarr.IsticabFiMacrifatAshab,لا يليق,V01P024,29413
+O0229,0463IbnCabdBarr.IsticabFiMacrifatAshab,أعرضت عن,V01P085,96554
+O0230,0463IbnCabdBarr.IsticabFiMacrifatAshab,كرهت ذكر,V01P347,351946
+O0231,0463IbnCabdBarr.IsticabFiMacrifatAshab,كرهت ذكر,V01P358,363957
+O0232,0463IbnCabdBarr.IsticabFiMacrifatAshab,الإمساك عن,V02P444,455777
+O0233,0463IbnCabdBarr.IsticabFiMacrifatAshab,تركت ذكر,V02P455,466449
+O0234,0463IbnCabdBarr.IsticabFiMacrifatAshab,تركت ذكر,V02P467,478503
+O0235,0463IbnCabdBarr.IsticabFiMacrifatAshab,تركت ذكر,V02P607,630355
+O0236,0463IbnCabdBarr.IsticabFiMacrifatAshab,تركت ذكر,V02P608,631497
+O0237,0463IbnCabdBarr.IsticabFiMacrifatAshab,كرهت ذكر,V03P979,1037173
+O0238,0463IbnCabdBarr.IsticabFiMacrifatAshab,تركنا ذكر,V04P1812,2013506
+O0239,0463IbnCabdBarr.IsticabFiMacrifatAshab,تركنا ذكر,V04P1965,2202039
+O0240,0571IbnCasakir.TarikhDimashq,لا يليق,V01P367,551377
+O0241,0571IbnCasakir.TarikhDimashq,الكف عن,V02P330,1020626
+O0242,0571IbnCasakir.TarikhDimashq,لا يحتمل,V05P131,2412473
+O0243,0571IbnCasakir.TarikhDimashq,كره ذكر,V05P418,2771912
+O0244,0571IbnCasakir.TarikhDimashq,لا يحتمل,V00P000,2833659
+O0245,0571IbnCasakir.TarikhDimashq,لا يليق,V06P103,2981888
+O0246,0571IbnCasakir.TarikhDimashq,لا يليق,V06P104,2982217
+O0247,0571IbnCasakir.TarikhDimashq,الإمساك عن,V06P265,3202215
+O0248,0571IbnCasakir.TarikhDimashq,طويت,V06P378,3350246
+O0249,0571IbnCasakir.TarikhDimashq,طويت,V06P378,3350274
+O0250,0571IbnCasakir.TarikhDimashq,طويت,V06P378,3350299
+O0251,0571IbnCasakir.TarikhDimashq,طويت,V06P378,3350353
+O0252,0571IbnCasakir.TarikhDimashq,طويت,V06P378,3350390
+O0253,0571IbnCasakir.TarikhDimashq,طويت,V06P378,3350455
+O0254,0571IbnCasakir.TarikhDimashq,طويت,V06P379,3351471
+O0255,0571IbnCasakir.TarikhDimashq,أمسكت عن,V06P436,3420243
+O0256,0571IbnCasakir.TarikhDimashq,لا يحتمل,V07P108,3572547
+O0257,0571IbnCasakir.TarikhDimashq,الإمساك عن,V07P161,3648181
+O0258,0571IbnCasakir.TarikhDimashq,أعرضت عن,V07P174,3666524
+O0259,0571IbnCasakir.TarikhDimashq,أعرضت عن,V07P366,3918644
+O0260,0571IbnCasakir.TarikhDimashq,الكف عن,V08P077,4173167
+O0261,0571IbnCasakir.TarikhDimashq,الكف عن,V09P300,5055952
+O0262,0571IbnCasakir.TarikhDimashq,الكف عن,V09P301,5057667
+O0263,0571IbnCasakir.TarikhDimashq,الكف عن,V09P301,5058297
+O0264,0571IbnCasakir.TarikhDimashq,لا يحتمل,V10P207,5573683
+O0265,0571IbnCasakir.TarikhDimashq,كره ذكر,V10P241,5618457
+O0266,0571IbnCasakir.TarikhDimashq,لا يحتمل,V00P000,7484527
+O0267,0571IbnCasakir.TarikhDimashq,طوينا,V13P102,7508934
+O0268,0571IbnCasakir.TarikhDimashq,شنيع,V13P378,7881030
+O0269,0571IbnCasakir.TarikhDimashq,لا يحتمل,V14P169,8197537
+O0270,0571IbnCasakir.TarikhDimashq,طويت,V14P334,8410117
+O0271,0571IbnCasakir.TarikhDimashq,الكف عن,V00P000,8660485
+O0272,0571IbnCasakir.TarikhDimashq,طويت,V15P106,8694338
+O0273,0571IbnCasakir.TarikhDimashq,شنيعة,V15P187,8793367
+O0274,0571IbnCasakir.TarikhDimashq,أمسكت عن,V17P151,9888254
+O0275,0571IbnCasakir.TarikhDimashq,كره ذكر,V18P071,10390871
+O0276,0571IbnCasakir.TarikhDimashq,لا يحتمل,V18P099,10427724
+O0277,0571IbnCasakir.TarikhDimashq,لا يليق,V18P217,10578078
+O0278,0571IbnCasakir.TarikhDimashq,طويت,V19P231,11184785
+O0279,0571IbnCasakir.TarikhDimashq,سكتنا عن,V00P000,11785729
+O0280,0571IbnCasakir.TarikhDimashq,لا يحتمل,V21P004,12180648
+O0281,0571IbnCasakir.TarikhDimashq,أكره ذكر,V00P000,12317411
+O0282,0571IbnCasakir.TarikhDimashq,أكره ذكر,V21P161,12399268
+O0283,0571IbnCasakir.TarikhDimashq,أكره ذكر,V21P161,12399432
+O0284,0571IbnCasakir.TarikhDimashq,شنيع,V22P227,13155078
+O0285,0571IbnCasakir.TarikhDimashq,شنيع,V23P279,13863701
+O0286,0571IbnCasakir.TarikhDimashq,الكف عن,V24P335,14572596
+O0287,0571IbnCasakir.TarikhDimashq,الكف عن,V24P336,14573443
+O0288,0571IbnCasakir.TarikhDimashq,سكتنا عن,V25P259,15117523
+O0289,0571IbnCasakir.TarikhDimashq,امسكنا عن,V25P480,15412667
+O0290,0571IbnCasakir.TarikhDimashq,أمسكنا عن,V27P333,16501805
+O0291,0571IbnCasakir.TarikhDimashq,نكف عن,V29P211,17326794
+O0292,0571IbnCasakir.TarikhDimashq,أعرضت عن,V30P108,17686206
+O0293,0571IbnCasakir.TarikhDimashq,أعرضت عن,V30P108,17686235
+O0294,0571IbnCasakir.TarikhDimashq,أعرضت عن,V30P108,17686266
+O0295,0571IbnCasakir.TarikhDimashq,كره ذكر,V30P413,18126125
+O0296,0571IbnCasakir.TarikhDimashq,أمسكت عن,V31P259,18524160
+O0297,0571IbnCasakir.TarikhDimashq,الكف عن,V31P360,18652970
+O0298,0571IbnCasakir.TarikhDimashq,أعرضت عن,V32P204,18989625
+O0299,0571IbnCasakir.TarikhDimashq,طويت,V00P000,19210177
+O0300,0571IbnCasakir.TarikhDimashq,طويت,V00P000,19211218
+O0301,0571IbnCasakir.TarikhDimashq,لا يحتمل,V33P211,19637437
+O0302,0571IbnCasakir.TarikhDimashq,لا يحتمل,V33P295,19741584
+O0303,0571IbnCasakir.TarikhDimashq,كره ذكر,V00P000,21563016
+O0304,0571IbnCasakir.TarikhDimashq,لا يليق,V37P438,22403986
+O0305,0571IbnCasakir.TarikhDimashq,الكف عن,V37P450,22422733
+O0306,0571IbnCasakir.TarikhDimashq,لا يحتمل,V38P197,22746600
+O0307,0571IbnCasakir.TarikhDimashq,الكف عن,V38P254,22827488
+O0308,0571IbnCasakir.TarikhDimashq,أمسكت عن,V38P382,22996015
+O0309,0571IbnCasakir.TarikhDimashq,سكت عن ذكر,V39P299,23523734
+O0310,0571IbnCasakir.TarikhDimashq,سكت عن ذكر,V39P299,23523941
+O0311,0571IbnCasakir.TarikhDimashq,طويت,V39P318,23550365
+O0312,0571IbnCasakir.TarikhDimashq,أمسكت عن,V39P508,23823696
+O0313,0571IbnCasakir.TarikhDimashq,أمسكت عن,V00P000,24323459
+O0314,0571IbnCasakir.TarikhDimashq,لا يليق,V42P417,25885814
+O0315,0571IbnCasakir.TarikhDimashq,كره ذكر,V00P000,26137666
+O0316,0571IbnCasakir.TarikhDimashq,لا يحتمل,V00P000,26433950
+O0317,0571IbnCasakir.TarikhDimashq,لا يليق,V00P000,26461635
+O0318,0571IbnCasakir.TarikhDimashq,لا يحتمل,V00P000,26514077
+O0319,0571IbnCasakir.TarikhDimashq,لا يحتمل,V44P255,27206435
+O0320,0571IbnCasakir.TarikhDimashq,أمسكت عن,V45P020,27556080
+O0321,0571IbnCasakir.TarikhDimashq,أعرضت عن,V45P110,27666810
+O0322,0571IbnCasakir.TarikhDimashq,لا يحتمل,V46P247,28518539
+O0323,0571IbnCasakir.TarikhDimashq,لا يحتمل,V46P247,28518549
+O0324,0571IbnCasakir.TarikhDimashq,لا يحتمل,V00P000,29163814
+O0325,0571IbnCasakir.TarikhDimashq,لا يليق,V47P286,29237084
+O0326,0571IbnCasakir.TarikhDimashq,لا يحتمل,V48P371,30020769
+O0327,0571IbnCasakir.TarikhDimashq,الكف عن,V49P100,30272354
+O0328,0571IbnCasakir.TarikhDimashq,أمسكت عن,V00P000,30393271
+O0329,0571IbnCasakir.TarikhDimashq,طوينا,V00P000,30518704
+O0330,0571IbnCasakir.TarikhDimashq,أعرضت عن,V50P091,30891414
+O0331,0571IbnCasakir.TarikhDimashq,تركت ذكر,V50P210,31060318
+O0332,0571IbnCasakir.TarikhDimashq,طويت,V50P258,31125480
+O0333,0571IbnCasakir.TarikhDimashq,أمسكت عن,V51P013,31318443
+O0334,0571IbnCasakir.TarikhDimashq,كره ذكر,V00P000,31533720
+O0335,0571IbnCasakir.TarikhDimashq,لا يحتمل,V51P289,31714212
+O0336,0571IbnCasakir.TarikhDimashq,لا يحتمل,V51P297,31726911
+O0337,0571IbnCasakir.TarikhDimashq,طويت,V51P402,31883075
+O0338,0571IbnCasakir.TarikhDimashq,لا يحتمل,V51P437,31934434
+O0339,0571IbnCasakir.TarikhDimashq,كره ذكر,V00P000,32127652
+O0340,0571IbnCasakir.TarikhDimashq,كره ذكر,V00P000,32909828
+O0341,0571IbnCasakir.TarikhDimashq,كره ذكر,V00P000,33046692
+O0342,0571IbnCasakir.TarikhDimashq,الكف عن,V54P229,33533223
+O0343,0571IbnCasakir.TarikhDimashq,الكف عن,V54P230,33534873
+O0344,0571IbnCasakir.TarikhDimashq,الكف عن,V54P231,33536690
+O0345,0571IbnCasakir.TarikhDimashq,الكف عن,V54P231,33537284
+O0346,0571IbnCasakir.TarikhDimashq,كره ذكر,V00P000,33548042
+O0347,0571IbnCasakir.TarikhDimashq,أمسكت عن,V55P157,34117973
+O0348,0571IbnCasakir.TarikhDimashq,شنيع,V55P201,34180126
+O0349,0571IbnCasakir.TarikhDimashq,أمسكت عن,V00P000,34637902
+O0350,0571IbnCasakir.TarikhDimashq,شنيع,V56P104,34641972
+O0351,0571IbnCasakir.TarikhDimashq,تركت ذكر,V56P375,35012009
+O0352,0571IbnCasakir.TarikhDimashq,طويت,V00P000,35226786
+O0353,0571IbnCasakir.TarikhDimashq,طويت,V00P000,35226814
+O0354,0571IbnCasakir.TarikhDimashq,الكف عن,V57P122,35372447
+O0355,0571IbnCasakir.TarikhDimashq,لا يحتمل,V59P128,36597751
+O0356,0571IbnCasakir.TarikhDimashq,تركت ذكر,V61P372,38221997
+O0357,0571IbnCasakir.TarikhDimashq,أمسكنا عن,V62P362,38842606
+O0358,0571IbnCasakir.TarikhDimashq,أمسكت عن,V65P190,40279250
+O0359,0571IbnCasakir.TarikhDimashq,لا يحتمل,V00P000,40755660
+O0360,0571IbnCasakir.TarikhDimashq,أمسكت عن,V66P293,40931739
+O0361,0571IbnCasakir.TarikhDimashq,أكره ذكر,V67P054,41097749
+O0362,0571IbnCasakir.TarikhDimashq,سكت عن ذكر,V67P108,41165243
+O0363,0571IbnCasakir.TarikhDimashq,طويت,V69P037,41955198
+O0364,0571IbnCasakir.TarikhDimashq,الكف عن,V00P000,42054257
+O0365,0571IbnCasakir.TarikhDimashq,شنيع,V69P139,42086372
+O0366,0571IbnCasakir.TarikhDimashq,طويت,V00P000,42321782
+O0367,0571IbnCasakir.TarikhDimashq,أعرضت عن,V00P000,42675390
+O0368,0571IbnCasakir.TarikhDimashq,الكف عن,V71P174,42868811
+O0369,0571IbnCasakir.TarikhDimashq,لا يحتمل,V72P353,43554166
+O0370,0571IbnCasakir.TarikhDimashq,طويت,V73P240,43893689
+O0371,0571IbnCasakir.TarikhDimashq,لا يليق,V73P308,43976943
+O0372,0571IbnCasakir.TarikhDimashq,الإمساك عن,V73P328,43999308
+O0373,0571IbnCasakir.TarikhDimashq,الإمساك عن,V73P328,43999520
+O0374,0571IbnCasakir.TarikhDimashq,طويت,V73P329,44001027
+O0375,0571IbnCasakir.TarikhDimashq,أمسكت عن,V74P030,44089629
+O0376,0571IbnCasakir.TarikhDimashq,نكف عن,V00P000,44101456
+O0377,0571IbnCasakir.TarikhDimashq,أمسكت عن,V00P000,44175371
+O0378,0630IbnAthirCizzDin.Kamil,لا يحتمل,V01P007,4817
+O0379,0630IbnAthirCizzDin.Kamil,أعرضت عن,V01P007,5277
+O0380,0630IbnAthirCizzDin.Kamil,لا يليق,V01P016,14893
+O0381,0630IbnAthirCizzDin.Kamil,أعرضت عن,V01P022,21653
+O0382,0630IbnAthirCizzDin.Kamil,الكف عن,V01P166,206500
+O0383,0630IbnAthirCizzDin.Kamil,طويت,V01P254,311730
+O0384,0630IbnAthirCizzDin.Kamil,أعرضنا عن,V01P414,504630
+O0385,0630IbnAthirCizzDin.Kamil,تركنا ذكر,V01P537,674435
+O0386,0630IbnAthirCizzDin.Kamil,تركنا ذكر,V01P671,846035
+O0387,0630IbnAthirCizzDin.Kamil,الكف عن,V01P676,851785
+O0388,0630IbnAthirCizzDin.Kamil,الكف عن,V02P094,1021273
+O0389,0630IbnAthirCizzDin.Kamil,نكف عن,V02P297,1329630
+O0390,0630IbnAthirCizzDin.Kamil,لا يحتمل,V02P412,1491186
+O0391,0630IbnAthirCizzDin.Kamil,شنيع,V02P482,1585581
+O0392,0630IbnAthirCizzDin.Kamil,كرهت ذكر,V02P483,1585738
+O0393,0630IbnAthirCizzDin.Kamil,الكف عن,V02P612,1768525
+O0394,0630IbnAthirCizzDin.Kamil,كرهت ذكر,V02P625,1789273
+O0395,0630IbnAthirCizzDin.Kamil,الكف عن,V03P005,1957297
+O0396,0630IbnAthirCizzDin.Kamil,الكف عن,V03P013,1968951
+O0397,0630IbnAthirCizzDin.Kamil,سكت عن ذكر,V03P027,1982002
+O0398,0630IbnAthirCizzDin.Kamil,لا يحتمل,V03P029,1985118
+O0399,0630IbnAthirCizzDin.Kamil,أضربنا عن,V03P041,2002917
+O0400,0630IbnAthirCizzDin.Kamil,لا يحتمل,V03P138,2117708
+O0401,0630IbnAthirCizzDin.Kamil,نكف عن,V03P144,2127665
+O0402,0630IbnAthirCizzDin.Kamil,تركت ذكر,V03P157,2144353
+O0403,0630IbnAthirCizzDin.Kamil,نكف عن,V03P212,2226548
+O0404,0630IbnAthirCizzDin.Kamil,نكف عن,V03P212,2226684
+O0405,0630IbnAthirCizzDin.Kamil,الكف عن,V03P317,2387159
+O0406,0630IbnAthirCizzDin.Kamil,كرهنا ذكر,V03P319,2391715
+O0407,0630IbnAthirCizzDin.Kamil,شنيع,V03P416,2526717
+O0408,0630IbnAthirCizzDin.Kamil,الكف عن,V03P506,2657185
+O0409,0630IbnAthirCizzDin.Kamil,الكف عن,V04P218,2968009
+O0410,0630IbnAthirCizzDin.Kamil,الكف عن,V04P256,3021160
+O0411,0630IbnAthirCizzDin.Kamil,طويت,V04P316,3105055
+O0412,0630IbnAthirCizzDin.Kamil,طويت,V04P316,3105065
+O0413,0630IbnAthirCizzDin.Kamil,الكف عن,V04P330,3126835
+O0414,0630IbnAthirCizzDin.Kamil,كره ذكر,V04P339,3140522
+O0415,0630IbnAthirCizzDin.Kamil,الكف عن,V05P048,3286354
+O0416,0630IbnAthirCizzDin.Kamil,الكف عن,V05P055,3296575
+O0417,0630IbnAthirCizzDin.Kamil,أمسكت عن,V05P165,3442073
+O0418,0630IbnAthirCizzDin.Kamil,الكف عن,V05P184,3463313
+O0419,0630IbnAthirCizzDin.Kamil,الكف عن,V05P185,3463665
+O0420,0630IbnAthirCizzDin.Kamil,طويت,V05P191,3470831
+O0421,0630IbnAthirCizzDin.Kamil,نترك ذكر,V05P223,3509968
+O0422,0630IbnAthirCizzDin.Kamil,الكف عن,V05P318,3613567
+O0423,0630IbnAthirCizzDin.Kamil,شنيع,V05P360,3645463
+O0424,0630IbnAthirCizzDin.Kamil,تركنا ذكر,V05P455,3754764
+O0425,0630IbnAthirCizzDin.Kamil,الكف عن,V05P521,3836955
+O0426,0630IbnAthirCizzDin.Kamil,طويت,V05P524,3840843
+O0427,0630IbnAthirCizzDin.Kamil,لا يحتمل,V06P065,3986807
+O0428,0630IbnAthirCizzDin.Kamil,طويت,V06P105,4026854
+O0429,0630IbnAthirCizzDin.Kamil,الإمساك عن,V06P183,4101126
+O0430,0630IbnAthirCizzDin.Kamil,كرهت ذكر,V06P186,4105872
+O0431,0630IbnAthirCizzDin.Kamil,الكف عن,V06P254,4187647
+O0432,0630IbnAthirCizzDin.Kamil,الكف عن,V06P346,4305390
+O0433,0630IbnAthirCizzDin.Kamil,الكف عن,V06P358,4320840
+O0434,0630IbnAthirCizzDin.Kamil,الكف عن,V06P549,4541014
+O0435,0630IbnAthirCizzDin.Kamil,لا يحتمل,V06P678,4677979
+O0436,0630IbnAthirCizzDin.Kamil,شنيعة,V06P689,4688963
+O0437,0630IbnAthirCizzDin.Kamil,لا يحتمل,V06P748,4755534
+O0438,0630IbnAthirCizzDin.Kamil,طويت,V06P778,4789755
+O0439,0630IbnAthirCizzDin.Kamil,لا يحتمل,V07P019,4822769
+O0440,0630IbnAthirCizzDin.Kamil,شنيعة,V07P030,4837721
+O0441,0630IbnAthirCizzDin.Kamil,شنيع,V07P040,4849663
+O0442,0630IbnAthirCizzDin.Kamil,الكف عن,V07P161,5006834
+O0443,0630IbnAthirCizzDin.Kamil,الكف عن,V07P491,5403688
+O0444,0630IbnAthirCizzDin.Kamil,الكف عن,V07P550,5470972
+O0445,0630IbnAthirCizzDin.Kamil,الكف عن,V07P550,5471119
+O0446,0630IbnAthirCizzDin.Kamil,الكف عن,V07P584,5509110
+O0447,0630IbnAthirCizzDin.Kamil,الكف عن,V07P644,5577951
+O0448,0630IbnAthirCizzDin.Kamil,الكف عن,V07P658,5592963
+O0449,0630IbnAthirCizzDin.Kamil,الكف عن,V07P659,5594288
+O0450,0630IbnAthirCizzDin.Kamil,شنيعة,V07P722,5670346
+O0451,0630IbnAthirCizzDin.Kamil,شنيعة,V08P008,5760154
+O0452,0630IbnAthirCizzDin.Kamil,الكف عن,V08P009,5762138
+O0453,0630IbnAthirCizzDin.Kamil,الكف عن,V08P009,5762301
+O0454,0630IbnAthirCizzDin.Kamil,الكف عن,V08P018,5775341
+O0455,0630IbnAthirCizzDin.Kamil,شنيعة,V08P154,5936327
+O0456,0630IbnAthirCizzDin.Kamil,لا يليق,V08P232,6018175
+O0457,0630IbnAthirCizzDin.Kamil,طوينا,V08P245,6034047
+O0458,0630IbnAthirCizzDin.Kamil,شنيع,V08P330,6121341
+O0459,0630IbnAthirCizzDin.Kamil,شنيع,V08P335,6127514
+O0460,0630IbnAthirCizzDin.Kamil,شنيع,V08P372,6173611
+O0461,0630IbnAthirCizzDin.Kamil,الكف عن,V08P385,6187544
+O0462,0630IbnAthirCizzDin.Kamil,الكف عن,V08P462,6282583
+O0463,0630IbnAthirCizzDin.Kamil,الكف عن,V08P483,6312168
+O0464,0630IbnAthirCizzDin.Kamil,شنيعة,V08P494,6328885
+O0465,0630IbnAthirCizzDin.Kamil,شنيعة,V08P512,6353264
+O0466,0630IbnAthirCizzDin.Kamil,شنيع,V08P566,6428395
+O0467,0630IbnAthirCizzDin.Kamil,شنيعة,V08P669,6571609
+O0468,0630IbnAthirCizzDin.Kamil,شنيعة,V08P688,6599389
+O0469,0630IbnAthirCizzDin.Kamil,شنيع,V09P057,6692444
+O0470,0630IbnAthirCizzDin.Kamil,الكف عن,V09P252,6936779
+O0471,0630IbnAthirCizzDin.Kamil,نكف عن,V09P259,6944295
+O0472,0630IbnAthirCizzDin.Kamil,شنيعة,V09P264,6951921
+O0473,0630IbnAthirCizzDin.Kamil,لا يحتمل,V09P394,7126721
+O0474,0630IbnAthirCizzDin.Kamil,شنيعة,V09P442,7191396
+O0475,0630IbnAthirCizzDin.Kamil,أعرضت عن,V09P447,7197959
+O0476,0630IbnAthirCizzDin.Kamil,الكف عن,V09P466,7222619
+O0477,0630IbnAthirCizzDin.Kamil,الكف عن,V10P080,7363777
+O0478,0630IbnAthirCizzDin.Kamil,لا يليق,V10P091,7379059
+O0479,0630IbnAthirCizzDin.Kamil,الكف عن,V10P131,7438128
+O0480,0630IbnAthirCizzDin.Kamil,شنيعة,V10P134,7443174
+O0481,0630IbnAthirCizzDin.Kamil,الكف عن,V10P175,7500802
+O0482,0630IbnAthirCizzDin.Kamil,الكف عن,V10P258,7625579
+O0483,0630IbnAthirCizzDin.Kamil,شنيعة,V10P366,7777010
+O0484,0630IbnAthirCizzDin.Kamil,شنيعة,V10P449,7895121
+O0485,0748Dhahabi.TarikhIslam,الكف عن,V01P080,107572
+O0486,0748Dhahabi.TarikhIslam,أمسكنا عن,V01P304,431514
+O0487,0748Dhahabi.TarikhIslam,نكف عن,V02P841,2344857
+O0488,0748Dhahabi.TarikhIslam,طويت,V02P866,2379689
+O0489,0748Dhahabi.TarikhIslam,أعرضت عن,V03P014,2864932
+O0490,0748Dhahabi.TarikhIslam,لا يحتمل,V03P641,3685693
+O0491,0748Dhahabi.TarikhIslam,لا يحتمل,V03P990,4141462
+O0492,0748Dhahabi.TarikhIslam,طويت,V04P381,4664668
+O0493,0748Dhahabi.TarikhIslam,لا يحتمل,V04P597,4924674
+O0494,0748Dhahabi.TarikhIslam,لا يحتمل,V04P1123,5639068
+O0495,0748Dhahabi.TarikhIslam,شنيع,V05P060,5915703
+O0496,0748Dhahabi.TarikhIslam,طويت,V05P536,6564448
+O0497,0748Dhahabi.TarikhIslam,لا يحتمل,V05P833,6981734
+O0498,0748Dhahabi.TarikhIslam,الإمساك عن,V05P949,7157357
+O0499,0748Dhahabi.TarikhIslam,طويت,V05P949,7159117
+O0500,0748Dhahabi.TarikhIslam,تركت ذكر,V05P1048,7329777
+O0501,0748Dhahabi.TarikhIslam,قبيحة لا,V05P1096,7383228
+O0502,0748Dhahabi.TarikhIslam,الكف عن,V05P1216,7563638
+O0503,0748Dhahabi.TarikhIslam,أعرضت عن,V05P1280,7661908
+O0504,0748Dhahabi.TarikhIslam,قبيحة لا,V06P140,7901957
+O0505,0748Dhahabi.TarikhIslam,شنيعة,V06P327,8159752
+O0506,0748Dhahabi.TarikhIslam,شنيعة,V06P327,8160399
+O0507,0748Dhahabi.TarikhIslam,لا يحتمل,V06P490,8379896
+O0508,0748Dhahabi.TarikhIslam,لا يحتمل,V06P740,8735836
+O0509,0748Dhahabi.TarikhIslam,شنيع,V07P007,9208673
+O0510,0748Dhahabi.TarikhIslam,أعرضت عن,V07P051,9275323
+O0511,0748Dhahabi.TarikhIslam,طويت,V07P316,9650826
+O0512,0748Dhahabi.TarikhIslam,شنيع,V07P406,9790825
+O0513,0748Dhahabi.TarikhIslam,لا يليق,V07P737,10247730
+O0514,0748Dhahabi.TarikhIslam,شنيع,V09P109,11824750
+O0515,0748Dhahabi.TarikhIslam,طويت,V09P438,12286773
+O0516,0748Dhahabi.TarikhIslam,لا يليق,V09P608,12510284
+O0517,0748Dhahabi.TarikhIslam,شنيعة,V09P615,12524796
+O0518,0748Dhahabi.TarikhIslam,لا يليق,V09P629,12541462
+O0519,0748Dhahabi.TarikhIslam,شنيع,V10P038,12765852
+O0520,0748Dhahabi.TarikhIslam,كرهت ذكر,V10P056,12788803
+O0521,0748Dhahabi.TarikhIslam,لا يحتمل,V10P074,12816219
+O0522,0748Dhahabi.TarikhIslam,أعرضت عن,V10P190,12985006
+O0523,0748Dhahabi.TarikhIslam,لا يليق,V10P263,13087980
+O0524,0748Dhahabi.TarikhIslam,أعرضت عن,V10P365,13237835
+O0525,0748Dhahabi.TarikhIslam,شنيع,V10P826,13907920
+O0526,0748Dhahabi.TarikhIslam,أعرضت عن,V10P832,13918802
+O0527,0748Dhahabi.TarikhIslam,شنيعة,V11P406,14539181
+O0528,0748Dhahabi.TarikhIslam,شنيعة,V11P432,14559639
+O0529,0748Dhahabi.TarikhIslam,لا يليق,V11P468,14611562
+O0530,0748Dhahabi.TarikhIslam,شنيع,V11P634,14854231
+O0531,0748Dhahabi.TarikhIslam,طويت,V12P166,15642855
+O0532,0748Dhahabi.TarikhIslam,لا يليق,V12P183,15670252
+O0533,0748Dhahabi.TarikhIslam,شنيعة,V12P1100,17001233
+O0534,0748Dhahabi.TarikhIslam,شنيعة,V13P010,17190960
+O0535,0748Dhahabi.TarikhIslam,لا يحتمل,V13P040,17233709
+O0536,0748Dhahabi.TarikhIslam,لا يليق,V13P104,17316179
+O0537,0748Dhahabi.TarikhIslam,طويت,V13P820,18307579
+O0538,0748Dhahabi.TarikhIslam,الكف عن,V14P455,19111772
+O0539,0748Dhahabi.TarikhIslam,الكف عن,V14P596,19316575
+O0540,0748Dhahabi.TarikhIslam,شنيعة,V14P677,19448495
+O0541,0748Dhahabi.TarikhIslam,لا يليق,V14P818,19640494
+O0542,0748Dhahabi.TarikhIslam,شنيعة,V14P841,19674718
+O0543,0748Dhahabi.TarikhIslam,طويت,V15P066,19927969
+O0544,0748Dhahabi.TarikhIslam,لا يحتمل,V15P324,20304883
+O0545,0748Dhahabi.TarikhIslam,لا يليق,V15P469,20511387
+O0546,0748Dhahabi.TarikhIslam,طويت,V15P699,20852322
+O0547,0748Dhahabi.TarikhIslam,الكف عن,V15P734,20896001
+O0548,0774IbnKathir.Bidaya,لا يحتمل,V01P386,403586
+O0549,0774IbnKathir.Bidaya,لا يليق,V01P416,435207
+O0550,0774IbnKathir.Bidaya,لا يليق,V01P429,450088
+O0551,0774IbnKathir.Bidaya,شنيع,V01P434,455540
+O0552,0774IbnKathir.Bidaya,لا يليق,V01P468,493395
+O0553,0774IbnKathir.Bidaya,شنيع,V01P470,497158
+O0554,0774IbnKathir.Bidaya,شنيع,V01P471,497410
+O0555,0774IbnKathir.Bidaya,لا يليق,V02P100,662193
+O0556,0774IbnKathir.Bidaya,أضربنا عن,V02P205,781162
+O0557,0774IbnKathir.Bidaya,لا يحتمل,V02P208,784195
+O0558,0774IbnKathir.Bidaya,تركنا ذكر,V02P287,863794
+O0559,0774IbnKathir.Bidaya,نكف عن,V02P454,1033651
+O0560,0774IbnKathir.Bidaya,شنيع,V02P550,1128962
+O0561,0774IbnKathir.Bidaya,شنيع,V02P583,1163537
+O0562,0774IbnKathir.Bidaya,شنيع,V03P191,1323453
+O0563,0774IbnKathir.Bidaya,الكف عن,V04P182,1871496
+O0564,0774IbnKathir.Bidaya,نكف عن,V04P305,1990817
+O0565,0774IbnKathir.Bidaya,الكف عن,V04P382,2068361
+O0566,0774IbnKathir.Bidaya,أترك ذكر,V05P281,2491192
+O0567,0774IbnKathir.Bidaya,شنيع,V05P548,2695358
+O0568,0774IbnKathir.Bidaya,أمسكنا عن,V06P366,3053529
+O0569,0774IbnKathir.Bidaya,أضربنا عن,V08P077,4026455
+O0570,0774IbnKathir.Bidaya,شنيع,V08P583,4522903
+O0571,0774IbnKathir.Bidaya,شنيعة,V09P233,4881023
+O0572,0774IbnKathir.Bidaya,طويت,V10P214,5534970
+O0573,0774IbnKathir.Bidaya,الكف عن,V10P311,5627450
+O0574,0774IbnKathir.Bidaya,شنيع,V10P318,5635430
+O0575,0774IbnKathir.Bidaya,شنيعة,V10P398,5704933
+O0576,0774IbnKathir.Bidaya,نكف عن,V10P470,5769370
+O0577,0774IbnKathir.Bidaya,نكف عن,V10P470,5769403
+O0578,0774IbnKathir.Bidaya,أكره ذكر,V10P546,5837806
+O0579,0774IbnKathir.Bidaya,أضربنا عن,V11P054,6012134
+O0580,0774IbnKathir.Bidaya,أضربنا عن,V11P408,6356891
+O0581,0774IbnKathir.Bidaya,نكف عن,V11P489,6436882
+O0582,0774IbnKathir.Bidaya,تركت ذكر,V11P522,6470783
+O0583,0774IbnKathir.Bidaya,شنيعة,V11P576,6522178
+O0584,0774IbnKathir.Bidaya,أعرضت عن,V12P031,6687020
+O0585,0774IbnKathir.Bidaya,شنيع,V12P040,6696831
+O0586,0774IbnKathir.Bidaya,أضربنا عن,V12P085,6739618
+O0587,0774IbnKathir.Bidaya,نكف عن,V12P219,6855905
+O0588,0774IbnKathir.Bidaya,شنيعة,V12P256,6887624
+O0589,0774IbnKathir.Bidaya,شنيعة,V12P537,7129421
+O0590,0774IbnKathir.Bidaya,أعرضت عن,V13P028,7330504
+O0591,0774IbnKathir.Bidaya,الكف عن,V13P184,7463233
+O0592,0774IbnKathir.Bidaya,طويت,V13P189,7468738
+O0593,0774IbnKathir.Bidaya,طويت,V13P189,7468747
+O0594,0774IbnKathir.Bidaya,شنيع,V13P202,7481560
+O0595,0774IbnKathir.Bidaya,الكف عن,V13P204,7483750
+O0596,0774IbnKathir.Bidaya,شنيع,V13P366,7643599
+O0597,0774IbnKathir.Bidaya,شنيع,V13P583,7826096
+O0598,0774IbnKathir.Bidaya,شنيعة,V14P073,7961981
+O0599,0774IbnKathir.Bidaya,شنيعة,V14P233,8078947
+O0600,0774IbnKathir.Bidaya,أعرضت عن,V14P316,8139358
+O0601,0774IbnKathir.Bidaya,طويت,V14P329,8148797
+O0602,0774IbnKathir.Bidaya,الكف عن,V14P349,8163445
+O0603,0774IbnKathir.Bidaya,شنيع,V14P513,8295714
+O0604,0774IbnKathir.Bidaya,شنيع,V15P079,8658335
+O0605,0774IbnKathir.Bidaya,شنيعة,V15P287,8835089
+O0606,0774IbnKathir.Bidaya,طويت,V15P382,8919353
+O0607,0774IbnKathir.Bidaya,أمسكت عن,V15P475,8995956
+O0608,0774IbnKathir.Bidaya,شنيعة,V15P609,9109016
+O0609,0774IbnKathir.Bidaya,لا يحتمل,V15P613,9112456
+O0610,0774IbnKathir.Bidaya,شنيع,V15P624,9121184
+O0611,0774IbnKathir.Bidaya,شنيعة,V16P054,9320217
+O0612,0774IbnKathir.Bidaya,شنيع,V16P213,9451149
+O0613,0774IbnKathir.Bidaya,طويت,V16P568,9768858
+O0614,0774IbnKathir.Bidaya,شنيعة,V16P688,9898881
+O0615,0774IbnKathir.Bidaya,شنيعة,V17P305,10250496
+O0616,0774IbnKathir.Bidaya,لا يليق,V17P316,10260447
+O0617,0774IbnKathir.Bidaya,طويت,V17P534,10471531
+O0618,0774IbnKathir.Bidaya,لا يليق,V17P632,10565816
+O0619,0774IbnKathir.Bidaya,طويت,V18P088,10756368
+O0620,0774IbnKathir.Bidaya,شنيع,V18P093,10761553
+O0621,0774IbnKathir.Bidaya,لا يحسن ذكر,V18P160,10823373
+O0622,0774IbnKathir.Bidaya,طويت,V18P183,10845180
+O0623,0774IbnKathir.Bidaya,لا يحتمل,V18P298,10952071
+O0624,0774IbnKathir.Bidaya,شنيعة,V18P400,11048485
+O0625,0774IbnKathir.Bidaya,لا يليق,V18P428,11075359
+O0626,0774IbnKathir.Bidaya,شنيعة,V18P505,11158866
+O0627,0774IbnKathir.Bidaya,شنيعة,V18P523,11177984
+O0628,0774IbnKathir.Bidaya,شنيعة,V18P593,11247590
+O0629,0774IbnKathir.Bidaya,شنيعة,V19P193,11576364
+O0630,0774IbnKathir.Bidaya,طويت,V19P213,11595460
+O0631,0774IbnKathir.Bidaya,لا يحتمل,V19P406,11790321
+O0632,0774IbnKathir.Bidaya,لا يحتمل,V19P415,11799123

@@ -1,0 +1,33 @@
+R05 mask | context 66355 | output 40824 | cache read 90314 | turns 6 | seconds 277 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote 9 lines to out-part1.jsonl and 9 lines to out-part2.jsonl. I did not run any check.
+
+**Encounters:** 16 in part 1 and 14 in part 2, 30 in all.
+
+**Cases the sheet did not foresee, or that I could not place with confidence:**
+- **R05-02:** I coded Ammar as a Companion, not an official, though he was sent to Egypt with a mission. Ibn Abi Sarh's request for leave to punish gets its own encounter.
+- **R05-03:** I logged one encounter (Ibn Abi Sarh, complained of by the Egyptians). Talha and Aisha are named in `brought_by` only, because no answer to them is told. R03164 and R04107 say that people objected to his gifts to kin, but not that it was put to him, so I did not log them.
+- **R05-04:** Marwan is coded `other` because his office is not stated. The unnamed caller in the mosque is also `other`.
+- **R05-05:**
+  - I logged the Banu Adi request as an inference from the reply, because R09102 opens mid-speech.
+  - The "it was said to him" speakers are an unnamed person. The Ibn Jahsh coding is `other` (not known as a Companion).
+- **R05-07:** The matter is `other` and the response `accepts and changes`. Return to Kufa was not clearly a penalty. R01366/R06176 and R01372 may tell one letter or two.
+- **R05-08:** The soldier's "You too?" is coded `lets pass or pardons`, not `rebukes`. R06782 breaks off.
+- **R05-09:** The pronoun in "he was about to act against them" is ambiguous. I coded two encounters and read the caliph's question as addressed to the Bedouins.
+- **R05-10:** The passage does not say whom the men cursed, and the sentence about boldness toward the Kufan is unclear. Talha's encounter is `no response reported`.
+- **R05-11:** I split one exchange into two encounters by kind of matter. In the first, he also offers removal and retaliation, but I took the later value, `explains or persuades`.
+- **R05-13:**
+  - Two caliph labels appear in one scene. I coded only (س). The (ص) statement is not coded.
+  - The two men who urge killing are unnamed, and I read them as Companions.
+  - I coded two encounters: the group, and the two men.
+- **R05-14:** R08977 and R05396 tell the same happening with different persons, so each is logged. R00659 is not an encounter, because the caliph asks on his own initiative.
+- **R05-15:** The response is `no response reported`: he summons one man and laments the other. I coded both men as critics from the provinces.
+- **R05-12:** The supporters told to hold back are not logged.
+- **R05-17:** The second man's suggestion to r
+--- the check:
+ ~ R05-03, encounter 1: the summary has 53 words (the sheet allows 45)
+ ~ R05-10, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R05-11, encounter 1: the summary has 53 words (the sheet allows 45)
+ ~ R05-13, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R05-14, encounter 1: the summary has 52 words (the sheet allows 45)
+R05 mask: OK | events 18 | with an encounter 16 | encounters 30 | quotations exact 30, near 0, not found 0 | warnings 5

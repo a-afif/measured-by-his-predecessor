@@ -1,0 +1,2 @@
+ed838a60d46c79d0d92f511070acf59fcb76be992a3c08431e0b3882941c6f5b  method/masking-test-rule.md, frozen 29 Nov 2026, before any masked reading
+The first word of this file is the SHA-256 of the masking rule as it was frozen. make_masked_batches.py and run_response_reader.py (stage mask) run nothing if the rule no longer has it.

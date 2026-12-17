@@ -1,0 +1,36 @@
+R26 read1 | context 73624 | output 42705 | cache read 105707 | turns 6 | seconds 283 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9.
+
+Encounters: part 1 has 22 and part 2 has 25, so 47 in all.
+
+Cases the sheet did not foresee or that I could not place with confidence:
+- **R26-01:** I could not place the kind of al-Nu'man or Zur'a ibn al-Nu'man, so I used `other`.
+- **R26-02:** I was unsure of Sa'id ibn al-As's kind, because the passage does not say he held office then. I used `other`.
+- **R26-03:** The matter could be read as a complaint about officials or as a criticism of the caliph. I chose the criticism.
+- **R26-04:** Uthman's remark about Abd al-Rahman is not addressed to anyone, and no one is named as carrying the report. I logged it as `rebukes`.
+- **R26-05:** The Copt's request in R05841 reaches Umar only through Amr's letter, whose contents are not given. I logged it as a request, with Amr as the person.
+- **R26-06:**
+  - The passage R09026 holds the whole Mughira case.
+  - The speaker of "if you make it testimony, stone your companion" is written "ala". I read it as Ali, so that encounter is `unclear` on `while_caliph` and has no response reported.
+  - The outcome for al-Mughira is not told, so I logged `lets pass or pardons`.
+  - R00787 also holds the removal of al-Ala' and Utba's requests. I logged those here, and again in R26-14 from R00784.
+- **R26-06 and R26-11:** The tellings of Abu Bakra's second charge differ. In R26-06 Umar orders him punished with no outcome. In R26-11 Umar leaves him unflogged. I gave both the same `occasion_key` and said so in `cautions`.
+- **R26-07:** Abu Hurayra's dismissal gives no fault, so I logged no encounter for it.
+- **R26-08:** The passage opens mid-speech with no named speaker. I read it as Umar, and what Banu Adi asked is inferred from his reply.
+- **R26-10:** I logged no encounter. Delegations answer Umar's questions and he rules on the captives. His words that they "do not see" could be read as a rebuke to them.
+- **R26-12:** It is not clear whom "flog him" refers to, Sabra or Jundab. I logged only that Umar looked into the case.
+- **R26-15:** I logged no encounter. Mu'awiya speaks to the Companions at Uthman's request and nothing is put to Uthman.
+- **R26-16:** The contents of the Kufan letter are not given. Uthman ordered al-Anzi stripped, but the passage does not say he was flogged.
+- **R26-17:** The passage does not say who reported Abu Dharr to Uthman.
+- **R26-18:**
+  - The unnamed objectors, Hisham and Umm Salama are separate encounters.
+  - Aisha's has no response.
+  - Amr's earlier
+--- the check:
+ ~ R26-03, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R26-05, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R26-07, encounter 1: fixed penalty marked, but the response is 'removes from office'
+ ~ R26-09, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R26-11, encounter 1: the summary has 47 words (the sheet allows 45)
+R26 read1: OK | events 18 | with an encounter 16 | encounters 41 | quotations exact 41, near 0, not found 0 | warnings 5

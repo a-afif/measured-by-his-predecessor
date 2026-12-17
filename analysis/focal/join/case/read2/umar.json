@@ -1,0 +1,213 @@
+{
+ "caliph": "umar",
+ "reading": "read2",
+ "groups": [
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "OU010",
+    "OU023"
+   ],
+   "why": "Amr objects to retaliation against governors; Umar cites the Prophet."
+  },
+  {
+   "person": "Ammar ibn Yasir",
+   "group": [
+    "OU005",
+    "OU159"
+   ],
+   "why": "Kufans with Jarir call governor unskilled; Umar removes him, sends al-Mughira."
+  },
+  {
+   "person": "Ziyad ibn Hudayr",
+   "group": [
+    "OU071",
+    "OU245"
+   ],
+   "why": "Christian shaykh complains of tithe taken twice yearly; Umar writes to stop."
+  },
+  {
+   "person": "Abu Maryam al-Hanafi, judge",
+   "group": [
+    "OU029",
+    "OU211"
+   ],
+   "why": "Judge paid disputed dinar from his own money; Umar removes him."
+  },
+  {
+   "person": "Iyad ibn Ghanm",
+   "group": [
+    "OU168",
+    "OU099"
+   ],
+   "why": "Governor's fine living reported; set to herd sheep, then returned to post."
+  },
+  {
+   "person": "Said ibn Amir ibn Hudhaym, governor of Homs",
+   "group": [
+    "OU141",
+    "OU140"
+   ],
+   "why": "Homs complaint including his fits; Umar hears him and approves him."
+  },
+  {
+   "person": "Imran ibn Suwada",
+   "group": [
+    "OU146",
+    "OU147"
+   ],
+   "why": "One counsel visit listing what people hold against Umar, with answers."
+  },
+  {
+   "person": "Abu Hudayr, for Lakhm and Judham",
+   "group": [
+    "OU238",
+    "OU074"
+   ],
+   "why": "Objection at al-Jabiya to excluding Lakhm and Judham from the share."
+  },
+  {
+   "person": "men of Banu Thalaba",
+   "group": [
+    "OU173",
+    "OU105"
+   ],
+   "why": "Banu Thalaba object to their land made a protected pasture."
+  },
+  {
+   "person": "Banu Taghlib",
+   "group": [
+    "OU213",
+    "OU212"
+   ],
+   "why": "Taghlib refuse the name jizya; peace on doubled sadaqa."
+  },
+  {
+   "person": "those who wished to divide the conquered lands",
+   "group": [
+    "OU060",
+    "OU289"
+   ],
+   "why": "Consultation: group urges dividing the Sawad; Umar refuses for later Muslims."
+  },
+  {
+   "person": "Abd Allah ibn Umar",
+   "group": [
+    "OU128",
+    "OU236",
+    "OU244"
+   ],
+   "why": "Ibn Umar urges dying Umar to appoint a successor; Umar declines."
+  },
+  {
+   "person": "Uthman ibn Affan",
+   "group": [
+    "OU062",
+    "OU179"
+   ],
+   "why": "Uthman asks return of banished al-Hakam; Umar refuses."
+  },
+  {
+   "person": "Utba ibn Ghazwan",
+   "group": [
+    "OU217",
+    "OU224"
+   ],
+   "why": "Utba asks leave to come for the pilgrimage; Umar grants it."
+  }
+ ],
+ "maybe": [
+  {
+   "maybe": [
+    "OU217",
+    "OU121"
+   ],
+   "why": "OU121 mainly his request to be excused from post, own exchange."
+  },
+  {
+   "maybe": [
+    "OU012",
+    "OU013"
+   ],
+   "why": "Both value Khalid's goods, but sums taken differ."
+  },
+  {
+   "maybe": [
+    "OU011",
+    "OU054"
+   ],
+   "why": "Both removal of Khalid, but reasons given may differ."
+  },
+  {
+   "maybe": [
+    "OU089",
+    "OU090"
+   ],
+   "why": "Request for leave versus commanders' report and recall letter."
+  },
+  {
+   "maybe": [
+    "OU021",
+    "OU284"
+   ],
+   "why": "Sea raiding leave; OU284 may be a separate letter."
+  },
+  {
+   "maybe": [
+    "OU081",
+    "OU131",
+    "OU253"
+   ],
+   "why": "Vague 'people' groups; answers differ, maybe separate occasions."
+  },
+  {
+   "maybe": [
+    "OU251",
+    "OU252"
+   ],
+   "why": "One man versus several people; different persons."
+  },
+  {
+   "maybe": [
+    "OU275",
+    "OU034"
+   ],
+   "why": "Same whip story; unsure narrator's grandfather is Malik al-Dar."
+  },
+  {
+   "maybe": [
+    "OU040",
+    "OU181"
+   ],
+   "why": "Quraysh held back, but complaint and leave request may differ."
+  },
+  {
+   "maybe": [
+    "OU178",
+    "OU075"
+   ],
+   "why": "Al-Numan wishes to fight, not collect; unsure same occasion."
+  },
+  {
+   "maybe": [
+    "OU261",
+    "OU263"
+   ],
+   "why": "Same Qudama affair, but different matters of Abu Hurayra."
+  },
+  {
+   "maybe": [
+    "OU156",
+    "OU157"
+   ],
+   "why": "OU157 is plea for pardon after decision, own exchange."
+  },
+  {
+   "maybe": [
+    "OU031",
+    "OU277"
+   ],
+   "why": "Al-Ahnaf for delegation, but different requests."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+R08 read1 | context 59566 | output 33810 | cache read 85906 | turns 6 | seconds 226 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote 9 lines in part 1 and 9 lines in part 2. I ran no check.
+
+The files are `out-part1.jsonl` and `out-part2.jsonl`. Part 1 has 11 encounters and part 2 has 17.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R08-03:** The passage names neither the caliph nor the speakers. I put Uthman as a guess, and it may be Umar. The speakers' kind is `other`.
+- **R08-02:** The man's words are praise, not an objection. I logged an encounter because Umar takes them up with him, and gave the matter `other`.
+- **R08-07:** The passage opens mid-scene, so the first speaker's words are missing. That first encounter is uncertain.
+- **R08-10:** The Ali encounter is a reading. Ali raises nothing; Uthman's words to him are taken as taking up his conduct.
+- **R08-11:**
+  - The passage tells the first Egyptian visit and the return with the letter in different ways. I logged six encounters.
+  - Ibn Maslama's refusal to turn the Egyptians back is told only in R04113.
+  - Ibn Maslama's kind (`an official`) is a reading.
+- **R08-12:** In R08297 it is unclear whom Amr ibn Ma'dikarib addressed and who replied. I read Umar from the sentence before.
+- **R08-13:** Humran's status as an official when sent to Kufa is a reading. R08942 and R03277 tell his dismissal differently.
+- **R08-15:** The passage does not say what Umar decided about the seller's complaint. It tells only the horse tax that followed, so I logged `no response reported`. Ya'la's office is inferred from Umar's words about taking alms.
+- **R08-17:** Khalid's remark could be an objection or just a comment on the search. No reply is told.
+- **R08-06:** I read the chiefs' fear of enslavement as an objection to a measure. That Umar gave up the plan is implied, not stated.
+- **R08-01:** Umar gives a reason and also blames Hafsa, so I took `rebukes`, the later item of list D.
+- **R08-05:** Umar's later words to the old man are folded into one encounter.
+- **R08-09 and R08-16:** I logged no encounter in either.
+--- the check:
+ ~ R08-02, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R08-05, encounter 1: the summary has 55 words (the sheet allows 45)
+ ~ R08-11, encounter 2: the summary has 50 words (the sheet allows 45)
+ ~ R08-18, encounter 1: the summary has 47 words (the sheet allows 45)
+R08 read1: OK | events 18 | with an encounter 16 | encounters 28 | quotations exact 28, near 0, not found 0 | warnings 4

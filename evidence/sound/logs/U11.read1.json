@@ -1,0 +1,41 @@
+{
+ "batch": "U11",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 372,
+ "turns": 31,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 120525,
+ "cache_read_input_tokens": 302160,
+ "output_tokens": 58150,
+ "context": 120537,
+ "cost_usd_at_list_price": 1.0940311,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 21,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 58150,
+   "cacheReadInputTokens": 302160,
+   "cacheCreationInputTokens": 120525,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 24,
+ "images": 25,
+ "parts_written": [
+  "U11.p1.jsonl",
+  "U11.p2.jsonl",
+  "U11.p3.jsonl"
+ ],
+ "reply": "I've written all three part files, so the only thing left is this report.\n\n**Lines written:** part 1 has 27, part 2 has 42, and part 3 has 36. That is 105 in all.\n\n**Acts of leading:** 14 in part 1, 14 in part 2 and 20 in part 3, so 48 in all. The rest are short lines.\n\n**Not read with confidence** (report in brackets):\n- (233) Printed as 223 in the body (a misprint). I numbered it 233 by sequence. Some grading words in its footnote were hard to read.\n- (235) The sources and chain in the footnote are mixed together. I copied them as well as I could.\n- (275) The wording of Albani's verdicts is partly uncertain, as is the page reference \"ج6 ص 1013\".\n- (315) The reference numbers for Ibn Zanjuwayh (1/ 71، 20، 1510، 1548) are uncertain. The footnote stands on the tail page, which I used only to read it.\n- (307) The footnote begins \"فتح الباري: قال الحافظ ابن حجر…\", so I copied that as the source. This is an unusual form.\n- (276) The footnote also holds a comment by Albani on Umar's reasoning. I left it out of `grading_text` because it is not a verdict on the chain.\n\n**What the sheet did not foresee:**\n- Two reports have odd numbers. The body of the page prints 233 as \"223\" and 298 as \"289\". I numbered both by sequence. The number \"304 ز\" is a second report 304 and I used it as printed.\n- The unnumbered comments on pages 119 and 120 are the compiler's, so I did not log them. They include the Umar-wounded passage on prayer.\n- A great many reports are rulings on worship (wiping over socks, recitation, prostration). I treated these as not acts of leading, with judgment calls where there was doubt.\n- Some borderline reports I kept as acts and marked in `cautions`. They are 213, 224, 230, 248, 250, 253, 255, 283, 284, 291, 292, 295, 303 and 308.\n- Several reports record the same happening (the ban on prayer after Asr in 273 to 276; the night prayer in 300 and 302; the prayer for rain in 305 and 306). I gave each group a shared `occasion_key` so they can be joined."
+}

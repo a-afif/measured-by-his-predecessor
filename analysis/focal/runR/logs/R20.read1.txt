@@ -1,0 +1,22 @@
+R20 read1 | context 53426 | output 19374 | cache read 91555 | turns 6 | seconds 133 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote 9 lines in part 1 and 8 lines in part 2. They hold 8 encounters in part 1 and 9 in part 2, 17 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R20-01:** R06482 and R06758 tell only that Umar questioned Abu Musa. R01956 adds that Umar kept the slave girl, which I coded as `penalises or exiles`. I wrote two encounters for Abu Musa with the same `occasion_key`. I also logged a third for Dabba, read from "no welcome" in R01956 as `rebukes`. That reading is uncertain.
+- **R20-03:** I logged no encounter. Unnamed people say his blood is lawful, and this reaches Uthman only because he sent a man to listen.
+- **R20-05:** I logged no encounter. Bashir declines Uthman's offered grant, and I read that as declining a gift, not an objection.
+- **R20-07:** R02397 says the sounder report has him returned to prison until he died. That would be a penalty, but I coded `lets pass or pardons` from the main telling and R02395. I also chose `other` as the kind of person.
+- **R20-09:** Ibn Abi Sarh's request for leave to raid Ifriqiya is logged as an encounter, though the sheet excludes fighting itself. R05918 does not name him, so I read it with R05917.
+- **R20-11:** I merged R03940, which tells no words from Umar, with R01996. The kind of person (`other`) is a choice.
+- **R20-12:** Marwan's kind (`other`) is a choice. His sword offer is in R01399 only.
+- **R20-13:** Three encounters (Ibn Abi Hudhayfa, Ammar, Ibn Abi Sarh). Ammar's response (`lets pass or pardons`) is read from his being sent for, not punished. Uthman's apology to Ammar is not logged.
+- **R20-06:** I split the letter episode from the pasture as a second encounter with `a measure of the caliph`. It could instead be read as a criticism of the caliph himself.
+- **R20-10:** Abd al-Rahman's "begin with yourself" is advice Umar asked for, so I logged no encounter.
+- **R20-16:** Abu Thawr's kind (`other`) is a choice.
+--- the check:
+ ~ R20-01, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R20-01, encounter 2: the summary has 53 words (the sheet allows 45)
+ ~ R20-06, encounter 2: the summary has 47 words (the sheet allows 45)
+ ~ R20-11, encounter 1: the summary has 46 words (the sheet allows 45)
+R20 read1: OK | events 17 | with an encounter 11 | encounters 17 | quotations exact 16, near 1, not found 0 | warnings 4

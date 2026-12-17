@@ -1,0 +1,30 @@
+R33 read1 | context 56397 | output 31946 | cache read 84341 | turns 6 | seconds 213 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9.
+
+Encounters: 14 in part 1 and 13 in part 2, so 27 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R33-01:** I logged the people of Madinah as an encounter, with no response reported. They report provincial letters against governors, and Uthman asks their advice and sends envoys. The "Muhammad and Talha" words in the passage are unclear. Ibn Abi Sarh's letter about Ammar is addressed to the people, not clearly to Uthman.
+- **R33-03:** The tellings differ. In R02281 and R02282 Ibn Abbas objects and the woman is spared. In R02286 Ali objects and she is stoned before the messenger arrives. I wrote two encounters with one occasion_key.
+- **R33-04:** I read "Kab" as Kab al-Ahbar, so not a Companion. I logged no encounter for Umar's general speech to the story-tellers, because it names no one.
+- **R33-05:** The passage does not name the caliph. I took him to be Uthman from the event.
+- **R33-06:**
+  - The passage does not say the people below the house came from the provinces. I used "a critic from the provinces" on the rule for men who have come against the caliph.
+  - Talha's unreturned greeting is logged as matter "other", with the response "rebukes".
+  - I did not log al-Ashtar's remark to the crowd.
+- **R33-07:** Jabala's standing as a Companion is not stated, so his kind is "other". The shot that killed the man of Aslam is credited to a slave of Marwan, not to an order of Uthman.
+- **R33-08:** I logged no encounter. The exchange is between Abu Dharr, a man and a youth, and nothing reaches Uthman.
+- **R33-09:** Nothing in the passage shows whether Umar was yet caliph, so while_caliph is "unclear". I took the speaker to be Malik al-Dar from the chain.
+- **R33-10:** I logged no encounter. It is an anger-and-regret scene, and Ibn Hunayf's closing words could be read as advice, which I did not.
+- **R33-11:** The text of Umar's remark before the gift is garbled. I took the response from the gifts that follow, as "lets pass or pardons".
+- **R33-12:** I split the Egyptians' complaints into two encounters, one for measures and one for criticism of Uthman himself. This is a report of Abu Mikhnaf.
+- **R33-13:** The speaker to Umar about Iyad is unnamed. For al-Walid I took "removes from office" as the later response and set fixed_penalty to yes for the flogging. The sheet does not say how to treat this pair.
+- **R33-14:** I read al-Ashtar's repentance as an apology, so the matter is
+--- the check:
+ ~ R33-05, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R33-13, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R33-13, encounter 2: fixed penalty marked, but the response is 'removes from office'
+ ~ R33-14, encounter 2: fixed penalty marked, but the response is 'removes from office'
+ ~ R33-16, encounter 1: the summary has 51 words (the sheet allows 45)
+R33 read1: OK | events 18 | with an encounter 15 | encounters 26 | quotations exact 25, near 1, not found 0 | warnings 5

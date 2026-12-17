@@ -1,0 +1,41 @@
+{
+ "batch": "T12",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 182,
+ "turns": 29,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 78041,
+ "cache_read_input_tokens": 220470,
+ "output_tokens": 26779,
+ "context": 78053,
+ "cost_usd_at_list_price": 0.6022145999999999,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 18,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 26779,
+   "cacheReadInputTokens": 220470,
+   "cacheCreationInputTokens": 78041,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 22,
+ "images": 23,
+ "parts_written": [
+  "T12.p1.jsonl",
+  "T12.p2.jsonl",
+  "T12.p3.jsonl"
+ ],
+ "reply": "All three part files are written, so I'm only giving the final report now.\n\n**Lines written:** part 1 has 11, part 2 has 17, part 3 has 17.\n\n**Acts of leading:**\n- Part 1: 4 (reports 282, 290, 291, 292).\n- Part 2: 4 (293, 307, 308, 309). Report 298 has a full line but is not an act, because it records an objection made away from the caliph.\n- Part 3: 5 (314, 320, 323, 324, 325). Report 314 is logged under Umar.\n\n**Words I could not read with confidence in a footnote:**\n- 282: the printed source reads \"سنته\"; I copied it as printed.\n- 292: the printed spelling is \"ابن أبي شيبه\"; I copied it as printed.\n- 307: the final verdict \"وصحّحه الألباني\" comes after a different source (Ibn Majah, via Ubada ibn al-Samit). It may not refer to this report.\n- 309: I read the source numbers as (٢٣٠٠) and (٢٠٣١) and the page reference as (٢/٢٠٨).\n- 320: the footnote gives only \"وإسناده حسن\" as the verdict. I wrote it without the opening \"قلت\" because it follows the compiler's comments on narrators.\n- 325: the verdict \"فيكون إسناده ليس بالقائم\" is copied as I read it.\n\n**What the sheet did not foresee:**\n- **Private-law disputes:** the sheet sets aside private-law rulings but also counts a matter brought before the caliph as responding. I logged a dispute put before Uthman as an act and flagged it in `cautions` (290, 292, 293, 307, 308, 323, 324). Plain legal opinions given to someone who asked, and rulings with no person bringing the matter, got the short line.\n- **Reports with no matching response value:** for several of these (290, 293, 308) the response value is only the nearest fit, and I said so in `cautions`.\n- **Report 291:** it differs slightly from 290 and rests on Ma'mar's \"it reached me\" that Uthman sent the arbiters.\n- **Report 325:** its body only refers back to the earlier report, so its act is taken from 324.\n- **Report 314:** it shows Umar consulting, with Uthman as a respondent.\n- **Report 301:** the ruler is Umar ibn Abd al-Aziz, not Uthman.\n- **Pages without reports:** pages 184, 186, 197 and 198 carry only a watermark or a chapter title, and I logged nothing for them. Tail page 205 is a chapter title.\n- **Footnote 288:** it runs on from page 188 to 189; I did not need it, since 288 is a short line."
+}

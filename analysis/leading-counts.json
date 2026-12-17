@@ -1,0 +1,2505 @@
+{
+ "_meta": {
+  "what": "counts of what the tradition tells about leading; not weighed by chains",
+  "ways": {
+   "all": "every event",
+   "no_sayf": "without events told by Sayf ibn Umar alone",
+   "strict": "kept only if one report names a transmitter and neither that name nor its recorded chain names Sayf ibn Umar, al-Waqidi or Abu Mikhnaf"
+  },
+  "caliph": "the caliph field of events.csv; 'total' adds Umar, Uthman and both",
+  "years_of_rule": {
+   "Umar": 10.5,
+   "Uthman": 12.0
+  },
+  "fixed_totals": {
+   "events in which the caliph acts": {
+    "Umar": 1666,
+    "Uthman": 633,
+    "both": 40
+   },
+   "consultations confirmed": 198,
+   "comparisons confirmed": 80,
+   "expansion decisions": 36,
+   "accession reports": 53,
+   "paired acts read": 292,
+   "paired acts of the eleven kinds": 233,
+   "oversight occasions": 89,
+   "oversight occasions with an act": {
+    "Umar": 53,
+    "Uthman": 19
+   },
+   "confronting occasions (summons or penalty)": {
+    "Umar": 20,
+    "Uthman": 3
+   },
+   "confronting occasions with the wealth reckonings": {
+    "Umar": 26,
+    "Uthman": 3
+   },
+   "occasions with an act, with the wealth reckonings": {
+    "Umar": 58,
+    "Uthman": 19
+   }
+  },
+  "events_set_aside_in_strict_by_the_chain_text_only": 5,
+  "recodings_after_review": [
+   "EV-UMA-OFF-Basra-01-E20",
+   "EV-UTH-OFF-Basra-01-E09",
+   "EV-UTH-OFF-Kufa-01-E03",
+   "EV-UTH-OFF-Kufa-01-E07"
+  ]
+ },
+ "record": {
+  "all": {
+   "Umar": {
+    "caliph acts": 1666,
+    "events": 2031
+   },
+   "Uthman": {
+    "caliph acts": 633,
+    "events": 1078
+   },
+   "both": {
+    "caliph acts": 40,
+    "events": 79
+   },
+   "total": {
+    "caliph acts": 2339,
+    "events": 3188
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "caliph acts": 1511,
+    "events": 1808
+   },
+   "Uthman": {
+    "caliph acts": 554,
+    "events": 969
+   },
+   "both": {
+    "caliph acts": 38,
+    "events": 76
+   },
+   "total": {
+    "caliph acts": 2103,
+    "events": 2853
+   }
+  },
+  "strict": {
+   "Umar": {
+    "caliph acts": 1152,
+    "events": 1342
+   },
+   "Uthman": {
+    "caliph acts": 340,
+    "events": 610
+   },
+   "both": {
+    "caliph acts": 26,
+    "events": 59
+   },
+   "total": {
+    "caliph acts": 1518,
+    "events": 2011
+   }
+  }
+ },
+ "instruments": {
+  "all": {
+   "Umar": {
+    "Hajj accountability session": 3,
+    "_n": 1666,
+    "appointment": 201,
+    "appointment terms": 49,
+    "complaint heard": 98,
+    "confiscation or sharing of wealth": 45,
+    "consultation": 171,
+    "fiscal or legal ruling": 351,
+    "handling of a critic": 34,
+    "inspection or envoy": 32,
+    "land grant or reserved pasture": 46,
+    "letter of instruction": 496,
+    "letter of query or reprimand": 38,
+    "public address": 135,
+    "punishment": 95,
+    "removal": 54,
+    "revenue target or remittance": 15,
+    "rotation": 13,
+    "separation of military and fiscal posts": 5,
+    "stipend or grant decision": 190,
+    "summons to Madinah": 36,
+    "wealth recorded or audited": 16
+   },
+   "Uthman": {
+    "Hajj accountability session": 1,
+    "_n": 633,
+    "appointment": 77,
+    "appointment terms": 11,
+    "complaint heard": 67,
+    "confiscation or sharing of wealth": 6,
+    "consultation": 69,
+    "fiscal or legal ruling": 38,
+    "handling of a critic": 150,
+    "inspection or envoy": 30,
+    "land grant or reserved pasture": 30,
+    "letter of instruction": 119,
+    "letter of query or reprimand": 4,
+    "public address": 115,
+    "punishment": 55,
+    "removal": 27,
+    "revenue target or remittance": 5,
+    "rotation": 4,
+    "separation of military and fiscal posts": 3,
+    "stipend or grant decision": 72,
+    "summons to Madinah": 23,
+    "wealth recorded or audited": 1
+   },
+   "both": {
+    "_n": 40,
+    "appointment": 4,
+    "appointment terms": 3,
+    "complaint heard": 1,
+    "confiscation or sharing of wealth": 1,
+    "consultation": 3,
+    "fiscal or legal ruling": 13,
+    "handling of a critic": 2,
+    "land grant or reserved pasture": 5,
+    "letter of instruction": 3,
+    "public address": 1,
+    "punishment": 1,
+    "removal": 2,
+    "stipend or grant decision": 3
+   },
+   "total": {
+    "Hajj accountability session": 4,
+    "_n": 2339,
+    "appointment": 282,
+    "appointment terms": 63,
+    "complaint heard": 166,
+    "confiscation or sharing of wealth": 52,
+    "consultation": 243,
+    "fiscal or legal ruling": 402,
+    "handling of a critic": 186,
+    "inspection or envoy": 62,
+    "land grant or reserved pasture": 81,
+    "letter of instruction": 618,
+    "letter of query or reprimand": 42,
+    "public address": 251,
+    "punishment": 151,
+    "removal": 83,
+    "revenue target or remittance": 20,
+    "rotation": 17,
+    "separation of military and fiscal posts": 8,
+    "stipend or grant decision": 265,
+    "summons to Madinah": 59,
+    "wealth recorded or audited": 17
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "Hajj accountability session": 3,
+    "_n": 1511,
+    "appointment": 177,
+    "appointment terms": 45,
+    "complaint heard": 93,
+    "confiscation or sharing of wealth": 40,
+    "consultation": 153,
+    "fiscal or legal ruling": 333,
+    "handling of a critic": 34,
+    "inspection or envoy": 32,
+    "land grant or reserved pasture": 44,
+    "letter of instruction": 434,
+    "letter of query or reprimand": 34,
+    "public address": 120,
+    "punishment": 91,
+    "removal": 50,
+    "revenue target or remittance": 15,
+    "rotation": 9,
+    "separation of military and fiscal posts": 4,
+    "stipend or grant decision": 175,
+    "summons to Madinah": 34,
+    "wealth recorded or audited": 15
+   },
+   "Uthman": {
+    "_n": 554,
+    "appointment": 65,
+    "appointment terms": 11,
+    "complaint heard": 60,
+    "confiscation or sharing of wealth": 6,
+    "consultation": 62,
+    "fiscal or legal ruling": 36,
+    "handling of a critic": 136,
+    "inspection or envoy": 27,
+    "land grant or reserved pasture": 27,
+    "letter of instruction": 99,
+    "letter of query or reprimand": 4,
+    "public address": 89,
+    "punishment": 45,
+    "removal": 24,
+    "revenue target or remittance": 5,
+    "rotation": 4,
+    "separation of military and fiscal posts": 3,
+    "stipend or grant decision": 64,
+    "summons to Madinah": 22,
+    "wealth recorded or audited": 1
+   },
+   "both": {
+    "_n": 38,
+    "appointment": 3,
+    "appointment terms": 3,
+    "complaint heard": 1,
+    "confiscation or sharing of wealth": 1,
+    "consultation": 3,
+    "fiscal or legal ruling": 13,
+    "handling of a critic": 2,
+    "land grant or reserved pasture": 5,
+    "letter of instruction": 2,
+    "public address": 1,
+    "punishment": 1,
+    "removal": 2,
+    "stipend or grant decision": 3
+   },
+   "total": {
+    "Hajj accountability session": 3,
+    "_n": 2103,
+    "appointment": 245,
+    "appointment terms": 59,
+    "complaint heard": 154,
+    "confiscation or sharing of wealth": 47,
+    "consultation": 218,
+    "fiscal or legal ruling": 382,
+    "handling of a critic": 172,
+    "inspection or envoy": 59,
+    "land grant or reserved pasture": 76,
+    "letter of instruction": 535,
+    "letter of query or reprimand": 38,
+    "public address": 210,
+    "punishment": 137,
+    "removal": 76,
+    "revenue target or remittance": 20,
+    "rotation": 13,
+    "separation of military and fiscal posts": 7,
+    "stipend or grant decision": 242,
+    "summons to Madinah": 56,
+    "wealth recorded or audited": 16
+   }
+  },
+  "strict": {
+   "Umar": {
+    "Hajj accountability session": 3,
+    "_n": 1152,
+    "appointment": 110,
+    "appointment terms": 36,
+    "complaint heard": 79,
+    "confiscation or sharing of wealth": 34,
+    "consultation": 124,
+    "fiscal or legal ruling": 273,
+    "handling of a critic": 24,
+    "inspection or envoy": 26,
+    "land grant or reserved pasture": 37,
+    "letter of instruction": 339,
+    "letter of query or reprimand": 23,
+    "public address": 96,
+    "punishment": 75,
+    "removal": 39,
+    "revenue target or remittance": 10,
+    "rotation": 5,
+    "separation of military and fiscal posts": 3,
+    "stipend or grant decision": 137,
+    "summons to Madinah": 26,
+    "wealth recorded or audited": 11
+   },
+   "Uthman": {
+    "_n": 340,
+    "appointment": 38,
+    "appointment terms": 5,
+    "complaint heard": 37,
+    "confiscation or sharing of wealth": 2,
+    "consultation": 42,
+    "fiscal or legal ruling": 30,
+    "handling of a critic": 85,
+    "inspection or envoy": 16,
+    "land grant or reserved pasture": 19,
+    "letter of instruction": 45,
+    "letter of query or reprimand": 2,
+    "public address": 57,
+    "punishment": 25,
+    "removal": 16,
+    "revenue target or remittance": 4,
+    "rotation": 2,
+    "separation of military and fiscal posts": 2,
+    "stipend or grant decision": 39,
+    "summons to Madinah": 14,
+    "wealth recorded or audited": 1
+   },
+   "both": {
+    "_n": 26,
+    "appointment": 2,
+    "appointment terms": 1,
+    "complaint heard": 1,
+    "confiscation or sharing of wealth": 1,
+    "consultation": 3,
+    "fiscal or legal ruling": 11,
+    "handling of a critic": 2,
+    "land grant or reserved pasture": 5,
+    "letter of instruction": 1,
+    "public address": 1,
+    "punishment": 1,
+    "removal": 1,
+    "stipend or grant decision": 1
+   },
+   "total": {
+    "Hajj accountability session": 3,
+    "_n": 1518,
+    "appointment": 150,
+    "appointment terms": 42,
+    "complaint heard": 117,
+    "confiscation or sharing of wealth": 37,
+    "consultation": 169,
+    "fiscal or legal ruling": 314,
+    "handling of a critic": 111,
+    "inspection or envoy": 42,
+    "land grant or reserved pasture": 61,
+    "letter of instruction": 385,
+    "letter of query or reprimand": 25,
+    "public address": 154,
+    "punishment": 101,
+    "removal": 56,
+    "revenue target or remittance": 14,
+    "rotation": 7,
+    "separation of military and fiscal posts": 5,
+    "stipend or grant decision": 177,
+    "summons to Madinah": 40,
+    "wealth recorded or audited": 12
+   }
+  }
+ },
+ "consultation_initiated": {
+  "all": {
+   "Umar": {
+    "_n": 138,
+    "advice volunteered": 38,
+    "caliph asks": 97,
+    "unclear": 3
+   },
+   "Uthman": {
+    "_n": 58,
+    "advice volunteered": 13,
+    "caliph asks": 43,
+    "unclear": 2
+   },
+   "both": {
+    "_n": 2,
+    "caliph asks": 2
+   },
+   "total": {
+    "_n": 198,
+    "advice volunteered": 51,
+    "caliph asks": 142,
+    "unclear": 5
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 124,
+    "advice volunteered": 38,
+    "caliph asks": 84,
+    "unclear": 2
+   },
+   "Uthman": {
+    "_n": 51,
+    "advice volunteered": 11,
+    "caliph asks": 39,
+    "unclear": 1
+   },
+   "both": {
+    "_n": 2,
+    "caliph asks": 2
+   },
+   "total": {
+    "_n": 177,
+    "advice volunteered": 49,
+    "caliph asks": 125,
+    "unclear": 3
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 101,
+    "advice volunteered": 31,
+    "caliph asks": 70
+   },
+   "Uthman": {
+    "_n": 36,
+    "advice volunteered": 5,
+    "caliph asks": 30,
+    "unclear": 1
+   },
+   "both": {
+    "_n": 2,
+    "caliph asks": 2
+   },
+   "total": {
+    "_n": 139,
+    "advice volunteered": 36,
+    "caliph asks": 102,
+    "unclear": 1
+   }
+  }
+ },
+ "consultation_forum": {
+  "all": {
+   "Umar": {
+    "_n": 138,
+    "by letter": 4,
+    "named group": 13,
+    "one person": 37,
+    "open assembly": 21,
+    "unclear": 63
+   },
+   "Uthman": {
+    "_n": 58,
+    "named group": 13,
+    "one person": 22,
+    "open assembly": 5,
+    "unclear": 18
+   },
+   "both": {
+    "_n": 2,
+    "one person": 1,
+    "unclear": 1
+   },
+   "total": {
+    "_n": 198,
+    "by letter": 4,
+    "named group": 26,
+    "one person": 60,
+    "open assembly": 26,
+    "unclear": 82
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 124,
+    "by letter": 3,
+    "named group": 13,
+    "one person": 37,
+    "open assembly": 12,
+    "unclear": 59
+   },
+   "Uthman": {
+    "_n": 51,
+    "named group": 13,
+    "one person": 20,
+    "open assembly": 2,
+    "unclear": 16
+   },
+   "both": {
+    "_n": 2,
+    "one person": 1,
+    "unclear": 1
+   },
+   "total": {
+    "_n": 177,
+    "by letter": 3,
+    "named group": 26,
+    "one person": 58,
+    "open assembly": 14,
+    "unclear": 76
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 101,
+    "by letter": 2,
+    "named group": 9,
+    "one person": 31,
+    "open assembly": 8,
+    "unclear": 51
+   },
+   "Uthman": {
+    "_n": 36,
+    "named group": 9,
+    "one person": 13,
+    "open assembly": 2,
+    "unclear": 12
+   },
+   "both": {
+    "_n": 2,
+    "one person": 1,
+    "unclear": 1
+   },
+   "total": {
+    "_n": 139,
+    "by letter": 2,
+    "named group": 18,
+    "one person": 45,
+    "open assembly": 10,
+    "unclear": 64
+   }
+  }
+ },
+ "consultation_topic": {
+  "all": {
+   "Umar": {
+    "_n": 138,
+    "administration": 18,
+    "appointment or removal": 6,
+    "conduct of the caliph": 5,
+    "legal or ritual ruling": 38,
+    "other": 5,
+    "succession": 15,
+    "war and expansion": 23,
+    "wealth and distribution": 28
+   },
+   "Uthman": {
+    "_n": 58,
+    "administration": 1,
+    "appointment or removal": 6,
+    "complaint or dissent": 23,
+    "conduct of the caliph": 6,
+    "legal or ritual ruling": 8,
+    "other": 5,
+    "war and expansion": 4,
+    "wealth and distribution": 5
+   },
+   "both": {
+    "_n": 2,
+    "administration": 1,
+    "legal or ritual ruling": 1
+   },
+   "total": {
+    "_n": 198,
+    "administration": 20,
+    "appointment or removal": 12,
+    "complaint or dissent": 23,
+    "conduct of the caliph": 11,
+    "legal or ritual ruling": 47,
+    "other": 10,
+    "succession": 15,
+    "war and expansion": 27,
+    "wealth and distribution": 33
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 124,
+    "administration": 16,
+    "appointment or removal": 6,
+    "conduct of the caliph": 4,
+    "legal or ritual ruling": 37,
+    "other": 5,
+    "succession": 15,
+    "war and expansion": 18,
+    "wealth and distribution": 23
+   },
+   "Uthman": {
+    "_n": 51,
+    "appointment or removal": 6,
+    "complaint or dissent": 20,
+    "conduct of the caliph": 5,
+    "legal or ritual ruling": 7,
+    "other": 5,
+    "war and expansion": 4,
+    "wealth and distribution": 4
+   },
+   "both": {
+    "_n": 2,
+    "administration": 1,
+    "legal or ritual ruling": 1
+   },
+   "total": {
+    "_n": 177,
+    "administration": 17,
+    "appointment or removal": 12,
+    "complaint or dissent": 20,
+    "conduct of the caliph": 9,
+    "legal or ritual ruling": 45,
+    "other": 10,
+    "succession": 15,
+    "war and expansion": 22,
+    "wealth and distribution": 27
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 101,
+    "administration": 13,
+    "appointment or removal": 4,
+    "conduct of the caliph": 2,
+    "legal or ritual ruling": 34,
+    "other": 5,
+    "succession": 15,
+    "war and expansion": 9,
+    "wealth and distribution": 19
+   },
+   "Uthman": {
+    "_n": 36,
+    "appointment or removal": 4,
+    "complaint or dissent": 14,
+    "conduct of the caliph": 2,
+    "legal or ritual ruling": 7,
+    "other": 5,
+    "war and expansion": 1,
+    "wealth and distribution": 3
+   },
+   "both": {
+    "_n": 2,
+    "administration": 1,
+    "legal or ritual ruling": 1
+   },
+   "total": {
+    "_n": 139,
+    "administration": 14,
+    "appointment or removal": 8,
+    "complaint or dissent": 14,
+    "conduct of the caliph": 4,
+    "legal or ritual ruling": 42,
+    "other": 10,
+    "succession": 15,
+    "war and expansion": 10,
+    "wealth and distribution": 22
+   }
+  }
+ },
+ "consultation_outcome": {
+  "all": {
+   "Umar": {
+    "_n": 138,
+    "advisers differ and the caliph chooses": 26,
+    "decides against advice": 20,
+    "follows advice": 55,
+    "no decision reported": 37
+   },
+   "Uthman": {
+    "_n": 58,
+    "advisers differ and the caliph chooses": 8,
+    "decides against advice": 10,
+    "follows advice": 20,
+    "no decision reported": 20
+   },
+   "both": {
+    "_n": 2,
+    "follows advice": 1,
+    "no decision reported": 1
+   },
+   "total": {
+    "_n": 198,
+    "advisers differ and the caliph chooses": 34,
+    "decides against advice": 30,
+    "follows advice": 76,
+    "no decision reported": 58
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 124,
+    "advisers differ and the caliph chooses": 23,
+    "decides against advice": 18,
+    "follows advice": 51,
+    "no decision reported": 32
+   },
+   "Uthman": {
+    "_n": 51,
+    "advisers differ and the caliph chooses": 8,
+    "decides against advice": 8,
+    "follows advice": 18,
+    "no decision reported": 17
+   },
+   "both": {
+    "_n": 2,
+    "follows advice": 1,
+    "no decision reported": 1
+   },
+   "total": {
+    "_n": 177,
+    "advisers differ and the caliph chooses": 31,
+    "decides against advice": 26,
+    "follows advice": 70,
+    "no decision reported": 50
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 101,
+    "advisers differ and the caliph chooses": 18,
+    "decides against advice": 16,
+    "follows advice": 41,
+    "no decision reported": 26
+   },
+   "Uthman": {
+    "_n": 36,
+    "advisers differ and the caliph chooses": 6,
+    "decides against advice": 5,
+    "follows advice": 12,
+    "no decision reported": 13
+   },
+   "both": {
+    "_n": 2,
+    "follows advice": 1,
+    "no decision reported": 1
+   },
+   "total": {
+    "_n": 139,
+    "advisers differ and the caliph chooses": 24,
+    "decides against advice": 21,
+    "follows advice": 54,
+    "no decision reported": 40
+   }
+  }
+ },
+ "consultation_decided": {
+  "all": {
+   "Umar": {
+    "_n": 101,
+    "advisers differ and the caliph chooses": 26,
+    "decides against advice": 20,
+    "follows advice": 55
+   },
+   "Uthman": {
+    "_n": 38,
+    "advisers differ and the caliph chooses": 8,
+    "decides against advice": 10,
+    "follows advice": 20
+   },
+   "both": {
+    "_n": 1,
+    "follows advice": 1
+   },
+   "total": {
+    "_n": 140,
+    "advisers differ and the caliph chooses": 34,
+    "decides against advice": 30,
+    "follows advice": 76
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 92,
+    "advisers differ and the caliph chooses": 23,
+    "decides against advice": 18,
+    "follows advice": 51
+   },
+   "Uthman": {
+    "_n": 34,
+    "advisers differ and the caliph chooses": 8,
+    "decides against advice": 8,
+    "follows advice": 18
+   },
+   "both": {
+    "_n": 1,
+    "follows advice": 1
+   },
+   "total": {
+    "_n": 127,
+    "advisers differ and the caliph chooses": 31,
+    "decides against advice": 26,
+    "follows advice": 70
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 75,
+    "advisers differ and the caliph chooses": 18,
+    "decides against advice": 16,
+    "follows advice": 41
+   },
+   "Uthman": {
+    "_n": 23,
+    "advisers differ and the caliph chooses": 6,
+    "decides against advice": 5,
+    "follows advice": 12
+   },
+   "both": {
+    "_n": 1,
+    "follows advice": 1
+   },
+   "total": {
+    "_n": 99,
+    "advisers differ and the caliph chooses": 24,
+    "decides against advice": 21,
+    "follows advice": 54
+   }
+  }
+ },
+ "consultation_advisers": {
+  "all": {
+   "Umar": {
+    "advice taken: no": 36,
+    "advice taken: not stated": 44,
+    "advice taken: partly": 5,
+    "advice taken: yes": 75,
+    "adviser named": 160,
+    "how: asked by the caliph": 107,
+    "how: present in the group": 7,
+    "how: volunteered": 46,
+    "persons named": 43
+   },
+   "Uthman": {
+    "advice taken: no": 18,
+    "advice taken: not stated": 51,
+    "advice taken: partly": 8,
+    "advice taken: yes": 17,
+    "adviser named": 94,
+    "how: asked by the caliph": 52,
+    "how: present in the group": 6,
+    "how: volunteered": 36,
+    "persons named": 32
+   },
+   "both": {
+    "advice taken: yes": 1,
+    "adviser named": 1,
+    "how: asked by the caliph": 1,
+    "persons named": 1
+   },
+   "total": {
+    "advice taken: no": 54,
+    "advice taken: not stated": 95,
+    "advice taken: partly": 13,
+    "advice taken: yes": 93,
+    "adviser named": 255,
+    "how: asked by the caliph": 160,
+    "how: present in the group": 13,
+    "how: volunteered": 82,
+    "persons named": 59
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "advice taken: no": 33,
+    "advice taken: not stated": 37,
+    "advice taken: partly": 5,
+    "advice taken: yes": 71,
+    "adviser named": 146,
+    "how: asked by the caliph": 97,
+    "how: present in the group": 5,
+    "how: volunteered": 44,
+    "persons named": 42
+   },
+   "Uthman": {
+    "advice taken: no": 16,
+    "advice taken: not stated": 50,
+    "advice taken: partly": 8,
+    "advice taken: yes": 17,
+    "adviser named": 91,
+    "how: asked by the caliph": 51,
+    "how: present in the group": 6,
+    "how: volunteered": 34,
+    "persons named": 31
+   },
+   "both": {
+    "advice taken: yes": 1,
+    "adviser named": 1,
+    "how: asked by the caliph": 1,
+    "persons named": 1
+   },
+   "total": {
+    "advice taken: no": 49,
+    "advice taken: not stated": 87,
+    "advice taken: partly": 13,
+    "advice taken: yes": 89,
+    "adviser named": 238,
+    "how: asked by the caliph": 149,
+    "how: present in the group": 11,
+    "how: volunteered": 78,
+    "persons named": 57
+   }
+  },
+  "strict": {
+   "Umar": {
+    "advice taken: no": 20,
+    "advice taken: not stated": 31,
+    "advice taken: partly": 5,
+    "advice taken: yes": 52,
+    "adviser named": 108,
+    "how: asked by the caliph": 71,
+    "how: present in the group": 5,
+    "how: volunteered": 32,
+    "persons named": 37
+   },
+   "Uthman": {
+    "advice taken: no": 9,
+    "advice taken: not stated": 29,
+    "advice taken: partly": 7,
+    "advice taken: yes": 15,
+    "adviser named": 60,
+    "how: asked by the caliph": 31,
+    "how: present in the group": 6,
+    "how: volunteered": 23,
+    "persons named": 27
+   },
+   "both": {
+    "advice taken: yes": 1,
+    "adviser named": 1,
+    "how: asked by the caliph": 1,
+    "persons named": 1
+   },
+   "total": {
+    "advice taken: no": 29,
+    "advice taken: not stated": 60,
+    "advice taken: partly": 12,
+    "advice taken: yes": 68,
+    "adviser named": 169,
+    "how: asked by the caliph": 103,
+    "how: present in the group": 11,
+    "how: volunteered": 55,
+    "persons named": 50
+   }
+  }
+ },
+ "paired_reaction": {
+  "all": {
+   "Umar": {
+    "_n": 134,
+    "approval reported": 3,
+    "both approval and objection": 4,
+    "narrator's judgement only": 9,
+    "none reported": 71,
+    "objection at the time": 45,
+    "objection later, among the charges": 2,
+    "objection reported": 51
+   },
+   "Uthman": {
+    "_n": 99,
+    "approval reported": 2,
+    "both approval and objection": 15,
+    "narrator's judgement only": 4,
+    "none reported": 25,
+    "objection at the time": 47,
+    "objection later, among the charges": 6,
+    "objection reported": 68
+   },
+   "both": {},
+   "total": {
+    "_n": 233,
+    "approval reported": 5,
+    "both approval and objection": 19,
+    "narrator's judgement only": 13,
+    "none reported": 96,
+    "objection at the time": 92,
+    "objection later, among the charges": 8,
+    "objection reported": 119
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 131,
+    "approval reported": 3,
+    "both approval and objection": 4,
+    "narrator's judgement only": 8,
+    "none reported": 70,
+    "objection at the time": 44,
+    "objection later, among the charges": 2,
+    "objection reported": 50
+   },
+   "Uthman": {
+    "_n": 83,
+    "approval reported": 2,
+    "both approval and objection": 9,
+    "narrator's judgement only": 3,
+    "none reported": 22,
+    "objection at the time": 44,
+    "objection later, among the charges": 3,
+    "objection reported": 56
+   },
+   "both": {},
+   "total": {
+    "_n": 214,
+    "approval reported": 5,
+    "both approval and objection": 13,
+    "narrator's judgement only": 11,
+    "none reported": 92,
+    "objection at the time": 88,
+    "objection later, among the charges": 5,
+    "objection reported": 106
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 104,
+    "approval reported": 2,
+    "both approval and objection": 4,
+    "narrator's judgement only": 2,
+    "none reported": 55,
+    "objection at the time": 39,
+    "objection later, among the charges": 2,
+    "objection reported": 45
+   },
+   "Uthman": {
+    "_n": 45,
+    "approval reported": 2,
+    "both approval and objection": 7,
+    "narrator's judgement only": 1,
+    "none reported": 14,
+    "objection at the time": 20,
+    "objection later, among the charges": 1,
+    "objection reported": 28
+   },
+   "both": {},
+   "total": {
+    "_n": 149,
+    "approval reported": 4,
+    "both approval and objection": 11,
+    "narrator's judgement only": 3,
+    "none reported": 69,
+    "objection at the time": 59,
+    "objection later, among the charges": 3,
+    "objection reported": 73
+   }
+  }
+ },
+ "paired_precedent": {
+  "all": {
+   "Umar": {
+    "_n": 134,
+    "an earlier caliph's practice invoked": 14
+   },
+   "Uthman": {
+    "_n": 99,
+    "an earlier caliph's practice invoked": 32
+   },
+   "both": {},
+   "total": {
+    "_n": 233,
+    "an earlier caliph's practice invoked": 46
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 131,
+    "an earlier caliph's practice invoked": 13
+   },
+   "Uthman": {
+    "_n": 83,
+    "an earlier caliph's practice invoked": 28
+   },
+   "both": {},
+   "total": {
+    "_n": 214,
+    "an earlier caliph's practice invoked": 41
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 104,
+    "an earlier caliph's practice invoked": 10
+   },
+   "Uthman": {
+    "_n": 45,
+    "an earlier caliph's practice invoked": 18
+   },
+   "both": {},
+   "total": {
+    "_n": 149,
+    "an earlier caliph's practice invoked": 28
+   }
+  }
+ },
+ "paired_result": {
+  "all": {
+   "Umar": {
+    "_n": 134,
+    "act reversed or amended": 14,
+    "act stands": 60,
+    "not stated": 60
+   },
+   "Uthman": {
+    "_n": 99,
+    "act reversed or amended": 14,
+    "act stands": 29,
+    "not stated": 56
+   },
+   "both": {},
+   "total": {
+    "_n": 233,
+    "act reversed or amended": 28,
+    "act stands": 89,
+    "not stated": 116
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 131,
+    "act reversed or amended": 14,
+    "act stands": 59,
+    "not stated": 58
+   },
+   "Uthman": {
+    "_n": 83,
+    "act reversed or amended": 13,
+    "act stands": 27,
+    "not stated": 43
+   },
+   "both": {},
+   "total": {
+    "_n": 214,
+    "act reversed or amended": 27,
+    "act stands": 86,
+    "not stated": 101
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 104,
+    "act reversed or amended": 10,
+    "act stands": 50,
+    "not stated": 44
+   },
+   "Uthman": {
+    "_n": 45,
+    "act reversed or amended": 9,
+    "act stands": 15,
+    "not stated": 21
+   },
+   "both": {},
+   "total": {
+    "_n": 149,
+    "act reversed or amended": 19,
+    "act stands": 65,
+    "not stated": 65
+   }
+  }
+ },
+ "paired_by_type": {
+  "all": {
+   "Umar": {
+    "change in ritual or legal practice | acts": 4,
+    "change in ritual or legal practice | objection reported": 1,
+    "enlarging a mosque or taking property for it | acts": 2,
+    "enlarging a mosque or taking property for it | objection reported": 1,
+    "exile, beating or confinement of a named person | acts": 48,
+    "exile, beating or confinement of a named person | objection reported": 16,
+    "gift or stipend from public wealth | acts": 9,
+    "gift or stipend from public wealth | objection reported": 7,
+    "keeping or removing a governor under complaint | acts": 8,
+    "keeping or removing a governor under complaint | objection reported": 6,
+    "land grant | acts": 30,
+    "land grant | objection reported": 6,
+    "reserved pasture | acts": 13,
+    "reserved pasture | objection reported": 6,
+    "restriction on leaving Madinah | acts": 4,
+    "restriction on leaving Madinah | objection reported": 3,
+    "wealth to the caliph's kin or himself | acts": 16,
+    "wealth to the caliph's kin or himself | objection reported": 5
+   },
+   "Uthman": {
+    "appointment of a kinsman | acts": 5,
+    "appointment of a kinsman | objection reported": 5,
+    "change in ritual or legal practice | acts": 4,
+    "change in ritual or legal practice | objection reported": 2,
+    "enlarging a mosque or taking property for it | acts": 2,
+    "enlarging a mosque or taking property for it | objection reported": 2,
+    "exile, beating or confinement of a named person | acts": 30,
+    "exile, beating or confinement of a named person | objection reported": 20,
+    "gift or stipend from public wealth | acts": 1,
+    "gift or stipend from public wealth | objection reported": 1,
+    "keeping or removing a governor under complaint | acts": 9,
+    "keeping or removing a governor under complaint | objection reported": 8,
+    "land grant | acts": 13,
+    "land grant | objection reported": 2,
+    "reserved pasture | acts": 11,
+    "reserved pasture | objection reported": 11,
+    "restriction on leaving Madinah | acts": 1,
+    "the Qur'an text | acts": 5,
+    "the Qur'an text | objection reported": 4,
+    "wealth to the caliph's kin or himself | acts": 18,
+    "wealth to the caliph's kin or himself | objection reported": 13
+   },
+   "both": {},
+   "total": {
+    "appointment of a kinsman | acts": 5,
+    "appointment of a kinsman | objection reported": 5,
+    "change in ritual or legal practice | acts": 8,
+    "change in ritual or legal practice | objection reported": 3,
+    "enlarging a mosque or taking property for it | acts": 4,
+    "enlarging a mosque or taking property for it | objection reported": 3,
+    "exile, beating or confinement of a named person | acts": 78,
+    "exile, beating or confinement of a named person | objection reported": 36,
+    "gift or stipend from public wealth | acts": 10,
+    "gift or stipend from public wealth | objection reported": 8,
+    "keeping or removing a governor under complaint | acts": 17,
+    "keeping or removing a governor under complaint | objection reported": 14,
+    "land grant | acts": 43,
+    "land grant | objection reported": 8,
+    "reserved pasture | acts": 24,
+    "reserved pasture | objection reported": 17,
+    "restriction on leaving Madinah | acts": 5,
+    "restriction on leaving Madinah | objection reported": 3,
+    "the Qur'an text | acts": 5,
+    "the Qur'an text | objection reported": 4,
+    "wealth to the caliph's kin or himself | acts": 34,
+    "wealth to the caliph's kin or himself | objection reported": 18
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "change in ritual or legal practice | acts": 4,
+    "change in ritual or legal practice | objection reported": 1,
+    "enlarging a mosque or taking property for it | acts": 2,
+    "enlarging a mosque or taking property for it | objection reported": 1,
+    "exile, beating or confinement of a named person | acts": 48,
+    "exile, beating or confinement of a named person | objection reported": 16,
+    "gift or stipend from public wealth | acts": 9,
+    "gift or stipend from public wealth | objection reported": 7,
+    "keeping or removing a governor under complaint | acts": 8,
+    "keeping or removing a governor under complaint | objection reported": 6,
+    "land grant | acts": 28,
+    "land grant | objection reported": 6,
+    "reserved pasture | acts": 13,
+    "reserved pasture | objection reported": 6,
+    "restriction on leaving Madinah | acts": 3,
+    "restriction on leaving Madinah | objection reported": 2,
+    "wealth to the caliph's kin or himself | acts": 16,
+    "wealth to the caliph's kin or himself | objection reported": 5
+   },
+   "Uthman": {
+    "appointment of a kinsman | acts": 5,
+    "appointment of a kinsman | objection reported": 5,
+    "change in ritual or legal practice | acts": 3,
+    "change in ritual or legal practice | objection reported": 1,
+    "enlarging a mosque or taking property for it | acts": 2,
+    "enlarging a mosque or taking property for it | objection reported": 2,
+    "exile, beating or confinement of a named person | acts": 22,
+    "exile, beating or confinement of a named person | objection reported": 16,
+    "gift or stipend from public wealth | acts": 1,
+    "gift or stipend from public wealth | objection reported": 1,
+    "keeping or removing a governor under complaint | acts": 9,
+    "keeping or removing a governor under complaint | objection reported": 8,
+    "land grant | acts": 12,
+    "land grant | objection reported": 1,
+    "reserved pasture | acts": 9,
+    "reserved pasture | objection reported": 9,
+    "restriction on leaving Madinah | acts": 1,
+    "the Qur'an text | acts": 3,
+    "the Qur'an text | objection reported": 2,
+    "wealth to the caliph's kin or himself | acts": 16,
+    "wealth to the caliph's kin or himself | objection reported": 11
+   },
+   "both": {},
+   "total": {
+    "appointment of a kinsman | acts": 5,
+    "appointment of a kinsman | objection reported": 5,
+    "change in ritual or legal practice | acts": 7,
+    "change in ritual or legal practice | objection reported": 2,
+    "enlarging a mosque or taking property for it | acts": 4,
+    "enlarging a mosque or taking property for it | objection reported": 3,
+    "exile, beating or confinement of a named person | acts": 70,
+    "exile, beating or confinement of a named person | objection reported": 32,
+    "gift or stipend from public wealth | acts": 10,
+    "gift or stipend from public wealth | objection reported": 8,
+    "keeping or removing a governor under complaint | acts": 17,
+    "keeping or removing a governor under complaint | objection reported": 14,
+    "land grant | acts": 40,
+    "land grant | objection reported": 7,
+    "reserved pasture | acts": 22,
+    "reserved pasture | objection reported": 15,
+    "restriction on leaving Madinah | acts": 4,
+    "restriction on leaving Madinah | objection reported": 2,
+    "the Qur'an text | acts": 3,
+    "the Qur'an text | objection reported": 2,
+    "wealth to the caliph's kin or himself | acts": 32,
+    "wealth to the caliph's kin or himself | objection reported": 16
+   }
+  },
+  "strict": {
+   "Umar": {
+    "change in ritual or legal practice | acts": 4,
+    "change in ritual or legal practice | objection reported": 1,
+    "exile, beating or confinement of a named person | acts": 35,
+    "exile, beating or confinement of a named person | objection reported": 14,
+    "gift or stipend from public wealth | acts": 9,
+    "gift or stipend from public wealth | objection reported": 7,
+    "keeping or removing a governor under complaint | acts": 8,
+    "keeping or removing a governor under complaint | objection reported": 6,
+    "land grant | acts": 22,
+    "land grant | objection reported": 5,
+    "reserved pasture | acts": 12,
+    "reserved pasture | objection reported": 6,
+    "restriction on leaving Madinah | acts": 2,
+    "restriction on leaving Madinah | objection reported": 1,
+    "wealth to the caliph's kin or himself | acts": 12,
+    "wealth to the caliph's kin or himself | objection reported": 5
+   },
+   "Uthman": {
+    "appointment of a kinsman | acts": 2,
+    "appointment of a kinsman | objection reported": 2,
+    "change in ritual or legal practice | acts": 2,
+    "enlarging a mosque or taking property for it | acts": 1,
+    "enlarging a mosque or taking property for it | objection reported": 1,
+    "exile, beating or confinement of a named person | acts": 6,
+    "exile, beating or confinement of a named person | objection reported": 5,
+    "keeping or removing a governor under complaint | acts": 6,
+    "keeping or removing a governor under complaint | objection reported": 5,
+    "land grant | acts": 11,
+    "land grant | objection reported": 1,
+    "reserved pasture | acts": 5,
+    "reserved pasture | objection reported": 5,
+    "the Qur'an text | acts": 3,
+    "the Qur'an text | objection reported": 2,
+    "wealth to the caliph's kin or himself | acts": 9,
+    "wealth to the caliph's kin or himself | objection reported": 7
+   },
+   "both": {},
+   "total": {
+    "appointment of a kinsman | acts": 2,
+    "appointment of a kinsman | objection reported": 2,
+    "change in ritual or legal practice | acts": 6,
+    "change in ritual or legal practice | objection reported": 1,
+    "enlarging a mosque or taking property for it | acts": 1,
+    "enlarging a mosque or taking property for it | objection reported": 1,
+    "exile, beating or confinement of a named person | acts": 41,
+    "exile, beating or confinement of a named person | objection reported": 19,
+    "gift or stipend from public wealth | acts": 9,
+    "gift or stipend from public wealth | objection reported": 7,
+    "keeping or removing a governor under complaint | acts": 14,
+    "keeping or removing a governor under complaint | objection reported": 11,
+    "land grant | acts": 33,
+    "land grant | objection reported": 6,
+    "reserved pasture | acts": 17,
+    "reserved pasture | objection reported": 11,
+    "restriction on leaving Madinah | acts": 2,
+    "restriction on leaving Madinah | objection reported": 1,
+    "the Qur'an text | acts": 3,
+    "the Qur'an text | objection reported": 2,
+    "wealth to the caliph's kin or himself | acts": 21,
+    "wealth to the caliph's kin or himself | objection reported": 12
+   }
+  }
+ },
+ "comparisons_theme": {
+  "all": {
+   "Umar": {
+    "_n": 1,
+    "kin and appointments": 1
+   },
+   "Uthman": {
+    "_n": 38,
+    "campaigns and expansion": 1,
+    "continuity of practice": 14,
+    "handling of critics": 1,
+    "kin and appointments": 5,
+    "merit or rank": 1,
+    "other": 1,
+    "personal way of life": 1,
+    "ritual or legal practice": 1,
+    "severity and gentleness": 1,
+    "the people's attitude": 1,
+    "wealth and gifts": 11
+   },
+   "both": {
+    "_n": 41,
+    "campaigns and expansion": 2,
+    "continuity of practice": 21,
+    "kin and appointments": 2,
+    "personal way of life": 2,
+    "ritual or legal practice": 4,
+    "severity and gentleness": 3,
+    "the people's attitude": 2,
+    "wealth and gifts": 5
+   },
+   "total": {
+    "_n": 80,
+    "campaigns and expansion": 3,
+    "continuity of practice": 35,
+    "handling of critics": 1,
+    "kin and appointments": 8,
+    "merit or rank": 1,
+    "other": 1,
+    "personal way of life": 3,
+    "ritual or legal practice": 5,
+    "severity and gentleness": 4,
+    "the people's attitude": 3,
+    "wealth and gifts": 16
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 1,
+    "kin and appointments": 1
+   },
+   "Uthman": {
+    "_n": 35,
+    "continuity of practice": 14,
+    "kin and appointments": 5,
+    "merit or rank": 1,
+    "other": 1,
+    "personal way of life": 1,
+    "ritual or legal practice": 1,
+    "severity and gentleness": 1,
+    "the people's attitude": 1,
+    "wealth and gifts": 10
+   },
+   "both": {
+    "_n": 38,
+    "campaigns and expansion": 2,
+    "continuity of practice": 20,
+    "kin and appointments": 1,
+    "personal way of life": 2,
+    "ritual or legal practice": 4,
+    "severity and gentleness": 3,
+    "the people's attitude": 1,
+    "wealth and gifts": 5
+   },
+   "total": {
+    "_n": 74,
+    "campaigns and expansion": 2,
+    "continuity of practice": 34,
+    "kin and appointments": 7,
+    "merit or rank": 1,
+    "other": 1,
+    "personal way of life": 3,
+    "ritual or legal practice": 5,
+    "severity and gentleness": 4,
+    "the people's attitude": 2,
+    "wealth and gifts": 15
+   }
+  },
+  "strict": {
+   "Umar": {},
+   "Uthman": {
+    "_n": 15,
+    "continuity of practice": 7,
+    "kin and appointments": 1,
+    "other": 1,
+    "personal way of life": 1,
+    "severity and gentleness": 1,
+    "wealth and gifts": 4
+   },
+   "both": {
+    "_n": 27,
+    "campaigns and expansion": 1,
+    "continuity of practice": 14,
+    "kin and appointments": 1,
+    "ritual or legal practice": 3,
+    "severity and gentleness": 3,
+    "the people's attitude": 1,
+    "wealth and gifts": 4
+   },
+   "total": {
+    "_n": 42,
+    "campaigns and expansion": 1,
+    "continuity of practice": 21,
+    "kin and appointments": 2,
+    "other": 1,
+    "personal way of life": 1,
+    "ritual or legal practice": 3,
+    "severity and gentleness": 4,
+    "the people's attitude": 1,
+    "wealth and gifts": 8
+   }
+  }
+ },
+ "comparisons_direction": {
+  "all": {
+   "Umar": {
+    "_n": 1,
+    "contrast without judgement": 1
+   },
+   "Uthman": {
+    "_n": 38,
+    "contrast without judgement": 9,
+    "favours Umar": 13,
+    "treats them alike": 16
+   },
+   "both": {
+    "_n": 41,
+    "contrast without judgement": 17,
+    "favours Umar": 4,
+    "treats them alike": 20
+   },
+   "total": {
+    "_n": 80,
+    "contrast without judgement": 27,
+    "favours Umar": 17,
+    "treats them alike": 36
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 1,
+    "contrast without judgement": 1
+   },
+   "Uthman": {
+    "_n": 35,
+    "contrast without judgement": 7,
+    "favours Umar": 13,
+    "treats them alike": 15
+   },
+   "both": {
+    "_n": 38,
+    "contrast without judgement": 17,
+    "favours Umar": 2,
+    "treats them alike": 19
+   },
+   "total": {
+    "_n": 74,
+    "contrast without judgement": 25,
+    "favours Umar": 15,
+    "treats them alike": 34
+   }
+  },
+  "strict": {
+   "Umar": {},
+   "Uthman": {
+    "_n": 15,
+    "contrast without judgement": 4,
+    "favours Umar": 5,
+    "treats them alike": 6
+   },
+   "both": {
+    "_n": 27,
+    "contrast without judgement": 10,
+    "favours Umar": 1,
+    "treats them alike": 16
+   },
+   "total": {
+    "_n": 42,
+    "contrast without judgement": 14,
+    "favours Umar": 6,
+    "treats them alike": 22
+   }
+  }
+ },
+ "comparisons_speaker": {
+  "all": {
+   "Umar": {
+    "_n": 1,
+    "unclear": 1
+   },
+   "Uthman": {
+    "Uthman himself": 18,
+    "_n": 38,
+    "critic of Uthman": 7,
+    "later narrator": 7,
+    "supporter of Uthman": 3,
+    "unclear": 3
+   },
+   "both": {
+    "Uthman himself": 1,
+    "_n": 41,
+    "critic of Uthman": 1,
+    "later narrator": 33,
+    "supporter of Uthman": 2,
+    "unclear": 4
+   },
+   "total": {
+    "Uthman himself": 19,
+    "_n": 80,
+    "critic of Uthman": 8,
+    "later narrator": 40,
+    "supporter of Uthman": 5,
+    "unclear": 8
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 1,
+    "unclear": 1
+   },
+   "Uthman": {
+    "Uthman himself": 17,
+    "_n": 35,
+    "critic of Uthman": 7,
+    "later narrator": 6,
+    "supporter of Uthman": 2,
+    "unclear": 3
+   },
+   "both": {
+    "Uthman himself": 1,
+    "_n": 38,
+    "critic of Uthman": 1,
+    "later narrator": 31,
+    "supporter of Uthman": 2,
+    "unclear": 3
+   },
+   "total": {
+    "Uthman himself": 18,
+    "_n": 74,
+    "critic of Uthman": 8,
+    "later narrator": 37,
+    "supporter of Uthman": 4,
+    "unclear": 7
+   }
+  },
+  "strict": {
+   "Umar": {},
+   "Uthman": {
+    "Uthman himself": 8,
+    "_n": 15,
+    "critic of Uthman": 2,
+    "later narrator": 2,
+    "supporter of Uthman": 1,
+    "unclear": 2
+   },
+   "both": {
+    "_n": 27,
+    "critic of Uthman": 1,
+    "later narrator": 22,
+    "supporter of Uthman": 2,
+    "unclear": 2
+   },
+   "total": {
+    "Uthman himself": 8,
+    "_n": 42,
+    "critic of Uthman": 3,
+    "later narrator": 24,
+    "supporter of Uthman": 3,
+    "unclear": 4
+   }
+  }
+ },
+ "comparisons_when": {
+  "all": {
+   "Umar": {
+    "_n": 1,
+    "in Umar's reign": 1
+   },
+   "Uthman": {
+    "_n": 38,
+    "after Uthman's death": 3,
+    "in Uthman's reign": 28,
+    "unclear": 7
+   },
+   "both": {
+    "_n": 41,
+    "after Uthman's death": 10,
+    "in Uthman's reign": 5,
+    "unclear": 26
+   },
+   "total": {
+    "_n": 80,
+    "after Uthman's death": 13,
+    "in Umar's reign": 1,
+    "in Uthman's reign": 33,
+    "unclear": 33
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 1,
+    "in Umar's reign": 1
+   },
+   "Uthman": {
+    "_n": 35,
+    "after Uthman's death": 3,
+    "in Uthman's reign": 26,
+    "unclear": 6
+   },
+   "both": {
+    "_n": 38,
+    "after Uthman's death": 9,
+    "in Uthman's reign": 5,
+    "unclear": 24
+   },
+   "total": {
+    "_n": 74,
+    "after Uthman's death": 12,
+    "in Umar's reign": 1,
+    "in Uthman's reign": 31,
+    "unclear": 30
+   }
+  },
+  "strict": {
+   "Umar": {},
+   "Uthman": {
+    "_n": 15,
+    "after Uthman's death": 2,
+    "in Uthman's reign": 10,
+    "unclear": 3
+   },
+   "both": {
+    "_n": 27,
+    "after Uthman's death": 8,
+    "in Uthman's reign": 3,
+    "unclear": 16
+   },
+   "total": {
+    "_n": 42,
+    "after Uthman's death": 10,
+    "in Uthman's reign": 13,
+    "unclear": 19
+   }
+  }
+ },
+ "comparisons_precedent": {
+  "all": {
+   "Umar": {
+    "_n": 1
+   },
+   "Uthman": {
+    "_n": 38,
+    "invoked by: Uthman or his supporters": 19,
+    "invoked by: his critics": 7,
+    "invoked by: narrator": 2,
+    "precedent invoked": 28
+   },
+   "both": {
+    "_n": 41,
+    "invoked by: Uthman or his supporters": 3,
+    "invoked by: his critics": 1,
+    "invoked by: narrator": 1,
+    "precedent invoked": 5
+   },
+   "total": {
+    "_n": 80,
+    "invoked by: Uthman or his supporters": 22,
+    "invoked by: his critics": 8,
+    "invoked by: narrator": 3,
+    "precedent invoked": 33
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 1
+   },
+   "Uthman": {
+    "_n": 35,
+    "invoked by: Uthman or his supporters": 17,
+    "invoked by: his critics": 7,
+    "invoked by: narrator": 2,
+    "precedent invoked": 26
+   },
+   "both": {
+    "_n": 38,
+    "invoked by: Uthman or his supporters": 3,
+    "invoked by: his critics": 1,
+    "precedent invoked": 4
+   },
+   "total": {
+    "_n": 74,
+    "invoked by: Uthman or his supporters": 20,
+    "invoked by: his critics": 8,
+    "invoked by: narrator": 2,
+    "precedent invoked": 30
+   }
+  },
+  "strict": {
+   "Umar": {},
+   "Uthman": {
+    "_n": 15,
+    "invoked by: Uthman or his supporters": 9,
+    "invoked by: his critics": 2,
+    "precedent invoked": 11
+   },
+   "both": {
+    "_n": 27,
+    "invoked by: Uthman or his supporters": 2,
+    "invoked by: his critics": 1,
+    "precedent invoked": 3
+   },
+   "total": {
+    "_n": 42,
+    "invoked by: Uthman or his supporters": 11,
+    "invoked by: his critics": 3,
+    "precedent invoked": 14
+   }
+  }
+ },
+ "expansion_decision": {
+  "all": {
+   "Umar": {
+    "_n": 29,
+    "authorises": 5,
+    "authorises with conditions": 3,
+    "group: orders the advance himself": 4,
+    "group: permits": 8,
+    "group: refuses or halts": 17,
+    "orders a halt or withdrawal": 10,
+    "orders the advance himself": 4,
+    "refuses": 7
+   },
+   "Uthman": {
+    "_n": 7,
+    "authorises": 2,
+    "authorises with conditions": 4,
+    "group: permits": 6,
+    "group: refuses or halts": 1,
+    "orders a halt or withdrawal": 1
+   },
+   "both": {},
+   "total": {
+    "_n": 36,
+    "authorises": 7,
+    "authorises with conditions": 7,
+    "group: orders the advance himself": 4,
+    "group: permits": 14,
+    "group: refuses or halts": 18,
+    "orders a halt or withdrawal": 11,
+    "orders the advance himself": 4,
+    "refuses": 7
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 16,
+    "authorises": 2,
+    "authorises with conditions": 2,
+    "group: orders the advance himself": 3,
+    "group: permits": 4,
+    "group: refuses or halts": 9,
+    "orders a halt or withdrawal": 4,
+    "orders the advance himself": 3,
+    "refuses": 5
+   },
+   "Uthman": {
+    "_n": 5,
+    "authorises": 2,
+    "authorises with conditions": 3,
+    "group: permits": 5
+   },
+   "both": {},
+   "total": {
+    "_n": 21,
+    "authorises": 4,
+    "authorises with conditions": 5,
+    "group: orders the advance himself": 3,
+    "group: permits": 9,
+    "group: refuses or halts": 9,
+    "orders a halt or withdrawal": 4,
+    "orders the advance himself": 3,
+    "refuses": 5
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 11,
+    "authorises": 1,
+    "authorises with conditions": 2,
+    "group: orders the advance himself": 2,
+    "group: permits": 3,
+    "group: refuses or halts": 6,
+    "orders a halt or withdrawal": 1,
+    "orders the advance himself": 2,
+    "refuses": 5
+   },
+   "Uthman": {
+    "_n": 3,
+    "authorises": 1,
+    "authorises with conditions": 2,
+    "group: permits": 3
+   },
+   "both": {},
+   "total": {
+    "_n": 14,
+    "authorises": 2,
+    "authorises with conditions": 4,
+    "group: orders the advance himself": 2,
+    "group: permits": 6,
+    "group: refuses or halts": 6,
+    "orders a halt or withdrawal": 1,
+    "orders the advance himself": 2,
+    "refuses": 5
+   }
+  }
+ },
+ "expansion_reason": {
+  "all": {
+   "Umar": {
+    "_n": 29,
+    "consulted": 9,
+    "distance or communication with Madinah": 1,
+    "enemy threat": 4,
+    "none given": 7,
+    "other": 4,
+    "outcome of consultation": 3,
+    "religious duty or reward": 1,
+    "safety of the troops": 5,
+    "the sea": 4
+   },
+   "Uthman": {
+    "_n": 7,
+    "commander's request": 1,
+    "consulted": 3,
+    "none given": 1,
+    "outcome of consultation": 3,
+    "safety of the troops": 1,
+    "the sea": 1
+   },
+   "both": {},
+   "total": {
+    "_n": 36,
+    "commander's request": 1,
+    "consulted": 12,
+    "distance or communication with Madinah": 1,
+    "enemy threat": 4,
+    "none given": 8,
+    "other": 4,
+    "outcome of consultation": 6,
+    "religious duty or reward": 1,
+    "safety of the troops": 6,
+    "the sea": 5
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 16,
+    "consulted": 5,
+    "distance or communication with Madinah": 1,
+    "enemy threat": 1,
+    "none given": 2,
+    "other": 4,
+    "outcome of consultation": 2,
+    "religious duty or reward": 1,
+    "safety of the troops": 3,
+    "the sea": 2
+   },
+   "Uthman": {
+    "_n": 5,
+    "commander's request": 1,
+    "consulted": 3,
+    "outcome of consultation": 3,
+    "the sea": 1
+   },
+   "both": {},
+   "total": {
+    "_n": 21,
+    "commander's request": 1,
+    "consulted": 8,
+    "distance or communication with Madinah": 1,
+    "enemy threat": 1,
+    "none given": 2,
+    "other": 4,
+    "outcome of consultation": 5,
+    "religious duty or reward": 1,
+    "safety of the troops": 3,
+    "the sea": 3
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 11,
+    "consulted": 4,
+    "none given": 2,
+    "other": 3,
+    "outcome of consultation": 2,
+    "safety of the troops": 2,
+    "the sea": 2
+   },
+   "Uthman": {
+    "_n": 3,
+    "commander's request": 1,
+    "consulted": 1,
+    "outcome of consultation": 1,
+    "the sea": 1
+   },
+   "both": {},
+   "total": {
+    "_n": 14,
+    "commander's request": 1,
+    "consulted": 5,
+    "none given": 2,
+    "other": 3,
+    "outcome of consultation": 3,
+    "safety of the troops": 2,
+    "the sea": 3
+   }
+  }
+ },
+ "accession_aspect": {
+  "all": {
+   "Umar": {
+    "_n": 25,
+    "first address or first letters": 4,
+    "other": 5,
+    "predecessor's instruction to his successor": 5,
+    "predecessor's officials kept": 2,
+    "predecessor's officials replaced": 2,
+    "procedure of the choice": 4,
+    "statement on following or departing from the predecessor": 3
+   },
+   "Uthman": {
+    "_n": 24,
+    "first address or first letters": 7,
+    "other": 7,
+    "predecessor's officials kept": 2,
+    "predecessor's officials replaced": 2,
+    "statement on following or departing from the predecessor": 4,
+    "undertaking or condition at the pledge": 2
+   },
+   "both": {
+    "_n": 4,
+    "predecessor's instruction to his successor": 1,
+    "predecessor's officials kept": 1,
+    "predecessor's officials replaced": 1,
+    "statement on following or departing from the predecessor": 1
+   },
+   "total": {
+    "_n": 53,
+    "first address or first letters": 11,
+    "other": 12,
+    "predecessor's instruction to his successor": 6,
+    "predecessor's officials kept": 5,
+    "predecessor's officials replaced": 5,
+    "procedure of the choice": 4,
+    "statement on following or departing from the predecessor": 8,
+    "undertaking or condition at the pledge": 2
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 23,
+    "first address or first letters": 4,
+    "other": 4,
+    "predecessor's instruction to his successor": 5,
+    "predecessor's officials kept": 1,
+    "predecessor's officials replaced": 2,
+    "procedure of the choice": 4,
+    "statement on following or departing from the predecessor": 3
+   },
+   "Uthman": {
+    "_n": 14,
+    "first address or first letters": 3,
+    "other": 3,
+    "predecessor's officials kept": 2,
+    "predecessor's officials replaced": 2,
+    "statement on following or departing from the predecessor": 2,
+    "undertaking or condition at the pledge": 2
+   },
+   "both": {
+    "_n": 3,
+    "predecessor's instruction to his successor": 1,
+    "predecessor's officials kept": 1,
+    "predecessor's officials replaced": 1
+   },
+   "total": {
+    "_n": 40,
+    "first address or first letters": 7,
+    "other": 7,
+    "predecessor's instruction to his successor": 6,
+    "predecessor's officials kept": 4,
+    "predecessor's officials replaced": 5,
+    "procedure of the choice": 4,
+    "statement on following or departing from the predecessor": 5,
+    "undertaking or condition at the pledge": 2
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 18,
+    "first address or first letters": 4,
+    "other": 4,
+    "predecessor's instruction to his successor": 3,
+    "predecessor's officials replaced": 2,
+    "procedure of the choice": 2,
+    "statement on following or departing from the predecessor": 3
+   },
+   "Uthman": {
+    "_n": 8,
+    "first address or first letters": 2,
+    "other": 2,
+    "predecessor's officials kept": 1,
+    "predecessor's officials replaced": 1,
+    "statement on following or departing from the predecessor": 1,
+    "undertaking or condition at the pledge": 1
+   },
+   "both": {},
+   "total": {
+    "_n": 26,
+    "first address or first letters": 6,
+    "other": 6,
+    "predecessor's instruction to his successor": 3,
+    "predecessor's officials kept": 1,
+    "predecessor's officials replaced": 3,
+    "procedure of the choice": 2,
+    "statement on following or departing from the predecessor": 4,
+    "undertaking or condition at the pledge": 1
+   }
+  }
+ },
+ "accession_continuity": {
+  "all": {
+   "Umar": {
+    "_n": 25,
+    "both": 4,
+    "change made or announced": 7,
+    "continuity affirmed": 3,
+    "neither": 11
+   },
+   "Uthman": {
+    "_n": 24,
+    "both": 7,
+    "change made or announced": 3,
+    "continuity affirmed": 4,
+    "neither": 10
+   },
+   "both": {
+    "_n": 4,
+    "both": 1,
+    "change made or announced": 1,
+    "continuity affirmed": 1,
+    "neither": 1
+   },
+   "total": {
+    "_n": 53,
+    "both": 12,
+    "change made or announced": 11,
+    "continuity affirmed": 8,
+    "neither": 22
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 23,
+    "both": 3,
+    "change made or announced": 6,
+    "continuity affirmed": 3,
+    "neither": 11
+   },
+   "Uthman": {
+    "_n": 14,
+    "both": 7,
+    "change made or announced": 2,
+    "continuity affirmed": 2,
+    "neither": 3
+   },
+   "both": {
+    "_n": 3,
+    "both": 1,
+    "continuity affirmed": 1,
+    "neither": 1
+   },
+   "total": {
+    "_n": 40,
+    "both": 11,
+    "change made or announced": 8,
+    "continuity affirmed": 6,
+    "neither": 15
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 18,
+    "both": 2,
+    "change made or announced": 5,
+    "continuity affirmed": 2,
+    "neither": 9
+   },
+   "Uthman": {
+    "_n": 8,
+    "both": 4,
+    "change made or announced": 2,
+    "continuity affirmed": 1,
+    "neither": 1
+   },
+   "both": {},
+   "total": {
+    "_n": 26,
+    "both": 6,
+    "change made or announced": 7,
+    "continuity affirmed": 3,
+    "neither": 10
+   }
+  }
+ },
+ "oversight": {
+  "all": {
+   "Umar": {
+    "_n": 53,
+    "_n with reckonings": 58,
+    "_occasions": 68,
+    "class: collective": 3,
+    "class: named": 60,
+    "class: unnamed": 5,
+    "complaint against him heard": 28,
+    "confronting, with the wealth reckonings": 26,
+    "confronting: summons or penalty": 20,
+    "inspector or envoy sent": 5,
+    "punished": 6,
+    "reckoning with an official's wealth": 6,
+    "removed": 26,
+    "summoned to answer": 17
+   },
+   "Uthman": {
+    "_n": 19,
+    "_n with reckonings": 19,
+    "_occasions": 21,
+    "class: collective": 2,
+    "class: named": 19,
+    "complaint against him heard": 13,
+    "confronting, with the wealth reckonings": 3,
+    "confronting: summons or penalty": 3,
+    "inspector or envoy sent": 3,
+    "punished": 1,
+    "removed": 13,
+    "summoned to answer": 3,
+    "the official is a kinsman of Uthman": 8
+   },
+   "both": {},
+   "total": {
+    "_n": 72,
+    "_n with reckonings": 77,
+    "_occasions": 89,
+    "class: collective": 5,
+    "class: named": 79,
+    "class: unnamed": 5,
+    "complaint against him heard": 41,
+    "confronting, with the wealth reckonings": 29,
+    "confronting: summons or penalty": 23,
+    "inspector or envoy sent": 8,
+    "punished": 7,
+    "reckoning with an official's wealth": 6,
+    "removed": 39,
+    "summoned to answer": 20,
+    "the official is a kinsman of Uthman": 8
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 50,
+    "_n with reckonings": 55,
+    "_occasions": 65,
+    "class: collective": 3,
+    "class: named": 57,
+    "class: unnamed": 5,
+    "complaint against him heard": 28,
+    "confronting, with the wealth reckonings": 26,
+    "confronting: summons or penalty": 20,
+    "inspector or envoy sent": 5,
+    "punished": 6,
+    "reckoning with an official's wealth": 6,
+    "removed": 23,
+    "summoned to answer": 17
+   },
+   "Uthman": {
+    "_n": 17,
+    "_n with reckonings": 17,
+    "_occasions": 19,
+    "class: collective": 1,
+    "class: named": 18,
+    "complaint against him heard": 12,
+    "confronting, with the wealth reckonings": 3,
+    "confronting: summons or penalty": 3,
+    "inspector or envoy sent": 2,
+    "punished": 1,
+    "removed": 12,
+    "summoned to answer": 3,
+    "the official is a kinsman of Uthman": 7
+   },
+   "both": {},
+   "total": {
+    "_n": 67,
+    "_n with reckonings": 72,
+    "_occasions": 84,
+    "class: collective": 4,
+    "class: named": 75,
+    "class: unnamed": 5,
+    "complaint against him heard": 40,
+    "confronting, with the wealth reckonings": 29,
+    "confronting: summons or penalty": 23,
+    "inspector or envoy sent": 7,
+    "punished": 7,
+    "reckoning with an official's wealth": 6,
+    "removed": 35,
+    "summoned to answer": 20,
+    "the official is a kinsman of Uthman": 7
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 42,
+    "_n with reckonings": 46,
+    "_occasions": 55,
+    "class: collective": 3,
+    "class: named": 47,
+    "class: unnamed": 5,
+    "complaint against him heard": 25,
+    "confronting, with the wealth reckonings": 22,
+    "confronting: summons or penalty": 17,
+    "inspector or envoy sent": 3,
+    "punished": 5,
+    "reckoning with an official's wealth": 5,
+    "removed": 21,
+    "summoned to answer": 14
+   },
+   "Uthman": {
+    "_n": 11,
+    "_n with reckonings": 11,
+    "_occasions": 12,
+    "class: collective": 1,
+    "class: named": 11,
+    "complaint against him heard": 9,
+    "confronting, with the wealth reckonings": 3,
+    "confronting: summons or penalty": 3,
+    "inspector or envoy sent": 2,
+    "punished": 1,
+    "removed": 9,
+    "summoned to answer": 3,
+    "the official is a kinsman of Uthman": 4
+   },
+   "both": {},
+   "total": {
+    "_n": 53,
+    "_n with reckonings": 57,
+    "_occasions": 67,
+    "class: collective": 4,
+    "class: named": 58,
+    "class: unnamed": 5,
+    "complaint against him heard": 34,
+    "confronting, with the wealth reckonings": 25,
+    "confronting: summons or penalty": 20,
+    "inspector or envoy sent": 5,
+    "punished": 6,
+    "reckoning with an official's wealth": 5,
+    "removed": 30,
+    "summoned to answer": 17,
+    "the official is a kinsman of Uthman": 4
+   }
+  }
+ },
+ "oversight_first_reading": {
+  "all": {
+   "Umar": {
+    "_n": 54,
+    "_n with reckonings": 59,
+    "_occasions": 68,
+    "class: collective": 3,
+    "class: named": 60,
+    "class: unnamed": 5,
+    "complaint against him heard": 28,
+    "confronting, with the wealth reckonings": 27,
+    "confronting: summons or penalty": 21,
+    "inspector or envoy sent": 5,
+    "punished": 6,
+    "reckoning with an official's wealth": 6,
+    "removed": 26,
+    "summoned to answer": 18
+   },
+   "Uthman": {
+    "_n": 17,
+    "_n with reckonings": 17,
+    "_occasions": 21,
+    "class: collective": 2,
+    "class: named": 19,
+    "complaint against him heard": 10,
+    "confronting, with the wealth reckonings": 3,
+    "confronting: summons or penalty": 3,
+    "inspector or envoy sent": 3,
+    "punished": 1,
+    "removed": 13,
+    "summoned to answer": 3,
+    "the official is a kinsman of Uthman": 6
+   },
+   "both": {},
+   "total": {
+    "_n": 71,
+    "_n with reckonings": 76,
+    "_occasions": 89,
+    "class: collective": 5,
+    "class: named": 79,
+    "class: unnamed": 5,
+    "complaint against him heard": 38,
+    "confronting, with the wealth reckonings": 30,
+    "confronting: summons or penalty": 24,
+    "inspector or envoy sent": 8,
+    "punished": 7,
+    "reckoning with an official's wealth": 6,
+    "removed": 39,
+    "summoned to answer": 21,
+    "the official is a kinsman of Uthman": 6
+   }
+  },
+  "no_sayf": {
+   "Umar": {
+    "_n": 51,
+    "_n with reckonings": 56,
+    "_occasions": 65,
+    "class: collective": 3,
+    "class: named": 57,
+    "class: unnamed": 5,
+    "complaint against him heard": 28,
+    "confronting, with the wealth reckonings": 27,
+    "confronting: summons or penalty": 21,
+    "inspector or envoy sent": 5,
+    "punished": 6,
+    "reckoning with an official's wealth": 6,
+    "removed": 23,
+    "summoned to answer": 18
+   },
+   "Uthman": {
+    "_n": 15,
+    "_n with reckonings": 15,
+    "_occasions": 19,
+    "class: collective": 1,
+    "class: named": 18,
+    "complaint against him heard": 9,
+    "confronting, with the wealth reckonings": 3,
+    "confronting: summons or penalty": 3,
+    "inspector or envoy sent": 2,
+    "punished": 1,
+    "removed": 12,
+    "summoned to answer": 3,
+    "the official is a kinsman of Uthman": 5
+   },
+   "both": {},
+   "total": {
+    "_n": 66,
+    "_n with reckonings": 71,
+    "_occasions": 84,
+    "class: collective": 4,
+    "class: named": 75,
+    "class: unnamed": 5,
+    "complaint against him heard": 37,
+    "confronting, with the wealth reckonings": 30,
+    "confronting: summons or penalty": 24,
+    "inspector or envoy sent": 7,
+    "punished": 7,
+    "reckoning with an official's wealth": 6,
+    "removed": 35,
+    "summoned to answer": 21,
+    "the official is a kinsman of Uthman": 5
+   }
+  },
+  "strict": {
+   "Umar": {
+    "_n": 43,
+    "_n with reckonings": 47,
+    "_occasions": 55,
+    "class: collective": 3,
+    "class: named": 47,
+    "class: unnamed": 5,
+    "complaint against him heard": 25,
+    "confronting, with the wealth reckonings": 23,
+    "confronting: summons or penalty": 18,
+    "inspector or envoy sent": 3,
+    "punished": 5,
+    "reckoning with an official's wealth": 5,
+    "removed": 21,
+    "summoned to answer": 15
+   },
+   "Uthman": {
+    "_n": 10,
+    "_n with reckonings": 10,
+    "_occasions": 12,
+    "class: collective": 1,
+    "class: named": 11,
+    "complaint against him heard": 7,
+    "confronting, with the wealth reckonings": 3,
+    "confronting: summons or penalty": 3,
+    "inspector or envoy sent": 2,
+    "punished": 1,
+    "removed": 9,
+    "summoned to answer": 3,
+    "the official is a kinsman of Uthman": 3
+   },
+   "both": {},
+   "total": {
+    "_n": 53,
+    "_n with reckonings": 57,
+    "_occasions": 67,
+    "class: collective": 4,
+    "class: named": 58,
+    "class: unnamed": 5,
+    "complaint against him heard": 32,
+    "confronting, with the wealth reckonings": 26,
+    "confronting: summons or penalty": 21,
+    "inspector or envoy sent": 5,
+    "punished": 6,
+    "reckoning with an official's wealth": 5,
+    "removed": 30,
+    "summoned to answer": 18,
+    "the official is a kinsman of Uthman": 3
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+R14 mask | context 56004 | output 28358 | cache read 88032 | turns 6 | seconds 196 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9, part 2 has 9.
+
+Encounters: part 1 has 13, part 2 has 8. That makes 21 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R14-01:** Said ibn al-As is not called a Companion or an official, so I coded him `other`.
+- **R14-02:** I logged no encounter. The verses are addressed to the caliph, but nothing says they reached him or what he did. A reader could take it as an encounter with no response.
+- **R14-04:**
+  - I logged five encounters: the Egyptians, al-Mughira, Ibn Umar with others, Ali, and a man of Makhzum.
+  - Al-Mughira's offer to go has no answer from the caliph, so it is `no response reported`.
+  - I did not log Jabir's and Ibn Maslama's errands separately.
+  - R02596 only shows envoys being sent, so I left it out of the rows.
+  - In R02582, whom the caliph's closing remark is about is unclear.
+  - The tellings differ on the envoys and the terms.
+- **R14-05:**
+  - The poet is unnamed.
+  - I split his request from his grievance against Sad.
+  - For the request I took `explains or persuades` as the later response in list D. He also granted a gift.
+- **R14-09:** I logged two encounters with Kab: the remarks on his sandals and the rock, and the takbir. The caliph's question about the prayer place was asked advice, so it is not logged.
+- **R14-10:**
+  - The rider's verses may be praise or blame, so I coded the matter `other`.
+  - I coded the staff prod as `penalises or exiles`.
+  - The Abu Sufyan encounter falls under the other caliph (ص).
+- **R14-15:** Who the complainers are and what the complaint is about are not stated, so I coded the person as a critic from the provinces and the matter as `other`.
+- **R14-16:**
+  - The passage does not say the caliph asked al-Abbas for advice, so I logged the advice as unasked.
+  - I coded the response as `declines`, from the caliph's later request to postpone.
+- **R14-17:** I logged no encounter. R08704 does not say whether Firuzan was asked or advised unasked, and I read it with the consultation.
+- **R14-18:** I coded `accepts and changes` from the caliph's next letter. He never says in words that he releases Abu Ubayda.
+- **R14-14:** R08895 says the caliph removed Umayr without naming a fault, so it is not logged. I noted this in `cautions`.
+--- the check:
+R14 mask: OK | events 18 | with an encounter 12 | encounters 22 | quotations exact 22, near 0, not found 0 | warnings 0

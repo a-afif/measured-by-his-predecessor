@@ -1,0 +1,18 @@
+hit,field,as_read,settled,statement,reason,what_was_read
+O0100,reason,none,sensitivity,TAB-ABUDHARR,"«كرهت ذكر أكثرها» is dislike, which the frozen rule lists under sensitivity",al-Tabari 4/283 (corpus PageV04P282 closes the page before); context in omission-contexts.txt
+O0101,-,,,TAB-ABUDHARR,"same affair as O0100, stated again at the close of the Abu Dharr section («أمورا شنيعة، كرهت ذكرها»); one affair, two statements",al-Tabari 4/286 (after PageV04P285); context
+O0104,-,,,TAB-EGYPT,one statement matched by two phrases (أعرضت عن; لبشاعته); counted once,al-Tabari 4/356 (after PageV04P355); context
+O0105,-,,,TAB-EGYPT,duplicate hit of O0104,al-Tabari 4/356
+O0106,-,,,TAB-PRETEXTS,"«لعلل دعت إلى الإعراض عنها»: 'reasons that called for it' is listed under sensitivity in the frozen rule; the omitted matter is the pretexts his killers gave",al-Tabari 4/365 (after PageV04P364); context
+O0110,-,,,TAB-LETTERS,"voice is al-Tabari's («كرهت ذكرها»), after Hisham ← Abu Mikhnaf; Ali's reign",al-Tabari 4/557 (after PageV04P556); context
+O0111,-,,,TAB-LETTERS,duplicate hit of O0110,al-Tabari 4/557
+O0391,kind,not_omission,(part of O0392),ATH-ABUDHARR,"same sentence as O0392; the word «الشنيع» describes the exile, the omission is O0392",Ibn al-Athir 2/483
+O0392,reason,sensitivity,sensitivity (and unreliability),ATH-ABUDHARR,"Ibn al-Athir copies al-Tabari's Abu Dharr omission but names the omitted matter (Mu'awiya's insults and threat, carried without a saddle cloth, exiled in an ugly way), calls it unsound («لا يصح النقل به») and says that if sound Uthman would be excused; counted as a copy of al-Tabari",Ibn al-Athir 2/483-484; context
+O0394,-,,,ATH-LETTERS,copy of al-Tabari's O0110,Ibn al-Athir 2/625
+O0430,-,,,ATH-MUNTASIR,copy of al-Tabari's O0153 (later period),Ibn al-Athir 6/186
+O0153,note,,,TAB-MUNTASIR,"voice may be the report's («وحكي عنه أمورا قبيحة كرهت ذكرها في الكتاب»); later period, outside the measures",al-Tabari 9/251
+O0230,note,,,ABR-HASSAN,"«كرهت ذكرها لنكارتها»: dislike joined to a hadith critic's word for an unreliable report; Prophet's lifetime, outside the measures",Ibn Abd al-Barr 1/347
+O0578,note,,,KTH-AMMAR,"voice uncertain: Ibn Kathir quotes al-Haytham ibn Adi's book; it may be al-Haytham who holds back; kept as Ali's reign",Ibn Kathir 10/546
+O0586,reason,other,unreliability,KTH-IBNABBAS,"«منها ما هو منكر جدا أضربنا عن كثير منها»: the stated ground is that the reports are munkar",Ibn Kathir 12/85
+O0215,reason,length,other,MAS-IBNZUBAYR,"«لا يحتمل ذكره هنا، وقد أتينا على ذكره في كتابنا ...»: told in another book; not sensitivity",al-Mas'udi 1/380
+O0033,note,not_omission,not_omission,-,"a transmitter inside a report holds back a word said just before he entered on Uthman in the siege («وتكلم بكلمة أكره ذكرها»); not the author's voice, so not counted by the frozen rule; kept as a note on restraint in transmission",Ibn Shabba 4/1155 (corpus mark); context

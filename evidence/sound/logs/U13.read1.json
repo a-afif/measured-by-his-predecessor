@@ -1,0 +1,41 @@
+{
+ "batch": "U13",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 283,
+ "turns": 31,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 99725,
+ "cache_read_input_tokens": 253212,
+ "output_tokens": 42875,
+ "context": 99737,
+ "cost_usd_at_list_price": 0.8531847999999999,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 18,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 42875,
+   "cacheReadInputTokens": 253212,
+   "cacheCreationInputTokens": 99725,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 24,
+ "images": 25,
+ "parts_written": [
+  "U13.p1.jsonl",
+  "U13.p2.jsonl",
+  "U13.p3.jsonl"
+ ],
+ "reply": "All three part files are written. Nothing is left to do except this report.\n\n**Lines written:** part 1 has 17, part 2 has 20, part 3 has 31, so 68 in all.\n\n**Acts of leading** (full lines): part 1 has 8, part 2 has 15, part 3 has 18, so 41 in all.\n\n**Things I could not read with confidence:**\n- **418 (footnote 1):** I could not tell whether the verdict reads \"رجاله ثقات صحيح\" or \"رجاله ثقات وإسناده صحيح\". 418 is a short line, so nothing was copied.\n- **415 (footnote 3):** the number of the first source, printed as 20184, could be 21184.\n- **450 (footnote 4):** the clauses of verdict are tangled. I could not tell which judge, Ibn Hajar or al-Dhahabi, said \"إن هذا الأثر إسناده جيد\". The line copies two clauses and names no judge for the first.\n- **464 (footnote 5):** the grading clauses are partly hard to read.\n- **456:** the quote is shortened from the body, and the source number \"(1/ 426، 427)\" is as I read it.\n- **Report 455:** the report does not say who wore the shirt, so I read \"he\" as the son.\n\n**What the sheet did not foresee:**\n- **Second report numbered 404.** It carries a letter beside the number, so I wrote its report_no as \"404 (ز)\".\n- **Shared footnote.** Reports 463 and 464 share one footnote marked (5).\n- **Persons not stated to be Companions.** Several persons are not stated to be Companions on the page (Shaybah, Ubayd Allah, Ubadah ibn al-Samit). I tagged them \"not stated\" and used `other` for the person kind.\n- **Private-law rulings.** I classed many as not an act, under the sheet's rule on private-law rulings. The close calls I logged as acts are 414, 431 and 454.\n- **Same happening.** 462 and 464 look like the same happening, and I gave them one occasion key.\n- **Pages without reports.** Pdf pages 166 to 168, 176 and 178 are blank or title pages with no reports. The tail page 185 (pdf 187) is a chapter title, so no report begins on it."
+}

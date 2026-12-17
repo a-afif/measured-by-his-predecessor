@@ -1,0 +1,974 @@
+{
+ "caliph": "uthman",
+ "reading": "read2",
+ "groups": [
+  {
+   "person": "Abdullah ibn Umar",
+   "group": [
+    "JT445",
+    "JT014"
+   ],
+   "why": "Ibn Umar armed in the besieged house; Uthman adjures him to leave."
+  },
+  {
+   "person": "Abdullah ibn al-Arqam and his companion",
+   "group": [
+    "JT040",
+    "JT487",
+    "JT309"
+   ],
+   "why": "Treasurer asks Uthman to take keys, lays them on pulpit; given to Zayd."
+  },
+  {
+   "person": "the alms collector of the Madinah market",
+   "group": [
+    "JT430",
+    "JT310"
+   ],
+   "why": "Collector refuses alms for al-Hakam, throws down keys; given to Zayd."
+  },
+  {
+   "person": "Abdullah ibn Sa'd ibn Abi Sarh",
+   "group": [
+    "JT271",
+    "JT203"
+   ],
+   "why": "Ibn Abi Sarh writes asking leave to raid Ifriqiya."
+  },
+  {
+   "person": "Abdullah ibn Sa'd ibn Abi Sarh",
+   "group": [
+    "JT050",
+    "JT169",
+    "JT276"
+   ],
+   "why": "Ibn Abi Sarh asks leave to punish Ammar; 'bad opinion you formed'."
+  },
+  {
+   "person": "Ammar ibn Yasir",
+   "group": [
+    "JT275",
+    "JT168",
+    "JT049"
+   ],
+   "why": "Ammar reported from Egypt by Ibn Abi Sarh; Uthman refuses punishment, summons him."
+  },
+  {
+   "person": "Abdullah ibn Sa'd ibn Abi Sarh",
+   "group": [
+    "JT051",
+    "JT030"
+   ],
+   "why": "Egyptians complain of Ibn Abi Sarh; Muhammad ibn Abi Bakr appointed."
+  },
+  {
+   "person": "Abdullah ibn Sa'd ibn Abi Sarh",
+   "group": [
+    "JT128",
+    "JT208",
+    "JT304"
+   ],
+   "why": "Egyptians ask removal of Ibn Abi Sarh and Amr appointed; done."
+  },
+  {
+   "person": "the governor of Kufa (Sa'id or al-Walid)",
+   "group": [
+    "JT303",
+    "JT127",
+    "JT207"
+   ],
+   "why": "Kufans ask governor removed, Abu Musa appointed; done."
+  },
+  {
+   "person": "Abd al-Rahman ibn Hunbul",
+   "group": [
+    "JT241",
+    "JT280"
+   ],
+   "why": "Satirist Abd al-Rahman ibn Hunbul sent away to al-Qamus of Khaybar."
+  },
+  {
+   "person": "the men in Uthman's house",
+   "group": [
+    "JT085",
+    "JT365",
+    "JT435"
+   ],
+   "why": "Men in the house ask leave to fight; Uthman cites the Prophet's covenant."
+  },
+  {
+   "person": "the besiegers",
+   "group": [
+    "JT286",
+    "JT297"
+   ],
+   "why": "Uthman pleads from above not to kill him; consequences named."
+  },
+  {
+   "person": "the besiegers",
+   "group": [
+    "JT458",
+    "JT032",
+    "JT008"
+   ],
+   "why": "Besiegers demand the killer of the slain man of Aslam."
+  },
+  {
+   "person": "the besiegers",
+   "group": [
+    "JT180",
+    "JT164",
+    "JT264"
+   ],
+   "why": "Besiegers demand Marwan be handed over; Uthman refuses."
+  },
+  {
+   "person": "the man sent in to demand abdication",
+   "group": [
+    "JT231",
+    "JT452"
+   ],
+   "why": "Man sent in tells Uthman to resign; he refuses to remove shirt."
+  },
+  {
+   "person": "al-Abbas ibn Abd al-Muttalib",
+   "group": [
+    "JT193",
+    "JT395"
+   ],
+   "why": "Uthman complains of Ali to al-Abbas, then asks him to wait."
+  },
+  {
+   "person": "the people who criticised his grants",
+   "group": [
+    "JT308",
+    "JT486",
+    "JT039"
+   ],
+   "why": "Objection to grants to kin and treasury loans; 'they gave, I gave'."
+  },
+  {
+   "person": "Dabi ibn al-Harith",
+   "group": [
+    "JT285",
+    "JT133"
+   ],
+   "why": "Dabi excused for offence with boy, pleading weak sight."
+  },
+  {
+   "person": "Dabi ibn al-Harith",
+   "group": [
+    "JT184",
+    "JT159",
+    "JT130"
+   ],
+   "why": "Dog owners appeal against Dabi's satire; he is imprisoned."
+  },
+  {
+   "person": "Dabi ibn al-Harith",
+   "group": [
+    "JT284",
+    "JT131"
+   ],
+   "why": "Dabi found with dagger in prison; Uthman consults, returns him to prison."
+  },
+  {
+   "person": "a man who lay in wait with a dagger",
+   "group": [
+    "JT270",
+    "JT228",
+    "JT132"
+   ],
+   "why": "Man lies in wait with dagger, seized; Uthman consults, releases him."
+  },
+  {
+   "person": "Ibn Dhi al-Hubka",
+   "group": [
+    "JT136",
+    "JT072"
+   ],
+   "why": "Conjuring trick reported; Uthman has al-Walid question and punish him."
+  },
+  {
+   "person": "Kab ibn Abda (Ibn Dhi al-Hubka)",
+   "group": [
+    "JT442",
+    "JT431",
+    "JT138"
+   ],
+   "why": "Twenty lashes ordered, stipend moved; Uthman later offers retaliation."
+  },
+  {
+   "person": "Abu Dharr",
+   "group": [
+    "JT362",
+    "JT213",
+    "JT292"
+   ],
+   "why": "Abu Dharr strikes Ka'b in assembly; 'keep your face from me'."
+  },
+  {
+   "person": "Abu Dharr",
+   "group": [
+    "JT220",
+    "JT291"
+   ],
+   "why": "Abu Dharr asks leave to go to al-Rabadha; granted."
+  },
+  {
+   "person": "Abu Dharr",
+   "group": [
+    "JT219",
+    "JT363"
+   ],
+   "why": "Abu Dharr asks Makkah and other places; Uthman names al-Rabadha."
+  },
+  {
+   "person": "Abu Dharr",
+   "group": [
+    "JT018",
+    "JT361",
+    "JT290",
+    "JT218",
+    "JT214"
+   ],
+   "why": "Muawiya reports Abu Dharr from Syria; brought to Madinah, sent to Rabadha."
+  },
+  {
+   "person": "the fathers of the banished young men",
+   "group": [
+    "JT150",
+    "JT415"
+   ],
+   "why": "Fathers object to banishment; Uthman cites al-Hakam's banishment."
+  },
+  {
+   "person": "the faultfinders among Muhajirun and Ansar",
+   "group": [
+    "JT434",
+    "JT428"
+   ],
+   "why": "Pulpit reply to faultfinders, accepted from Ibn al-Khattab."
+  },
+  {
+   "person": "the Egyptian delegation",
+   "group": [
+    "JT269",
+    "JT120"
+   ],
+   "why": "Egyptians question the protected pasture with Quran verse."
+  },
+  {
+   "person": "the Egyptians who surrounded his house",
+   "group": [
+    "JT059",
+    "JT337",
+    "JT459"
+   ],
+   "why": "Pasture, codices, exiles, kinsmen; Uthman answers each, offers redress."
+  },
+  {
+   "person": "the Egyptians who surrounded his house",
+   "group": [
+    "JT060",
+    "JT460"
+   ],
+   "why": "Absence from Badr, Ridwan and flight; Uthman answers each."
+  },
+  {
+   "person": "the Egyptians who returned with the letter",
+   "group": [
+    "JT175",
+    "JT121",
+    "JT254",
+    "JT061",
+    "JT103",
+    "JT084",
+    "JT263",
+    "JT305"
+   ],
+   "why": "Egyptians return with letter; Uthman denies it, refuses to step down."
+  },
+  {
+   "person": "the Egyptian delegation on first coming",
+   "group": [
+    "JT102",
+    "JT392",
+    "JT186"
+   ],
+   "why": "Egyptians turned back at Dhu Khushub through Ibn Maslama and others."
+  },
+  {
+   "person": "Hamran ibn Aban",
+   "group": [
+    "JT299",
+    "JT319"
+   ],
+   "why": "Hamran married in iddah; punished, separated, sent to Basra."
+  },
+  {
+   "person": "Humran ibn Aban",
+   "group": [
+    "JT075",
+    "JT109",
+    "JT446"
+   ],
+   "why": "Humran bribed, lied about al-Walid; sent away to Basra."
+  },
+  {
+   "person": "Jabala ibn Amr al-Saidi",
+   "group": [
+    "JT288",
+    "JT196"
+   ],
+   "why": "Jabala with chain demands Uthman drop entourage and al-Harith's market."
+  },
+  {
+   "person": "Abu Hurayra",
+   "group": [
+    "JT233",
+    "JT037",
+    "JT345",
+    "JT444",
+    "JT016"
+   ],
+   "why": "Abu Hurayra offers to fight in the house; adjured to sheathe and leave."
+  },
+  {
+   "person": "Hisham ibn al-Walid ibn al-Mughira",
+   "group": [
+    "JT421",
+    "JT355"
+   ],
+   "why": "Hisham protests Ammar's beating; Uthman reviles him and puts him out."
+  },
+  {
+   "person": "Jahjah al-Ghifari",
+   "group": [
+    "JT078",
+    "JT197"
+   ],
+   "why": "Jahjah tells Uthman on pulpit to come down; Uthman curses him."
+  },
+  {
+   "person": "Jundab",
+   "group": [
+    "JT224",
+    "JT153",
+    "JT327"
+   ],
+   "why": "Jundab killed a sorcerer; Uthman orders oath, discipline, release."
+  },
+  {
+   "person": "Jundab's companions",
+   "group": [
+    "JT326",
+    "JT226",
+    "JT155"
+   ],
+   "why": "Companions ask relief from al-Walid; told they act on suspicion, sent back."
+  },
+  {
+   "person": "al-Walid ibn Uqba",
+   "group": [
+    "JT154",
+    "JT225",
+    "JT325"
+   ],
+   "why": "Walid complained of by Jundab's companions; not removed."
+  },
+  {
+   "person": "the men of Kufa and Basra with Ammar and others",
+   "group": [
+    "JT062",
+    "JT252"
+   ],
+   "why": "Uthman before Companions chooses to pardon the men who raised matters."
+  },
+  {
+   "person": "the Kufan who cursed Uthman",
+   "group": [
+    "JT057",
+    "JT266"
+   ],
+   "why": "Kufan who insulted Uthman threatened with hundred lashes, then stipend cut."
+  },
+  {
+   "person": "Talha",
+   "group": [
+    "JT058",
+    "JT267"
+   ],
+   "why": "Talha objects to flogging the Kufan a hundred; stipend threatened."
+  },
+  {
+   "person": "Said ibn al-As",
+   "group": [
+    "JT135",
+    "JT034"
+   ],
+   "why": "Al-Ashtar's Kufans ask Said's removal; Uthman refuses, sends him back."
+  },
+  {
+   "person": "the Kufans sent to Muawiya",
+   "group": [
+    "JT174",
+    "JT092"
+   ],
+   "why": "Kufan nobles write; Uthman orders the men joined to Muawiya."
+  },
+  {
+   "person": "al-Ashtar and the leading men of Kufa",
+   "group": [
+    "JT173",
+    "JT473"
+   ],
+   "why": "Said reports Kufan group; Uthman sends them to Syria, warns al-Ashtar."
+  },
+  {
+   "person": "Abu Rabia al-Anzi",
+   "group": [
+    "JT441",
+    "JT349"
+   ],
+   "why": "Letter-bearer refuses to name writers; Uthman threatens beating, prison."
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JT440",
+    "JT432",
+    "JT350"
+   ],
+   "why": "Ali stops Uthman punishing the letter-bearer: only a messenger."
+  },
+  {
+   "person": "Kumayl ibn Ziyad",
+   "group": [
+    "JT019",
+    "JT080"
+   ],
+   "why": "Kumayl and retaliation for the blow; Uthman offers it, Kumayl forgives."
+  },
+  {
+   "person": "Ali and Companions",
+   "group": [
+    "JT171",
+    "JT258"
+   ],
+   "why": "Ali and Companions bring letter, slave, camel; ask for Marwan, refused."
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JT177",
+    "JT306",
+    "JT259"
+   ],
+   "why": "Ali brings the letter; Uthman denies it, suspects secretary and Ali."
+  },
+  {
+   "person": "Ali and the leading men with him",
+   "group": [
+    "JT042",
+    "JT041"
+   ],
+   "why": "Ali and notables reproach Uthman; written undertaking made."
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JT221",
+    "JT216",
+    "JT293",
+    "JT364"
+   ],
+   "why": "Marwan complains Ali escorted Abu Dharr; Uthman says Ali no better."
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JT377",
+    "JT178"
+   ],
+   "why": "Ali offers five hundred armed men; Uthman declines bloodshed."
+  },
+  {
+   "person": "al-Zubayr ibn al-Awwam",
+   "group": [
+    "JT378",
+    "JT179"
+   ],
+   "why": "Al-Zubayr offers armed help; Uthman declines bloodshed."
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JT427",
+    "JT272"
+   ],
+   "why": "Ali speaks for Muhajirun on kin appointments; Uthman cites Umar."
+  },
+  {
+   "person": "Ali, Talha and al-Zubayr",
+   "group": [
+    "JT493",
+    "JT386"
+   ],
+   "why": "Ask whether Umar charged him not to appoint Umayyads; no answer."
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JT353",
+    "JT423"
+   ],
+   "why": "Ali says Uthman would be prevented from taking from the fay."
+  },
+  {
+   "person": "the people who spoke harshly about the jewels",
+   "group": [
+    "JT422",
+    "JT352"
+   ],
+   "why": "Jewels taken from treasury; pulpit reply on God's wealth and fay."
+  },
+  {
+   "person": "Ammar ibn Yasir",
+   "group": [
+    "JT354",
+    "JT165"
+   ],
+   "why": "Ammar objects over jewellery; Uthman beats him till he faints."
+  },
+  {
+   "person": "Aisha",
+   "group": [
+    "JT357",
+    "JT424",
+    "JT166"
+   ],
+   "why": "Aisha shows the Prophet's relics; Uthman angry, no answer."
+  },
+  {
+   "person": "Umm Salama",
+   "group": [
+    "JT356",
+    "JT425"
+   ],
+   "why": "Uthman asks about gathering at her house; she tells him leave it."
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JT251",
+    "JT328"
+   ],
+   "why": "Ali says witnesses against Walid repelled; advises bringing Walid."
+  },
+  {
+   "person": "Muhammad ibn Abi Bakr",
+   "group": [
+    "JT181",
+    "JT118",
+    "JT255",
+    "JT260",
+    "JT265",
+    "JT145",
+    "JT148",
+    "JT366",
+    "JT160",
+    "JT200",
+    "JT230"
+   ],
+   "why": "Muhammad ibn Abi Bakr seizes Uthman's beard during the final siege."
+  },
+  {
+   "person": "Muhammad ibn Abi Hudhayfa",
+   "group": [
+    "JT416",
+    "JT151"
+   ],
+   "why": "Asks for a post; told unfit, allowed to leave and equipped."
+  },
+  {
+   "person": "Amir ibn Abd Qays",
+   "group": [
+    "JT108",
+    "JT073"
+   ],
+   "why": "Reported by Humran; brought, honoured, sent back to Basra."
+  },
+  {
+   "person": "Amir ibn Abd Qays",
+   "group": [
+    "JT079",
+    "JT300"
+   ],
+   "why": "Reported for not marrying, eating meat, Friday; sent to Muawiya."
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JT002",
+    "JT282"
+   ],
+   "why": "Amr criticises after removal; Uthman: 'how quickly your cloak got lice'."
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JT077",
+    "JT099",
+    "JT053"
+   ],
+   "why": "Amr calls Uthman on pulpit to repent; Uthman raises hands repenting."
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JT167",
+    "JT358"
+   ],
+   "why": "Amr says be just or step aside; Uthman cites his removal from Egypt."
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JT401",
+    "JT001"
+   ],
+   "why": "Abdullah ibn Sa'd complains of Amr; Amr removed from Egypt."
+  },
+  {
+   "person": "Muawiya",
+   "group": [
+    "JT070",
+    "JT139",
+    "JT005"
+   ],
+   "why": "Leaving, Muawiya urges Syria or a force; Uthman won't sell Prophet's neighbourhood."
+  },
+  {
+   "person": "Muawiya",
+   "group": [
+    "JT210",
+    "JT370",
+    "JT045"
+   ],
+   "why": "Muawiya offers Syria and army; refused, won't leave Prophet's city."
+  },
+  {
+   "person": "Muawiya",
+   "group": [
+    "JT027",
+    "JT485"
+   ],
+   "why": "Muawiya presses until leave given to raid by sea; coasts garrisoned."
+  },
+  {
+   "person": "Ammar ibn Yasir",
+   "group": [
+    "JT238",
+    "JT391",
+    "JT279"
+   ],
+   "why": "Ammar's remark on Abu Dharr's death; Uthman orders exile, holds back."
+  },
+  {
+   "person": "Ammar ibn Yasir and Abbas ibn Utba",
+   "group": [
+    "JT417",
+    "JT152"
+   ],
+   "why": "Ammar and Abbas ibn Utba quarrel; Uthman strikes both."
+  },
+  {
+   "person": "Sad, Ammar and those with them",
+   "group": [
+    "JT281",
+    "JT302"
+   ],
+   "why": "Meeting over complaints; blow to Ammar, Uthman offers hand for redress."
+  },
+  {
+   "person": "Talha ibn Ubaydullah",
+   "group": [
+    "JT471",
+    "JT406",
+    "JT031"
+   ],
+   "why": "Talha apologises; Uthman says he came beaten, not repentant."
+  },
+  {
+   "person": "Talha ibn Ubaydullah",
+   "group": [
+    "JT023",
+    "JT116"
+   ],
+   "why": "Uthman recalls his merits; Talha answers each 'but you changed'."
+  },
+  {
+   "person": "Sa'sa'a ibn Suhan",
+   "group": [
+    "JT489",
+    "JT025",
+    "JT287",
+    "JT298"
+   ],
+   "why": "Sa'sa'a brought out at siege: driven from homes; Uthman says 'you lie'."
+  },
+  {
+   "person": "al-Ashtar",
+   "group": [
+    "JT161",
+    "JT199",
+    "JT147",
+    "JT229"
+   ],
+   "why": "Al-Ashtar gives the three demands; Uthman refuses to step down."
+  },
+  {
+   "person": "al-Ashtar",
+   "group": [
+    "JT330",
+    "JT462"
+   ],
+   "why": "Al-Ashtar told to settle where he likes; asks for Abd al-Rahman ibn Khalid."
+  },
+  {
+   "person": "those who criticised appointing young men",
+   "group": [
+    "JT484",
+    "JT095"
+   ],
+   "why": "Reply on young appointees, citing Usama; they agree."
+  },
+  {
+   "person": "al-Walid ibn Uqba",
+   "group": [
+    "JT076",
+    "JT387"
+   ],
+   "why": "Ubaydallah ibn Adi raises Walid; Uthman has Ali flog him forty."
+  },
+  {
+   "person": "al-Walid ibn Uqba",
+   "group": [
+    "JT461",
+    "JT341"
+   ],
+   "why": "Witness against Walid; flogged, removed, Said appointed."
+  },
+  {
+   "person": "al-Walid ibn Uqba",
+   "group": [
+    "JT227",
+    "JT410",
+    "JT472",
+    "JT494"
+   ],
+   "why": "Four notables write that Walid prayed drunk; removed, Ali flogs him."
+  },
+  {
+   "person": "al-Walid ibn Uqba",
+   "group": [
+    "JT156",
+    "JT322"
+   ],
+   "why": "Abu Zaynab and companion testify with Walid's ring."
+  },
+  {
+   "person": "al-Walid ibn Uqba",
+   "group": [
+    "JT074",
+    "JT110"
+   ],
+   "why": "Kufans complain of Walid; Humran sent to find the truth."
+  },
+  {
+   "person": "Zayd ibn Thabit for the Ansar",
+   "group": [
+    "JT443",
+    "JT236",
+    "JT344",
+    "JT013",
+    "JT036"
+   ],
+   "why": "Ansar at the door offer help; Uthman says no need, hold back."
+  },
+  {
+   "person": "the armed men who entered the house",
+   "group": [
+    "JT117",
+    "JT162"
+   ],
+   "why": "Armed men say he changed the Book; 'Book of God between us'."
+  },
+  {
+   "person": "a man who rose during the sermon",
+   "group": [
+    "JT194",
+    "JT100"
+   ],
+   "why": "Man demands Book of God at sermon; told sit, pelting follows."
+  }
+ ],
+ "maybe": [
+  {
+   "maybe": [
+    "JT403",
+    "JT066"
+   ],
+   "why": "Same mosque expulsion of Ibn Masud, but different cause given."
+  },
+  {
+   "maybe": [
+    "JT026",
+    "JT040"
+   ],
+   "why": "Treasurer returns keys, but JT026 matter is refused payment, not loans."
+  },
+  {
+   "maybe": [
+    "JT481",
+    "JT362"
+   ],
+   "why": "Similar rebuke of Abu Dharr, but different dispute with Ka'b."
+  },
+  {
+   "maybe": [
+    "JT029",
+    "JT351"
+   ],
+   "why": "Both send Abu Dharr to Syria; occasions may differ."
+  },
+  {
+   "maybe": [
+    "JT245",
+    "JT388"
+   ],
+   "why": "Adi ibn al-Khiyar vs Ubaydallah ibn Adi: same man uncertain."
+  },
+  {
+   "maybe": [
+    "JT466",
+    "JT334"
+   ],
+   "why": "Al-Abbas for Ali; requests and answers differ."
+  },
+  {
+   "maybe": [
+    "JT067",
+    "JT022"
+   ],
+   "why": "Besiegers ask him to step down; unclear if one occasion."
+  },
+  {
+   "maybe": [
+    "JT249",
+    "JT250",
+    "JT324"
+   ],
+   "why": "Witnesses against brother; threatened vs struck vs pushed away."
+  },
+  {
+   "maybe": [
+    "JT234",
+    "JT015"
+   ],
+   "why": "Al-Hasan in siege; different words and answers."
+  },
+  {
+   "maybe": [
+    "JT374",
+    "JT011"
+   ],
+   "why": "Ali alone vs Ali and Talha together."
+  },
+  {
+   "maybe": [
+    "JT396",
+    "JT184"
+   ],
+   "why": "Unnamed dog satirist may be Dabi; not certain."
+  },
+  {
+   "maybe": [
+    "JT185",
+    "JT102"
+   ],
+   "why": "Agreement through Ali may be another moment of first visit."
+  },
+  {
+   "maybe": [
+    "JT257",
+    "JT175"
+   ],
+   "why": "Letter and retaliation demand; companions differ, occasion unclear."
+  },
+  {
+   "maybe": [
+    "JT474",
+    "JT491"
+   ],
+   "why": "Kufan complaint against Said; occasion of JT491 unclear."
+  },
+  {
+   "maybe": [
+    "JT003",
+    "JT034"
+   ],
+   "why": "JT034 tells both; JT003 may be a later stage."
+  },
+  {
+   "maybe": [
+    "JT158",
+    "JT077"
+   ],
+   "why": "Amr's call to repent; different answer, siege time."
+  },
+  {
+   "maybe": [
+    "JT206",
+    "JT302"
+   ],
+   "why": "Critics on single reading and pasture; persons not clearly same."
+  },
+  {
+   "maybe": [
+    "JT012",
+    "JT027"
+   ],
+   "why": "Sea raid leave; different instructions told."
+  },
+  {
+   "maybe": [
+    "JT242",
+    "JT173"
+   ],
+   "why": "Kufan readers sent to Syria; named persons only partly overlap."
+  },
+  {
+   "maybe": [
+    "JT126",
+    "JT060"
+   ],
+   "why": "Badr question; rebels vs Egyptians, occasion uncertain."
+  },
+  {
+   "maybe": [
+    "JT195",
+    "JT288"
+   ],
+   "why": "Jabala threats at door; JT288 already joined to chain telling."
+  },
+  {
+   "maybe": [
+    "JT243",
+    "JT244"
+   ],
+   "why": "Letter and reply between Uthman and al-Ashtar: perhaps two exchanges."
+  }
+ ]
+}

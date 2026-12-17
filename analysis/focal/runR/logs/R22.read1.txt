@@ -1,0 +1,39 @@
+R22 read1 | context 86293 | output 52124 | cache read 121196 | turns 6 | seconds 351 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 6.
+
+Encounters: 17 in part 1 (R22-01 has none) and 19 in part 2, so 36 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R22-01:** I logged no encounter. The passage reports the reserved pasture and objections to it, but doesn't show anyone putting them to Uthman.
+- **R22-02:** The passage says both that al-Muthanna wrote to Umar and that Umar had informants in every army. Who told him is unclear. I coded his response as `lets pass or pardons`, because he questioned the two men, believed them and sent them back.
+- **R22-03 and R22-08:**
+  - R05558 breaks off at the sons of Mahdooj, so that exchange is logged only from R05562 in R22-08.
+  - The siege is split into two encounters. One is the group plea. The other is Sa'sa'a, coded `rebukes`.
+  - R05562 appears under both events.
+- **R22-04:** I treated Aisha and the mourning women as one group, with the response `penalises or exiles` because Umm Farwa was struck. The "Companion" kind is a judgement for Aisha.
+- **R22-05:**
+  - Jabala's matter could be `a criticism of the caliph himself` or `a measure of the caliph`; I chose the first.
+  - I added a second encounter for al-Harith, because people spoke to Uthman about the market and he did not act. Who spoke is not said.
+- **R22-06:**
+  - Tellings differ. Some say Uthman ordered Abu Dharr to al-Rabadha. Others say Abu Dharr asked leave and was allowed. I logged these as separate encounters with the same `occasion_key`.
+  - I coded Abu Dharr's report to Uthman under `a criticism of the caliph himself`, including the Syrians' complaint in R01282. That is a close call.
+  - R01284 is not logged, because Abu Dharr leaves of himself and nothing reaches Uthman.
+  - Ali has two encounters, one from R09342 and one from R09450. In R09450, Uthman asked for Ali's advice, but Ali then objected on his own, so I logged the objection. The response there is a close call.
+  - Marwan is coded `other`, because the passage doesn't say he held office.
+- **R22-07:** Uthman speaks of what the Muhajirun and Ansar resent, but the passage doesn't show them putting it to him. I logged it as one group encounter, which is a close call.
+- **R22-09:** Yazid's office and who reported him to Umar are not stated in the passage.
+- **R22-10:**
+  - R01377 and R06180 don't make clear who sent Amir ibn Abd Qays to Syria, so they are left out of the Uthman encounter.
+  - In R05147, Uthman's remark to Ibn Amir about the 
+--- the check:
+ ~ R22-03, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R22-05, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R22-06, encounter 5: the summary has 47 words (the sheet allows 45)
+ ~ R22-09, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R22-10, encounter 2: the summary has 47 words (the sheet allows 45)
+ ~ R22-11, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R22-13, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R22-13, encounter 3: the summary has 49 words (the sheet allows 45)
+ ~ R22-15, encounter 1: the summary has 47 words (the sheet allows 45)
+R22 read1: OK | events 15 | with an encounter 14 | encounters 36 | quotations exact 36, near 0, not found 0 | warnings 9

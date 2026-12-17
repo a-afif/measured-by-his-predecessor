@@ -1,0 +1,18 @@
+{
+ "batch": "S07.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 85,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 57889,
+ "cache_read_input_tokens": 78395,
+ "output_tokens": 12546,
+ "context": 57897,
+ "cost_usd_at_list_price": 0.3650253,
+ "sheet_sha256": "6c53ae46033829fe9733fca17bea9c951726e6c4424ec5debfad15ff2fbef7c9",
+ "passages": 69,
+ "written": true,
+ "reply": "I wrote 69 reports to out.jsonl.\n\n- **Umar:** 12 favourable, 0 critical.\n- **Uthman:** 5 favourable, 4 critical.\n\nSome of these calls were judgement calls. I coded R0384 and R0414 as favourable, and R0425 as neither because its speaker isn't named."
+}

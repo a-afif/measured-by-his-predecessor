@@ -1,0 +1,18 @@
+{
+ "batch": "O11.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 55,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 46706,
+ "cache_read_input_tokens": 69804,
+ "output_tokens": 8880,
+ "context": 46714,
+ "cost_usd_at_list_price": 0.2827733,
+ "sheet_sha256": "ec850fce35c9089e70275bcfd1186c8a34df2d9e6609fb48fd92dd0d0ee75286",
+ "passages": 52,
+ "written": true,
+ "reply": "I wrote 52 passages to `out.jsonl`, and I coded 3 of them `report`: O0586, O0621 and O0623.\n\nO0623 is a judgement call. The omission there is al-Birzali's own words, which Ibn Kathir quotes. I coded it `report` because al-Birzali is speaking about his own book. If the sheet means only Ibn Kathir's own voice, it would become `not_omission`.\n\nI did not check that every quote has 6–25 words. I only spot-checked that they were copied from the passages."
+}

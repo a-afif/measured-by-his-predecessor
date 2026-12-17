@@ -1,0 +1,18 @@
+{
+ "batch": "S08.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 76,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 55246,
+ "cache_read_input_tokens": 75698,
+ "output_tokens": 11254,
+ "context": 55254,
+ "cost_usd_at_list_price": 0.34126270000000003,
+ "sheet_sha256": "6c53ae46033829fe9733fca17bea9c951726e6c4424ec5debfad15ff2fbef7c9",
+ "passages": 52,
+ "written": true,
+ "reply": "I wrote 52 reports to `out.jsonl`, one line per report, in the order given.\n\n- **Umar:** 1 critical (R0477) and 8 favourable (R0431, R0439, R0440, R0447, R0448, R0452, R0455, R0457). R0472 is a ninth favourable, and R0478 is a tenth, because it is a \"both\" report whose direction I coded toward Umar. I coded R0478 critical, so Umar's critical count is 2 if it is included.\n- **Uthman:** 3 critical (R0435, R0443, R0446) and 3 favourable (R0444, R0460, R0463). R0464 is a fourth critical. R0459 is a \"both\" report that I coded favourable toward Uthman, which makes the favourable count 4.\n\nI'm not sure about two of these. R0444 had both complaints and a long defence, and I coded it favourable. R0452 includes a reproach about spying, and I coded it favourable."
+}

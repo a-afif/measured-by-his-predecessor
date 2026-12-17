@@ -1,0 +1,163 @@
+event_id,caliph,kind,act,reason
+EV-UMA-OFF-Basra-01-E03,Umar,governor,U-GOV-AbuMaryam,Abu Maryam removed from the judgeship of Basra; no other event of this case
+EV-UMA-OFF-Basra-01-E06,Umar,governor,U-GOV-Mughirah,al-Mughirah accused at Basra and replaced by Abu Musa; no other event of this case
+EV-UMA-OFF-Kufa-01-E17,Umar,governor,U-GOV-Ammar,Ammar removed from Kufa on the Kufans' complaint; a later case than Sa'd's
+EV-UMA-OFF-genera-01-E01,Umar,governor,U-GOV-Ansari,the Ansari official barred after Abd al-Masih's complaint; no other event of this case
+EV-UMA-OFF-genera-01-E80,Umar,governor,U-GOV-commander,an unnamed commander removed on a delegate's report; not shown to be any other case
+EV-UMA-OFF-Arabia-01-E20,Umar,governor,U-GOV-Qudamah,Qudamah ibn Maz'un accused of wine and flogged; no other event of this case
+EV-UMA-OFF-Kufa-01-E33,Umar,governor,U-GOV-Sad,the Kufans' complaint of Sa'd ibn Abi Waqqas and the inquiry
+EV-UMA-OFF-Kufa-01-E16,Umar,governor,U-GOV-Sad,the same complaint of Sa'd and his removal; the three men sent to Kufa follow from it
+EV-UTH-OFF-Egypt-01-E02,Uthman,governor,T-GOV-Amr,Amr ibn al-As's removal from Egypt and the union of the posts under Ibn Abi Sarh
+EV-UTH-OFF-Egypt-01-E03,Uthman,governor,T-GOV-Amr,the same removal of Amr (kept for Alexandria; the split of war and kharaj refused); not shown to be a second removal
+EV-UTH-OFF-Kufa-01-E25,Uthman,governor,T-GOV-Said-Hashim,the Kufans ask that Sa'id ibn al-As be removed after he beat Hashim; refused
+EV-UTH-OFF-Madina-01-E09,Uthman,governor,T-GOV-Egyptians,the Egyptians' demands at Dhu Khushub settled on conditions; no other event of this kind
+EV-UTH-OFF-genera-01-E05,Uthman,governor,T-GOV-provinces,the offer that each province name the governor it wants
+EV-UTH-OFF-genera-01-E06,Uthman,governor,T-GOV-provinces,the same offer that the people may remove the governors they dislike; not shown to be a second offer
+EV-UTH-OFF-Kufa-01-E10,Uthman,governor,T-GOV-Walid,the complaint of al-Walid ibn Uqbah and his flogging
+EV-UTH-OFF-Kufa-01-E11,Uthman,governor,T-GOV-Walid,al-Walid's removal after the same complaint
+EV-UTH-OFF-Kufa-01-E26,Uthman,governor,T-GOV-Said-turnedback,the Kufans turn back Sa'id and Abu Musa is confirmed (34 AH); a later case than the complaint over Hashim
+EV-UMA-FIS-01-E24,Umar,land,U-LAND-Tabasayn,al-Tabasayn not granted to Ibn Budayl
+EV-UMA-FIS-01-E39,Umar,land,U-LAND-Nafi,land on the Tigris bank at Basra for Abu Abd Allah Nafi
+EV-UMA-FIS-04-E94,Umar,land,U-LAND-Nafi,the same grant to Nafi at Basra for his horses
+EV-UMA-FIS-02-E63,Umar,land,U-LAND-Aqiq,the grants at al-Aqiq (al-Zubayr)
+EV-UMA-FIS-04-E66,Umar,land,U-LAND-Aqiq,the same grants at al-Aqiq (Khawwat; in one version al-Zubayr)
+EV-UMA-FIS-08-E56,Umar,land,U-LAND-Aqiq,the same grants at al-Aqiq (Khawwat and al-Zubayr)
+EV-UMA-FIS-02-E70,Umar,land,U-LAND-Ali-Yanbu,Yanbu granted to Ali
+EV-UMA-FIS-04-E50,Umar,land,U-LAND-Bajila-grant,the quarter of the Sawad promised to Jarir and Bajila when sent to Iraq
+EV-UMA-FIS-08-E46,Umar,land,U-LAND-Bajila-grant,the same quarter given to Bajila (the event tells the grant first and the later return in passing)
+EV-UMA-FIS-04-E51,Umar,land,U-LAND-Bajila-return,the quarter taken back after two or three years: a second deed at a clearly later time
+EV-UMA-OFF-genera-01-E79,Umar,land,U-LAND-Bajila-return,the same return of the quarter by Jarir
+EV-UMA-FIS-03-E77,Umar,land,U-LAND-Bilal,Bilal ibn al-Harith told to keep what he could develop of the Prophet's grant
+EV-UMA-OFF-genera-01-E60,Umar,land,U-LAND-Bilal,the same limit on Bilal's grant
+EV-UMA-FIS-08-E08,Umar,land,U-LAND-Bilal,the same deed told without the name (the part he could cultivate left; the rest granted to another)
+EV-UMA-FIS-05-E86,Umar,land,U-LAND-Jarir-Talhah,a grant to Jarir through Uthman ibn Hunayf
+EV-UMA-FIS-05-E69,Umar,land,U-LAND-Jarir-Talhah,grants to Talhah and Jarir and others; Jarir's grant not shown to be a second
+EV-UMA-OFF-genera-03-E05,Umar,land,U-LAND-Juhaynah,the ruling on a Prophetic grant to Juhaynah or Muzaynah left idle and revived by others
+EV-UMA-FIS-06-E15,Umar,land,U-LAND-Juhaynah,the same ruling
+EV-UMA-FIS-08-E09,Umar,land,U-LAND-Juhaynah,the same ruling
+EV-UMA-FIS-08-E13,Umar,land,U-LAND-Yemenis,a valley given to men of Yemen with a levy on honey
+EV-UMA-FIS-05-E22,Umar,land,U-LAND-five,land granted to five named Companions
+EV-UMA-OFF-genera-02-E17,Umar,land,U-LAND-IbnRufayl,the grant of Ibn al-Rufayl's land to Sa'id ibn Zayd reversed on complaint
+EV-UMA-FIS-05-E26,Umar,land,U-LAND-SaidAs-plot,Sa'id ibn al-As's house plot enlarged
+EV-UMA-FIS-05-E68,Umar,land,U-LAND-Talha-Uyaynah,Abu Bakr's grant to Talhah and Uyaynah not sealed
+EV-UMA-FIS-05-E21,Umar,land,U-LAND-Kufa-plots,Kufa divided into plots
+EV-UMA-FIS-07-E71,Umar,land,U-LAND-Syria-grant,a Prophetic grant in Syria confirmed
+EV-UMA-FIS-06-E81,Umar,land,U-LAND-Basra-Hajr,al-Hajr given to the Basrans
+EV-UMA-FIS-03-E67,Umar,land,U-LAND-Damascus,land at Damascus given and taken back
+EV-UMA-FIS-04-E68,Umar,land,U-LAND-sawafi,the abandoned lands of the Sawad set aside
+EV-UMA-OFF-Madina-01-E51,Umar,land,U-LAND-Zayd,palm gardens for Zayd ibn Thabit
+EV-UTH-FIS-01-E59,Uthman,land,T-LAND-Bashir,al-Salhin offered to Bashir ibn al-Khasasa
+EV-UTH-FIS-02-E03,Uthman,land,T-LAND-sawafi,the set-aside lands given to Companions (Abu Ubayd; no grantee named)
+EV-UTH-FIS-01-E05,Uthman,land,T-LAND-sawafi,the same grants to five or a few named Companions (Musa ibn Talhah)
+EV-UTH-FIS-02-E01,Uthman,land,T-LAND-sawafi,the same grants to five Companions (Musa ibn Talhah)
+EV-UTH-FIS-02-E15,Uthman,land,T-LAND-sawafi,estates in Iraq to named Companions; the grantees overlap (Usamah and Khabbab); not shown to be other grants
+EV-UTH-FIS-02-E39,Uthman,land,T-LAND-sawafi,his answer to the charge of giving land to men: the same grants
+EV-UTH-FIS-02-E60,Uthman,land,T-LAND-sawafi,the report that he was the first to grant estates: the same grants
+EV-UTH-FIS-02-E26,Uthman,land,T-LAND-ShattUthman,Shatt Uthman at Basra to Uthman ibn Abi al-As
+EV-UTH-FIS-01-E37,Uthman,land,T-LAND-Abbas-Rabiah,a house at Basra for al-Abbas ibn Rabi'ah
+EV-UTH-FIS-01-E42,Uthman,land,T-LAND-notables,land exchanged for notables who had emigrated
+EV-UTH-FIS-01-E78,Uthman,land,T-LAND-Antioch,plots at Antioch
+EV-UTH-FIS-01-E76,Uthman,land,T-LAND-coasts,plots for settlers on the Syrian coasts
+EV-UTH-FIS-01-E77,Uthman,land,T-LAND-coasts,the same order for the coastal settlement
+EV-UMA-OFF-Madina-01-E47,Umar,pasture,U-PAST-Sad-boy,Sa'd and the boy cutting in the reserve of Madinah
+EV-UMA-OFF-genera-03-E03,Umar,pasture,U-PAST-Rabadhah,the bedouin's protest at the reserve kept for what is carried in God's cause; tied by its text to the keeper's charge
+EV-UMA-OFF-genera-02-E90,Umar,pasture,U-PAST-Rabadhah,the same protest (Banu Tha'labah)
+EV-UMA-OFF-genera-01-E43,Umar,pasture,U-PAST-Rabadhah,the same protest
+EV-UMA-OFF-genera-01-E71,Umar,pasture,U-PAST-Rabadhah,the keeper Hunayy over the reserve at al-Rabadhah and his charge
+EV-UMA-OFF-Madina-01-E35,Umar,pasture,U-PAST-Rabadhah,the same keeper's charge
+EV-UMA-FIS-08-E36,Umar,pasture,U-PAST-Rabadhah,al-Rabadhah reserved for the alms camels
+EV-UMA-FIS-06-E59,Umar,pasture,U-PAST-Naqi,al-Naqi' reserved for the horses: another place
+EV-UMA-FIS-07-E35,Umar,pasture,U-PAST-Naqi,al-Naqi' for the horses (the event also names al-Rabadhah and al-Sharaf; assigned to the place it names first)
+EV-UMA-OFF-genera-02-E38,Umar,pasture,U-PAST-Taif,the valleys of the honey-keepers at Ta'if
+EV-UMA-FIS-07-E49,Umar,pasture,U-PAST-Taif,the same valleys
+EV-UMA-FIS-08-E33,Umar,pasture,U-PAST-Taif,the same valleys
+EV-UMA-FIS-05-E52,Umar,pasture,U-PAST-Taif,the same reserve at Ta'if
+EV-UTH-FIS-02-E44,Uthman,pasture,T-PAST-alms,the charge of the reserved pasture and his answer (Quraysh asked for one); the charge is the same; not shown to be another reserve
+EV-UTH-OFF-Egypt-01-E27,Uthman,pasture,T-PAST-alms,the Egyptians' charge of the pasture and his answer
+EV-UTH-OFF-Madina-01-E47,Uthman,pasture,T-PAST-alms,the same charge and answer
+EV-BOT-ALL-01-E77,Uthman,pasture,T-PAST-alms,the same charge and answer (reserved before him for the alms)
+EV-UTH-FIS-02-E45,Uthman,pasture,T-PAST-alms,the same pasture for the alms camels and the delegations' objection
+EV-BOT-ALL-01-E29,Uthman,pasture,T-PAST-alms,the same pasture enlarged as the alms camels increased
+EV-BOT-ALL-01-E78,Uthman,pasture,T-PAST-alms,the same answer to a Muhajir
+EV-BOT-ALL-01-E79,Uthman,pasture,T-PAST-alms,the same answer to the besiegers
+EV-UTH-FIS-02-E37,Uthman,pasture,T-PAST-alms,the same answer (Sayf)
+EV-UTH-FIS-02-E47,Uthman,pasture,T-PAST-Naqi,al-Naqi' reserved for the horses (al-Zuhri): another place; Abu Mikhnaf's charge in the same event
+EV-UTH-FIS-02-E35,Uthman,pasture,T-PAST-Naqi,the same report of al-Naqi' with Abu Mikhnaf's charge
+EV-UMA-DIS-genera-01-E20,Umar,punish,U-PUN-Qabisah,Qabisah's companion whipped
+EV-UMA-LEAD-04-E45,Umar,punish,U-PUN-mourners,a woman wailing at night in Madinah struck
+EV-UMA-LEAD-04-E18,Umar,punish,U-PUN-mourners,the women mourning Khalid in Madinah put out with the whip; not shown to be another occasion than E45
+EV-UMA-LEAD-01-E05,Umar,punish,U-PUN-UmmFarwah,Umm Farwah struck at Abu Bakr's death: another occasion
+EV-UMA-DIS-Basra-01-E04,Umar,punish,U-PUN-AbuDhib,Abu Dhib sent to Basra
+EV-UMA-DIS-Basra-01-E03,Umar,punish,U-PUN-Nasr,Nasr ibn al-Hajjaj sent to Basra: another man
+EV-UMA-DIS-Madina-01-E06,Umar,punish,U-PUN-AbuMihjan,Abu Mihjan banished for wine
+EV-UMA-DIS-genera-01-E05,Umar,punish,U-PUN-AbuMihjan,the same banishment
+EV-UMA-LEAD-01-E73,Umar,punish,U-PUN-AbuMihjan,the same banishment
+EV-UMA-FIS-01-E74,Umar,punish,U-PUN-AbuShajarah,Abu Shajarah struck
+EV-UMA-DIS-Madina-01-E11,Umar,punish,U-PUN-AmrMadikarib,Amr ibn Ma'dikarib struck
+EV-UMA-DIS-genera-01-E26,Umar,punish,U-PUN-remember-God,a man struck who told him to remember God
+EV-UMA-OFF-Kufa-01-E28,Umar,punish,U-PUN-Daniel,the man seeking the books of Daniel struck
+EV-UMA-LEAD-03-E66,Umar,punish,U-PUN-Hisham,Hisham ibn Ikrimah struck
+EV-UMA-FIS-08-E29,Umar,punish,U-PUN-Hijaz,the Jews and Christians expelled from the Hijaz (Fadak; Tayma; Khaybar)
+EV-UMA-FIS-04-E35,Umar,punish,U-PUN-Hijaz,the same expulsion from the Hijaz
+EV-UMA-FIS-03-E74,Umar,punish,U-PUN-Hijaz,the same expulsion (the Jews of Khaybar)
+EV-UMA-FIS-06-E14,Umar,punish,U-PUN-Hijaz,the same expulsion (Khaybar)
+EV-UMA-OFF-genera-03-E13,Umar,punish,U-PUN-Hijaz,the same expulsion (Khaybar and Fadak)
+EV-UMA-FIS-07-E65,Umar,punish,U-PUN-Hijaz,the same expulsion (the Khaybar cultivators)
+EV-UMA-OFF-genera-01-E09,Umar,punish,U-PUN-Hijaz,the same expulsion (Khaybar)
+EV-UMA-LEAD-06-E76,Umar,punish,U-PUN-Hijaz,the same expulsion from the Hijaz (the event also names Najran; assigned to the measure it names first)
+EV-UMA-LEAD-07-E55,Umar,punish,U-PUN-Hijaz,the polytheists expelled from the peninsula: not shown to be another measure
+EV-UMA-OFF-genera-03-E14,Umar,punish,U-PUN-Hijaz,the Jews of Wadi al-Qura (one view): part of the same expulsion; not shown to be another
+EV-UMA-OFF-Kufa-01-E44,Umar,punish,U-PUN-Najran,the people of Najran expelled
+EV-UMA-FIS-08-E53,Umar,punish,U-PUN-Najran,the same expulsion
+EV-UMA-FIS-06-E83,Umar,punish,U-PUN-Najran,the same expulsion
+EV-UMA-OFF-genera-03-E10,Umar,punish,U-PUN-Najran,the same expulsion (Abu Ubayd)
+EV-UMA-FIS-02-E05,Umar,punish,U-PUN-Najran,the same expulsion (Abu Ubayd)
+EV-UMA-LEAD-02-E62,Umar,punish,U-PUN-Najran,the same expulsion; Ali later declines to reverse it
+EV-UMA-LEAD-07-E24,Umar,punish,U-PUN-Najran,the same expulsion
+EV-UMA-OFF-Arabia-01-E24,Umar,punish,U-PUN-Najran,the same expulsion
+EV-UMA-LEAD-04-E27,Umar,punish,U-PUN-MalikIyad,his client Malik ibn Iyad beaten
+EV-UMA-LEAD-03-E42,Umar,punish,U-PUN-rows,men out of line in the rows struck
+EV-UMA-DIS-Madina-01-E21,Umar,punish,U-PUN-Rabiah,Rabi'ah ibn Umayyah banished for wine
+EV-UMA-DIS-Madina-01-E22,Umar,punish,U-PUN-Rabiah,the same banishment of Rabi'ah (the event also names Ruwayshid's shop; one event goes to one act; Ruwayshid's is not counted as an act of its own)
+EV-UMA-LEAD-04-E88,Umar,punish,U-PUN-Sad-distribution,Sa'd struck at a distribution
+EV-UMA-DIS-Syria-01-E04,Umar,punish,U-PUN-SaidAmir,Sa'id ibn Amir struck over the kharaj
+EV-UMA-DIS-genera-01-E15,Umar,punish,U-PUN-Sabigh,Sabigh beaten and sent away
+EV-UMA-FIS-05-E33,Umar,punish,U-PUN-Salamah,Salamah struck in the market
+EV-UMA-LEAD-03-E48,Umar,punish,U-PUN-doorkeeper,the man who struck his doorkeeper whipped
+EV-UMA-LEAD-05-E18,Umar,punish,U-PUN-ghee,the servant and Safiyyah struck over the ghee
+EV-UMA-DIS-genera-01-E34,Umar,punish,U-PUN-group-leader,the leader of a group that prayed for the amir struck
+EV-UMA-LEAD-05-E20,Umar,punish,U-PUN-Ubayy,the whip raised against Ubayy ibn Ka'b
+EV-UMA-DIS-Madina-01-E32,Umar,punish,U-PUN-Uyaynah,Uyaynah ibn Hisn struck
+EV-UMA-LEAD-06-E15,Umar,punish,U-PUN-ZaydKhalid,Zayd ibn Khalid struck for praying after the afternoon prayer
+EV-UMA-LEAD-02-E36,Umar,punish,U-PUN-Jarud,al-Jarud struck
+EV-UMA-LEAD-02-E37,Umar,punish,U-PUN-Rabi,al-Rabi ibn Ziyad struck
+EV-UTH-OFF-Kufa-01-E14,Uthman,punish,T-PUN-IbnMasud,Ibn Mas'ud summoned and beaten
+EV-UTH-DIS-Madina-01-E66,Uthman,punish,T-PUN-AbuDharr,Abu Dharr sent out and the escort forbidden
+EV-UTH-DIS-genera-01-E35,Uthman,punish,T-PUN-AbuDharr,the same case: banished or went of his own wish
+EV-UTH-OFF-Syria-01-E01,Uthman,punish,T-PUN-AbuDharr,the same case: his summons from Syria and the going to al-Rabadhah; one man for one matter
+EV-UTH-DIS-Basra-01-E02,Uthman,punish,T-PUN-AmirAbdQays,Amir ibn Abd Qays moved from Basra
+EV-UTH-DIS-Madina-01-E68,Uthman,punish,T-PUN-Ammar-banish,Ammar ordered to Abu Dharr's place over his words on Abu Dharr
+EV-UTH-DIS-Madina-03-E36,Uthman,punish,T-PUN-Ammar-banish,the same intended banishment of Ammar and Ali's intercession
+EV-UTH-DIS-Madina-03-E35,Uthman,punish,T-PUN-Ammar-beating,the beating of Ammar (causes differ): another deed than the banishment
+EV-UTH-DIS-Madina-05-E13,Uthman,punish,T-PUN-Ammar-beating,the same beating (Uqbah on his order: a claim)
+EV-UTH-OFF-Madina-01-E28,Uthman,punish,T-PUN-Ammar-beating,the same beating (by his messenger)
+EV-UTH-DIS-Kufa-01-E19,Uthman,punish,T-PUN-Kufan-exiles,Amr ibn Zurarah sent to Syria; Abu Mikhnaf places it under al-Walid; he is among the readers sent to Syria; not shown to be two exiles
+EV-UTH-DIS-Kufa-01-E09,Uthman,punish,T-PUN-Kufan-exiles,the Kufan critics sent to Syria at Sa'id's request
+EV-UTH-OFF-Kufa-01-E22,Uthman,punish,T-PUN-Kufan-exiles,the same readers sent to Syria
+EV-UTH-DIS-Syria-01-E05,Uthman,punish,T-PUN-Kufan-exiles,the same men sent on to Hims: one case
+EV-UTH-DIS-Syria-01-E06,Uthman,punish,T-PUN-Kufan-exiles,the same men in the Jazirah: one case
+EV-UTH-DIS-Syria-01-E04,Uthman,punish,T-PUN-Kufan-exiles,the same men ordered back to Kufa: one case
+EV-UTH-DIS-genera-01-E82,Uthman,punish,T-PUN-Kufan-exiles,his answer on the men he moved from their towns: the same deed
+EV-UTH-OFF-Basra-01-E08,Uthman,punish,T-PUN-Hakim,Hakim ibn Jabalah held at Basra
+EV-UTH-DIS-Basra-01-E03,Uthman,punish,T-PUN-Hakim,the same detention
+EV-UTH-FIS-01-E65,Uthman,punish,T-PUN-Humran,Humran sent away (over the report on al-Walid)
+EV-UTH-DIS-Basra-01-E01,Uthman,punish,T-PUN-Humran,the same sending of Humran to Basra (another reason given)
+EV-UTH-OFF-Kufa-01-E09,Uthman,punish,T-PUN-Humran,the same sending to Basra
+EV-UTH-OFF-Madina-01-E02,Uthman,punish,T-PUN-Humran,the same sending away (another reason given); not shown to be two
+EV-UTH-OFF-Kufa-01-E17,Uthman,punish,T-PUN-Kab,Ka'b ibn Abdah flogged and sent away
+EV-UTH-DIS-genera-01-E66,Uthman,punish,T-PUN-Kab,Ka'b ibn Dhi al-Hubka: the same man of Nahd sent to Dunbawand; not shown to be two
+EV-UTH-DIS-Kufa-01-E24,Uthman,punish,T-PUN-Kab,the same man
+EV-UTH-DIS-genera-01-E18,Uthman,punish,T-PUN-Hakam,his answer on the return of al-Hakam
+EV-UTH-LEAD-01-E48,Uthman,punish,T-PUN-Hakam,al-Hakam readmitted to Madinah
+EV-UTH-DIS-Madina-02-E26,Uthman,punish,T-PUN-Abbas-slight,a man who slighted al-Abbas beaten
+EV-UTH-DIS-Madina-02-E36,Uthman,punish,T-PUN-young-men,young men of Madinah banished

@@ -1,0 +1,44 @@
+{
+ "batch": "R13",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 103,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 42739,
+ "cache_read_input_tokens": 76649,
+ "output_tokens": 13947,
+ "context": 42747,
+ "cost_usd_at_list_price": 0.31828860000000003,
+ "models": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 13947,
+   "cacheReadInputTokens": 76649,
+   "cacheCreationInputTokens": 42739,
+   "contextWindow": 1000000
+  },
+  "claude-haiku-5-5": {
+   "inputTokens": 1732,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 2,
+ "parts": 2,
+ "characters": 53717,
+ "parts_written": [
+  "R13.part1.jsonl",
+  "R13.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 1 line and part 2 has 1 line.\n\nEncounters: 2 in part 1 and 8 in part 2.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R13-01, first encounter:** The matter is coded `an alleged fault of an official` by first fit. The reports speak of faulting both Said and Uthman, and R01374 mentions Uthman only.\n- **R13-01, second encounter (R06174):** The passage does not say why the Kufan nobles complained of the group. I coded the matter `other`.\n- **R13-02, Aisha:** Uthman's reply is a prayer to be spared \"their guile\". I coded it `rebukes`, but it could be read as `no response reported`.\n- **R13-02, Muhammad ibn Abi Bakr:** I coded him as `a critic from the provinces` and the matter as `a criticism of the caliph himself`. He seizes Uthman's beard, and Uthman's words are coded `rebukes`.\n- **R13-02, besiegers:** The demand for Marwan is coded `a request`. The passage does not say whether Marwan held an office.\n- **R13-02, R02624:** Here Uthman answers \"whom do you suspect\" with \"I clear no one\". The other tellings have him name Ali. I did not split it into a separate encounter and placed it with the Egyptians' letter encounter.\n- **R13-02, Ibn Maslama (R04112):** Uthman sends him to turn the Egyptians back and he refuses. I did not log it, because Uthman asks for the service and no one raises a matter against him.\n- **R13-02, not logged:** I did not log Ali's refusal to go with the Egyptians (R01437 and similar rows). I also did not log Uthman's message to Sa'd (R02732)."
+}

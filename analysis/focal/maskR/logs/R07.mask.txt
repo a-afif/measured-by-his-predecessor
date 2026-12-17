@@ -1,0 +1,42 @@
+R07 mask | context 69381 | output 42088 | cache read 98843 | turns 6 | seconds 291 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote 9 lines to each part file. Part 1 has 13 encounters and part 2 has 18, so 31 in all. I ran no checks.
+
+**Cases the sheet did not foresee or that I could not place with confidence:**
+- **R07-01:** Nothing says who spoke "I have forgiven you". "أقيد" can be read as consent or as a question. I coded the response as `explains or persuades`. The passage does not show whether he was already caliph, so `while_caliph` is `unclear`.
+- **R07-02:** The passage does not say to whom the narrator's father appealed against Ibn Umar. I logged no encounter.
+- **R07-03:**
+  - The second caliph (ص) let Hakam's family into Madinah and the Muslims objected. The passage does not say the objection reached him, so I logged no encounter for it.
+  - The one encounter logged is the caliph س declining ص's request.
+- **R07-05:**
+  - The group is mixed (Ibn al-Zubayr, Marwan and others), so `person_kind` is a rough choice.
+  - `while_caliph` is `unclear`.
+- **R07-06:**
+  - The tellings differ. R09403 gives one refusal with a "take your family" condition. R08875 tells a first refusal and a later conditional leave.
+  - I logged the first refusal once with both rows. The conditional leave is a separate encounter with R08875 only.
+- **R07-09:**
+  - The frame speaker is a later man and I did not code him.
+  - I logged the notables' request for time as an encounter. R02506 does not say outright that he granted it.
+  - `while_caliph` is `unclear`.
+- **R07-10:** The group speaks as "us" in Ibn Abbas's letter, so I coded the kind as `a petitioner`, which is a rough choice.
+- **R07-11:** The passage does not say which of the two men appealed. I coded the response as `lets pass or pardons`, since he kept the judge in his post.
+- **R07-12:**
+  - I logged Ali (advice, then his reproach), Marwan, and Nailah.
+  - R01450 breaks off before the caliph's answer to Nailah, and R03292 shows only that he sent for Ali.
+  - The Marwan encounter is a judgement call. I coded it `accepts and changes`.
+- **R07-13:**
+  - The Mughira exchange is told two ways, so I logged two encounters with one `occasion_key`. In R06069 he asks for a post and is called sinful. In R08981 the caliph asks about his past conduct.
+  - R00969 (Ammar rebuked) is logged apart from the removal telling.
+  - I did not code Amr ibn Ma'dikarib's exchange.
+  - R00971 has an unclear speaker.
+- **R07-15:** The passage does not say what the exiled men did, so the matter is `other`.
+- **R07-16:** I logged the Kufan writers as the person wit
+--- the check:
+ ~ R07-03, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R07-04, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R07-04, encounter 2: the summary has 46 words (the sheet allows 45)
+ ~ R07-04, encounter 3: the summary has 48 words (the sheet allows 45)
+ ~ R07-09, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R07-09, encounter 2: the summary has 46 words (the sheet allows 45)
+ ~ R07-18, encounter 1: the summary has 47 words (the sheet allows 45)
+R07 mask: OK | events 18 | with an encounter 14 | encounters 27 | quotations exact 27, near 0, not found 0 | warnings 7

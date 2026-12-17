@@ -1,0 +1,516 @@
+Caliph: Uthman ibn Affan. Part 4 of 6 of the list. Entries in this part: 97.
+
+[JT167] Amr ibn al-As
+  key: uthman-amr-says-be-just-or-step-aside
+  told: Amr, whom Uthman had removed from Egypt, tells him he has led the people on a hard road and should be just or step aside. Uthman answers that his garment has been lice-ridden since he removed him, and in R03385 threatens him.
+  words quoted: «يا ابن النابغة قمل درعك مذ عزلتك عن مصر»
+
+[JT358] Amr ibn al-As
+  key: uthman-and-amr-ibn-al-as-over-egypt-and-changes
+  told: Amr said the minbar, garments and hair were as they were, yet Uthman had changed, and told him to be just or step down. Uthman asked if he spoke so because he was dismissed from Egypt, and threatened him.
+  words quoted: «أيضا تتكلم بهذا لأني عزلتك عن مصر؟! وتوعده»
+
+[JT371] Amr ibn al-As
+  key: uthman-consults-aides-amr-says-be-upright-or-resign
+  told: Asked for his view, Amr tells Uthman he has burdened the people with what they dislike and bids him be upright or step down, or else press on. Uthman answers sharply; Amr later says he spoke so that the people would hear him.
+  words quoted: «فقال عثمان ما لك قمل فروك أهذا الجد منك»
+
+[JT099] Amr ibn al-As
+  key: uthman-hima-objections-in-assembly
+  told: Amr ibn al-As told Uthman he had led the people over rough ways and should repent to God. Uthman raised his hands, told the people to repent of every sin, and said he was the first to repent.
+  words quoted: «فرفع عثمان يديه وقال توبوا إلى الله من كل ذنب اللهم إني أول تائب إليك»
+
+[JT053] Amr ibn al-As
+  key: uthman-pulpit-speech-amr-calls-to-repent
+  told: While Uthman speaks from the pulpit, Amr calls on him to fear God and repent. Uthman answers him sharply, saying his cloak has grown lice since he was left without work. Uthman then makes his repentance in prayer, answering another voice.
+  words quoted: «قملت والله جبتك منذ تركتك من العمل»
+
+[JT021] Amr ibn al-As
+  key: uthman-rebukes-amr-ibn-al-as-on-greeting
+  told: Amr enters to greet Uthman. Uthman says it has reached him that Amr is among those who strive against him, and asks how he can then come to greet him. Amr says there is no good for him in Uthman's neighbourhood and leaves for Syria.
+  words quoted: «وأنت أيضا ممن توليت على الناس فيما بلغني وتسعى في الساعين علي»
+
+[JT439] Amr ibn al-As
+  key: uthman-splits-egypt-command-amr-refuses
+  told: After the Romans are beaten Uthman wishes Amr to lead the war and Abdullah ibn Sa'd the revenue. Amr refuses, saying he would hold the cow by its horns while another milks it. Uthman then gives Egypt to Abdullah ibn Sa'd.
+  words quoted: «والأمير يحلبها فولى عثمان بن سعد مصر»
+
+[JT401] Amr ibn al-As, governor of Egypt
+  brought to the caliph by: Abd Allah ibn Sad ibn Abi Sarh
+  key: amr-removed-from-egypt-after-ibn-sad-complaint
+  told: Words pass between Abd Allah ibn Sad, who held the tax of Egypt, and Amr; Abd Allah writes to Uthman complaining of Amr. Uthman removes Amr and gives both offices to Abd Allah.
+  words quoted: «فكتب عبد الله يشكو عمرا فعزله عثمان وجمع العملين لعبد الله بن سعد»
+
+[JT001] Amr ibn al-As, Uthman's governor in Egypt
+  brought to the caliph by: Abdullah ibn Sa'd ibn Abi Sarh
+  key: amr-removed-from-egypt-after-abdullah-complaint
+  told: Abdullah ibn Sa'd, over the revenue of Egypt, writes to Uthman complaining that Amr broke the revenue; Amr writes against Abdullah. Uthman writes to Amr to come away and gives Abdullah the revenue and the army.
+  words quoted: «فكتب عثمان إلى عمرو: انصرف، وولى عبد الله بن سعد الخراج والجند»
+
+[JT283] Marwan
+  key: amr-ibn-al-as-speaks-against-uthman
+  told: After Amr left, Marwan told Uthman that Amr had mentioned Uthman's father. Uthman told him to let it be, saying that when men mention the fathers of others, their own are mentioned.
+  words quoted: «فقال عثمان: دع هذا عنك، من ذكر آباء الرجال ذكروا أباه»
+
+[JT105] Marwan
+  key: marwan-offers-to-speak-to-egyptians
+  told: With Marwan seated by him, Marwan asked to be allowed to speak to the Egyptians. Uthman told him to leave and asked what his speaking had to do with this matter; Marwan left.
+  words quoted: «فقال عثمان فض الله فاك اخرج عني وما كلامك في هذا الأمر»
+
+[JT055] Marwan
+  key: uthman-pulpit-speech-amr-calls-to-repent
+  told: Marwan urges Uthman to speak and tell people that the Egyptians have turned back and what reached them was false. Uthman first refuses, then Marwan keeps pressing and he goes out and speaks from the pulpit.
+  words quoted: «فلم يزل به مروان حتى خرج فجلس على المنبر»
+
+[JT009] Marwan
+  key: uthman-siege-marwan-goes-out
+  told: Uthman tells Marwan to sit and not go out. Marwan does not obey and says Uthman will not be killed and no one will reach him, then goes out to the people. The passage tells no answer from Uthman.
+  words quoted: «ثم قال لمروان: اجلس فلا تخرج، فعصاه مروان، فقال: والله لا تقتل، ولا يخلص إليك»
+
+[JT089] Marwan ibn al-Hakam
+  key: marwan-advises-uthman-and-speaks-to-crowd
+  told: Marwan tells Uthman that his declaration came too late and that standing on his course is better than a repentance made under pressure; a great crowd is at the door. Uthman tells him to go out and speak to them, as he is ashamed to do so himself.
+  words quoted: «قد اجتمع إليك على الباب مثل الجبال من الناس فقال عثمان: فاخرج اليهم فكلمهم، فانى استحى أن أكلمهم»
+
+[JT320] Marwan ibn al-Hakam
+  key: marwan-disputes-with-companions-before-uthman
+  told: The passage says that when Marwan, Uthman's secretary, disputed with Companions of the Prophet in front of Uthman, Uthman turned him back from it and rebuked him.
+  words quoted: «وينازع مروان أصحاب رسول الله - صلى الله عليه وسلم - بين يديه فيرده عن ذلك ويزبره»
+
+[JT273] Marwan ibn al-Hakam
+  key: marwan-offers-sword-at-pulpit-speech
+  told: After Uthman's speech on the pulpit, Marwan says that if they wish the sword will judge between them. Uthman tells him to be silent and asks whether he had not told him earlier not to speak; Marwan is silent.
+  words quoted: «اسكت لاسكت دعني وأصحابي ما منطقك في هذا ألم أتقدم إليك ألا تنطق»
+
+[JT143] Marwan ibn al-Hakam
+  brought to the caliph by: the besiegers of Uthman's house, men from Kufa, Basra and Egypt
+  key: siege-besiegers-demand-marwan
+  told: The men besieging Uthman's house demand that Marwan be handed over to them. Uthman refuses to give him up.
+  words quoted: «وطالبوه بمروان، فأبى أن يخلي عنه»
+
+[JT235] Marwan ibn al-Hakam
+  key: siege-uthman-restrains-defenders
+  told: Marwan asks why Uthman stops the people from fighting, says fighting them has become lawful, and that the sons of his father's house would defend him. Uthman again adjures him to hold his hand.
+  words quoted: «قال: «أقسمت عليك لما كففت يدك»»
+
+[JT246] Marwan ibn al-Hakam
+  key: siege-uthman-restrains-defenders
+  told: Uthman adjures all who owe him obedience to lay down their arms. Everyone does so except Marwan, who says he adjures himself not to lay down his. The passage tells no answer from Uthman.
+  words quoted: «فألقى القوم أسلحتهم إلا مروان فإنه قال: وأنا أعزم على نفسي ألا ألقي سلاحي»
+
+[JT465] Marwan ibn al-Hakam
+  key: uthman-grants-marwan-fifth-of-spoils
+  told: Marwan buys the fifth of the spoils of Ifriqiya for a large sum, then Uthman is spoken to and gives it to him as a gift.
+  words quoted: «فابتاع خمس الغنيمة بمائة ألف أو مائتي ألف دينار فكلم عثمان فوهبها له»
+
+[JT412] Marwan ibn al-Hakam
+  key: uthman-promise-turned-by-marwan
+  told: After Uthman had spoken to the people, wept and promised satisfaction, Marwan came in to him and kept urging him until he turned him from his view and from what he had intended.
+  words quoted: «ودخل عليه مروان، فلم يزل يفتله في الذروة والغارب حتى فتله عن رأيه، وأزاله عما كان يريد»
+
+[JT247] Marwan ibn al-Hakam
+  key: uthman-visits-ali-sick
+  told: While Uthman visits the sick Ali, Marwan says that in that case they would break their spears and cut their swords. Uthman tells him to be silent, asking what he has to do with it.
+  words quoted: «اسكت، ما أنت وذاك لا أم لك»
+
+[JT275] Ammar ibn Yasir
+  brought to the caliph by: Ibn Abi Sarh
+  key: ammar-incites-egypt-ibn-abi-sarh-reports
+  told: Ibn Abi Sarh writes that Ammar in Egypt urged the people to depose Uthman, and asks leave to punish him. Uthman does not allow it and orders him to prepare Ammar well and send him to Uthman.
+  words quoted: «بئس الرأي رأيت يا ابن أبي سرح فأحسن جهاز عمار واحمله إلي»
+
+[JT279] Ammar ibn Yasir
+  key: ammar-remark-on-abu-dharr-death
+  told: When Uthman heard of Abu Dharr's death, Ammar said, 'May God have mercy on Abu Dharr, from all our selves.' This weighed on Uthman, who wished to send Ammar away too. Ammar stayed in his house and Uthman held back from him.
+  words quoted: «وبلغ عثمان ما تكلمت به بنو مخزوم فأمسك عنه»
+
+[JT391] Ammar ibn Yasir
+  key: ammar-sent-to-rabadha-after-abu-dharr
+  told: Uthman hears of Abu Dharr's burial and prays for mercy on him; Ammar says God have mercy on Abu Dharr from all their hearts. Uthman, angered, asks if Ammar thinks he regrets the exile to al-Rabadha, orders him pushed away and sent to Abu Dharr's place.
+  words quoted: «وأنت فالحق بالمكان الذي كان فيه أبو ذر ولا تبرحه أبدا»
+
+[JT238] Ammar ibn Yasir
+  key: uthman-ammar-exile-banu-makhzum-ali
+  told: When Uthman hears of Abu Dharr's death and says God have mercy, Ammar adds that it is from all their souls. Uthman insults him, has him struck on the nape and tells him to go to Abu Dharr's place; he later holds back.
+  told also: Uthman learns of Ammar's words and intends, or orders, his exile; Banu Makhzum turn to Ali. Uthman then holds back from Ammar and, in one telling, regrets it. The exile is not carried out.
+  words quoted: «وأمر فدفع في قفاه وقال: الحق بمكانه» | «وبلغ عثمان ما تكلمت به بنو مخزوم فأمسك عنه»
+
+[JT168] Ammar ibn Yasir
+  brought to the caliph by: Abd Allah ibn Sa'd ibn Abi Sarh, governor of Egypt
+  key: uthman-ammar-in-egypt-reported-by-ibn-abi-sarh
+  told: Sent by Uthman to Egypt, Ammar is reported by Ibn Abi Sarh as stirring the people against Uthman. In R03250 Uthman does not allow punishing him but tells the governor to equip Ammar and send him to him.
+  words quoted: «بئس الرأي رأيت يا ابن أبي سرح، فأحسن جهاز عمار واحمله إلي»
+
+[JT354] Ammar ibn Yasir
+  key: uthman-and-ammar-over-jewellery
+  told: Ammar said he would be the first to be unwilling. Uthman said he had dared against him and had him beaten until he fainted.
+  words quoted: «فقال عثمان: لقد اجترأت علي يا ابن سمية، وضربه حتى غشي عليه»
+
+[JT124] Ammar ibn Yasir
+  key: uthman-angry-at-ammar-burials
+  told: Uthman, away at the time, learns that Ammar buried Ibn Mas'ud, and later al-Miqdad, without telling him. His anger at Ammar is great and he says the words about Ammar quoted here.
+  words quoted: «فاشتد غضب عثمان على عمار وقال ويلي على ابن السوداء أما لقد كنت به عليما»
+
+[JT418] Ammar ibn Yasir
+  key: uthman-beats-ammar
+  told: Uthman says he will give and appoint the Banu Umayya despite those who dislike it. Ammar says 'despite my nose?' and mentions Abu Bakr and Umar; Uthman tramples him. He then offers retaliation, blood money or pardon, and Ammar refuses all.
+  told also: After people spoke harshly of Uthman taking jewels from the treasury for his family, he says they will take their need from the fay. Ammar says his nose will be the first to be humbled; Uthman has him seized and beats him until he faints.
+  words quoted: «فغضب عثمان رضي الله عنه فوثب إليه فوطئه وطأ شديدا، فأجفله الناس عنه» | «فقال عثمان: أعلي يا ابن المتكاء تجترئ؟ خذوه، فأخذ ودخل عثمان فدعا به فضربه حتى غشي عليه»
+
+[JT419] Ammar ibn Yasir
+  key: uthman-beats-ammar
+  told: A letter or a list of Uthman's faults is drawn up by Companions, and Ammar alone brings it in or admonishes him. Uthman, in one telling calling him a liar, has him beaten, and in some tellings strikes him himself.
+  told also: Told that Ammar will be the first to seek retaliation from him, the commander of the believers says he struck Ammar because Ammar was hasty, frowned at him and called him unjust, and says Ammar may come and take retaliation.
+  words quoted: «فأمر به فضرب حتى فتق فكان لا يستمسك بوله» | «إن سبب ضرب عمار هو أنه تعجل وعبس في وجهي ونعتني بالظلم ولم يحفظ حرمتي»
+
+[JT420] Ammar ibn Yasir
+  key: uthman-beats-ammar
+  told: In one telling Uthman passes a new grave, learns it is Ibn Masud's, and is angry that Ammar hid his death, so he tramples him. In another he has Ammar beaten over a matter in dispute between them, until he faints.
+  words quoted: «فعندها وطيء عمارا حتى أصابه الفتق»
+
+[JT165] Ammar ibn Yasir
+  key: uthman-jewellery-ammar-objects-in-mosque
+  told: After Uthman said the wealth was God's and he gave it to whom he wished, Ammar said he was the first to dislike it. Uthman said he had dared against him, and he struck him until he fainted.
+  words quoted: «فقال عثمان: لقد اجترأت علي يا ابن سمية، وضربه حتى غشي عليه»
+
+[JT417] Ammar ibn Yasir and Abbas ibn Utba ibn Abi Lahab
+  key: uthman-strikes-ammar-and-abbas
+  told: Ammar and Abbas ibn Utba had words between them, and Uthman struck both of them. The narrator says this left ill feeling between their families.
+  words quoted: «كان بينه وبين عباس بن عتبة بن أبي لهب كلام فضربهما عثمان»
+
+[JT152] Ammar ibn Yasir and Abbas ibn Utba ibn Abi Lahab
+  key: uthman-strikes-ammar-and-abbas-ibn-utba
+  told: Ammar ibn Yasir and Abbas ibn Utba had words with each other, and Uthman struck both of them. The passage says this left ill feeling between the two families.
+  words quoted: «كان بينه وبين عباس بن عتبة بن أبي لهب كلام، فضربهما عثمان»
+
+[JT049] Ammar ibn Yasir and the men around him in Egypt
+  brought to the caliph by: Abd Allah ibn Sa'd ibn Abi Sarh, governor of Egypt
+  key: ammar-in-egypt-ibn-abi-sarh-reports
+  told: Ibn Abi Sarh writes that Ammar and those with him speak against Uthman and asks leave to punish them. Uthman does not give leave and orders Ibn Abi Sarh to treat them well and equip them; in one telling he has Ammar brought to Madinah.
+  words quoted: «فإذا أتاك كتابي هذا فأحسن صحبتهم ما صحبوك»
+
+[JT242] Amr ibn Zurara, Kumayl ibn Ziyad, Malik ibn al-Harith and other Kufan readers
+  brought to the caliph by: Said ibn al-As, governor of Kufa
+  key: kufa-readers-reported-by-said-sent-to-syria
+  told: Said writes that a group of Kufan readers struck his police chief and insulted him. Uthman writes to them to go to Syria and take part in its campaigns, and tells Said he has spared him their burden.
+  words quoted: «فكتب عثمان رضي الله عنه إلى الذين سماهم أن يأتوا الشام ويغزوا مغازيهم»
+
+[JT268] Amr ibn Zurara al-Nakhai, with Kumayl ibn Ziyad
+  brought to the caliph by: al-Walid, who wrote after Khalid ibn Urfuta told him
+  key: kufa-amr-ibn-zurara-calls-to-depose-uthman
+  told: Amr ibn Zurara calls on the people to depose Uthman. Khalid ibn Urfuta tells al-Walid, who writes to Uthman. Uthman writes back calling Ibn Zurara a rough bedouin and ordering him sent to Syria; he was sent.
+  words quoted: «إن ابن زرارة أعرابي جلف فسيره إلى الشام»
+
+[JT066] Ibn Masud (Abd Allah ibn Masud) of Kufa
+  key: ibn-masud-refuses-mushaf-uthman
+  told: After Uthman ordered the copies of the Quran gathered, Ibn Masud in Kufa refused to hand over his copy. Uthman wrote for him to be sent; in the mosque Uthman called him an evil beast, Ibn Masud answered harshly, and Uthman ordered him dragged by the foot, breaking two ribs.
+  words quoted: «فكلمه ابن مسعود بكلام غليظ فأمر به عثمان فجز برجله حتى كسر له ضلعان»
+
+[JT385] Abu Musa al-Ashari, governor of Basra
+  brought to the caliph by: Ghaylan ibn Kharasha al-Dabbi and the men of Basra with him
+  key: basra-complaint-against-abu-musa
+  told: Ghaylan ibn Kharasha, speaking for men of Basra, complains to Uthman of Abu Musa and asks for another governor. Uthman removes Abu Musa and appoints Abd Allah ibn Amir over Basra.
+  words quoted: «فدعا عبد الله بن عامر وأمره على البصرة»
+
+[JT081] the Muslims of Madinah
+  key: uthman-returns-hakam-to-madinah
+  told: Uthman, as caliph, brings al-Hakam and his sons into Madinah, saying he had asked the Prophet for this and been promised leave. The Muslims object to him for bringing them in. No further answer is told.
+  words quoted: «فأنكر المسلمون عليه إدخاله إياهم المدينة»
+
+[JT396] the maternal uncle of Abu Raja, who threw a borrowed dog at the owners' mother
+  brought to the caliph by: the owners of the dog
+  key: man-imprisoned-for-satire-over-dog
+  told: A man borrows a dog from some people and, when they want it back, throws their mother in verse with the dog. They appeal to Uthman against him, and Uthman imprisons him until he dies.
+  words quoted: «فاستعدوا عليه عثمان رضي الله عنه، فحبسه حتى مات»
+
+[JT045] Muawiya
+  key: muawiya-offers-syrian-troops-to-uthman
+  told: Muawiya wrote to Uthman, when he saw how the people were, offering to send ten thousand men of Syria as helpers against anyone he disliked. Uthman answered no.
+  told also: Muawiya asked that he and the governors be sent back to their posts, advised Uthman to go to Syria, and offered an army to stay with him. Uthman refused, giving as reasons the place of the Messenger's migration and not being the first to come on the Companions with an army.
+  words quoted: «هل لك أن أحمل إليك عشرة آلاف من أهل الشام، فمن أنكرته كانوا أعوانا لك عليه ويدا معك؟ فقال: لا» | «فأبى وقال: لا أخرج من مهاجر رسول الله وجوار قبره ومسكن أزواجه»
+
+[JT070] Muawiya
+  key: muawiya-urges-uthman-to-syria
+  told: On leaving, Muawiya urged Uthman to come with him to Syria, then to let him send a force to Madinah. Uthman refused both, saying he would not sell the neighbourhood of the Messenger and would not strain the provision of his neighbours with troops.
+  words quoted: «أنا أقتر على جيران رسول الله ص الأرزاق بجند تساكنهم»
+
+[JT027] Mu'awiya, governor in Syria
+  key: muawiya-presses-uthman-for-sea-raid
+  told: Mu'awiya kept pressing Uthman until he gave leave for raiding by sea, and told him to keep extra troops on the coasts and to settle them there.
+  words quoted: «وأن معاوية لم يزل بعثمان حتى أذن له في الغزو بحرا»
+
+[JT211] Muawiya, governor of Syria
+  key: muawiya-asks-leave-to-take-rhodes
+  told: Muawiya wrote asking leave to conquer the island of Rhodes. Uthman consulted the Muslims, then wrote giving leave, with a warning to fear God and be careful of the sea.
+  words quoted: «فكتب عثمان إلى معاوية أني قد أذنت لك فيما سألت فاتق الله ولا تضيع الحزم»
+
+[JT210] Muawiya, governor of Syria
+  key: muawiya-offers-uthman-syria-and-army
+  told: After the advice Uthman asked of the governors, Muawiya, unasked, urged him to come to Syria and then offered to send a Syrian army. Uthman refused both, giving as reasons that he would not leave the Prophet's city nor be the first to humble the Emigrants.
+  words quoted: «فقال: ما كنت لأفارق مهاجر رسول الله صلى الله عليه وسلم ومسجده ومنازل أزواجه»
+
+[JT370] Muawiya, governor of Syria
+  key: muawiya-offers-uthman-syrian-army
+  told: Muawiya urges Uthman to come to Syria and offers to send an army from Syria to protect him. Uthman refuses, saying he will not leave the Prophet's place of emigration and mosque nor be the first to humble the Muhajirun with an army.
+  words quoted: «ما كنت لأفارق مهاجر رسول الله صلى الله عليه وسلم ومسجده ومنازل أزواجه»
+
+[JT139] Muawiya, governor of Syria
+  key: muawiya-urges-uthman-to-go-to-syria
+  told: On leaving, Muawiya urged Uthman to come with him to Syria, or to let him send a force to stay in Madinah. Uthman refused each, saying he would not sell the Prophet's neighbourhood nor straiten its people with soldiers.
+  words quoted: «أنا لا أبيع جوار رسول الله ص بشيء، وإن كان فيه قطع خيط عنقي»
+
+[JT005] Mu'awiya, governor of Syria
+  key: muawiya-urges-uthman-to-syria
+  told: Mu'awiya urges Uthman to come with him to Syria, then offers to send a force to stay in Madinah. Uthman refuses both, saying he will not sell the neighbourhood of the Prophet and will not stint the stipends of its people.
+  words quoted: «فقال: أنا لا أبيع جوار رسول الله ص بشيء، وإن كان فيه قطع خيط عنقي»
+
+[JT368] Muawiya, governor of Syria
+  brought to the caliph by: a group of men of Syria
+  key: uthman-summons-governors-over-complaints
+  told: Men of Syria complain of Muawiya to Uthman. Uthman sends for all his governors and sets them before the Companions, offering to remove them if the Companions wish. The passage ends before any outcome.
+  words quoted: «ثم أحضرهم وأقبل على أصحاب رسول الله صلى الله عليه وسلم فقال أيها الناس هؤلاء عمالي الذين أعتمدهم فإن أحببتم عزلتهم ووليت من تحبون»
+
+[JT485] Muawiya ibn Abi Sufyan
+  key: muawiya-asks-leave-for-sea-raiding
+  told: Muawiya kept pressing Uthman until he gave leave to raid by sea. Uthman told him to garrison the coasts, grant the troops land and houses, and build mosques.
+  words quoted: «معاوية لم يزل بعثمان حتى أذن له في الغزو بحرا»
+
+[JT086] Mu'awiya ibn Abi Sufyan
+  key: muawiya-asks-uthman-leave-to-sail-to-cyprus
+  told: Mu'awiya writes to Uthman for leave to raid Cyprus. Uthman first answers with Umar's refusal; when Mu'awiya writes again, Uthman allows it if he takes his wife with him, otherwise not.
+  told also: Mu'awiya writes to Uthman for leave to sail to Cyprus. Uthman says he will not allow it since Umar forbade it, but if Mu'awiya must go, he should take his family with him.
+  words quoted: «فكتب إليه عثمان، فإن ركبت البحر ومعك امرأتك فأركبه مأذونا لك وإلا فلا» | «فكتب إليه عثمان: إني لست بفاعل ذلك ولا آذن لك في ركوب البحر وقد نهاك عنه عمر بن الخطاب»
+
+[JT012] Muawiya ibn Abi Sufyan
+  key: muawiya-asks-uthman-sea-raid
+  told: When Uthman became caliph, Muawiya kept pressing him for the sea raid, and in the end Uthman resolved to allow it. He ordered that men not be picked or chosen by lot, but that those who chose it willingly be carried and helped.
+  words quoted: «فمن اختار الغزو طائعا فاحمله وأعنه»
+
+[JT312] Muawiya, son of Abu Jayda, for himself and his brothers
+  key: father-divides-wealth-among-younger-sons
+  told: Muawiya tells Uthman that their old father gave his wealth to four younger sons only, and asks that it be returned to the father or shared among all. Uthman asks which he prefers and writes to the governor of al-Yamama to let the father choose.
+  words quoted: «قال: أحب إلي أن تخيره، قال: فكتب إلى عامل اليمامة»
+
+[JT192] Umayr ibn Sad al-Ansari
+  key: umayr-ibn-sad-asks-release-from-office
+  told: Umayr ibn Sad, long ill, asks Uthman to relieve him and let him return to his family. Uthman gives leave and adds his district to Muawiya's.
+  words quoted: «فاستعفى عثمان واستأذنه في الرجوع إلى أهله»
+
+[JT413] the neighbours whose houses were taken for the enlargement of the Sacred Mosque
+  key: makkah-mosque-houses-protest
+  told: Those whose houses were pulled down, with the price put aside, cry out against Uthman. He says his forbearance emboldened them and that Umar did the same, then orders them to prison. He had first rebuked them.
+  words quoted: «فأمر بهم للحبس وقال ما جرأكم علي إلا حلمي وقد فعل هذا عمر فلم تصيحوا»
+
+[JT091] Na'ila bint al-Furafisa, his wife
+  key: naila-advises-uthman-against-marwan
+  told: Na'ila tells Uthman she heard Ali's words, that he will not come back, and that Uthman has obeyed Marwan, who leads him where he wishes. In R03292 Uthman then sends for Ali, who does not come; R01450 breaks off.
+  words quoted: «وقد أطعت مروان ولا قدر له عند الناس ولا هيبة، فبعث إلى علي فلم يأته»
+
+[JT163] Naila bint al-Furafisa, his wife
+  key: uthman-siege-naila-offers-veil
+  told: As the attackers enter, his wife offers to throw off her veil in the hope that they will stop. Uthman answers that what they seek is of greater sanctity than what she mentions.
+  words quoted: «قال: «الذي يطلبون أعظم حرمة مما تذكرين»»
+
+[JT248] an unnamed brother of Uthman, accused of drunkenness
+  brought to the caliph by: Abu Zaynab, Jundab ibn Zuhayr, Abu Habiba al-Ghifari and al-Sa'b ibn Jaththama
+  key: uthman-brother-accused-of-drinking-witnesses
+  told: Four men come to Uthman about his brother, saying he was drunk. Uthman asks Jundab whether he saw him drink; Jundab says he saw him drunk. The passage tells nothing Uthman did to the man.
+  words quoted: «فأخبروا عثمان خبره، فقال عبد الرحمن بن عوف: ما له أجن؟ قالوا: لا، ولكنه سكر»
+
+[JT054] an unnamed voice from another part of the mosque
+  key: uthman-pulpit-speech-amr-calls-to-repent
+  told: A voice from another side of the mosque tells Uthman to repent to God and show his repentance so that people leave him. Uthman raises his hands, faces the qibla and says he is the first to repent to God.
+  words quoted: «اللهم إني أول تائب تاب إليك ورجع إلى منزله»
+
+[JT400] a man of the narrator's people who came out against Uthman
+  key: man-slits-water-skin-uthman-prays-against-him
+  told: A man who came out to Uthman objecting to his conduct slit with his spear a water skin brought to Uthman and said he would never taste cold water. Uthman prayed that God kill him by thirst; the passage then tells that the man later died of thirst.
+  words quoted: «فقال عثمان رضي الله عنه: «اللهم اقتله عطشا»»
+
+[JT443] the Ansar, through Zayd ibn Thabit
+  key: ansar-offer-to-defend-uthman
+  told: Zayd ibn Thabit tells Uthman that the Ansar at the door offer to be helpers of God twice over. Uthman declines, saying he has no need of it and tells them to hold back and go home.
+  words quoted: «فقال لا حاجة لي في ذلك كفوا»
+
+[JT085] the men in Uthman's house, among them Abd Allah ibn al-Zubayr and Marwan
+  key: besieged-men-ask-leave-to-fight
+  told: While the house is besieged and its door burned, the men inside ask Uthman's leave to fight. He answers that the Prophet gave him a covenant he is patient with, and forbids any man to fight to the death.
+  words quoted: «إن رسول الله صلى الله عليه وسلم عهد إلي عهدا فأنا صابر عليه وإن القوم لم يحرقوا باب الدار إلا وهم يطلبون ما هو أعظم منه»
+
+[JT162] the men who entered the house, and a man who asked what religion he followed
+  key: uthman-siege-intruders-say-he-changed-the-book
+  told: Armed men who entered said he had changed and altered the Book of God; another asked on what religion he stood. Uthman answers that the Book of God is between them and him, and that he follows the religion of Abraham.
+  words quoted: «فقال لست بنعثل ولكني عثمان بن عفان وأنا على ملة إبراهيم حنيفا وما أنا من المشركين»
+
+[JT033] Niyar ibn Iyad, an old Companion
+  key: niyar-ibn-iyad-adjures-uthman
+  told: Niyar calls to Uthman, who looks down from his house. Niyar adjures him by God to withdraw from them. While Uthman is answering him, a man shoots Niyar dead. The passage does not give Uthman's words.
+  words quoted: «فأشرف عليه من أعلى داره فناشده الله وذكره الله لما اعتزلهم»
+
+[JT349] al-Anzi, who brought the letter of the Kufans
+  key: uthman-and-al-anzi-bearer-of-kufan-letter
+  told: Al-Anzi brought Uthman a letter from men of Kufa and refused to name its writers. Uthman called them foolish and threatened to hurt and imprison him, and had him stripped to be flogged. He was freed after Ali spoke.
+  words quoted: «فقال عثمان: إذا والله أوجع جنبك وأطيل حبسك»
+
+[JT381] a man of Quraysh who entered to kill him
+  key: uthman-besieged-men-enter-to-kill-him
+  told: A man of Quraysh says he will kill Uthman. Uthman answers that the Prophet asked forgiveness for him, so he will not commit forbidden bloodshed; the man asks forgiveness and leaves.
+  words quoted: «كلا يا فلان لا تقتلني قال وكيف قال إن رسول الله ص استغفر لك يوم كذا وكذا»
+
+[JT212] a man of Quraysh who spoke for Abu Dharr
+  key: qurashi-man-asks-entry-for-abu-dharr
+  told: A man of Quraysh told Uthman that Abu Dharr was kept at the door and not admitted, and asked why. Uthman ordered that he be let in.
+  words quoted: «فدخل الرجل، فقال: يا أمير المؤمنين، ما لأبي ذر على الباب لا يؤذن له؟ قال: فأمر أن يؤذن له»
+
+[JT256] the men who questioned Uthman about beatings, exiles and young officials
+  key: uthman-answers-questions-on-exiles-and-officials
+  told: They ask about his beating good men and sending them away, appointing young men, and withholding pay from the exiled. Uthman says he sent them away for a benefit, because they spoke ill of him and stirred people; he invites them to bring any exile and offers retaliation for any unjust blow.
+  words quoted: «فقال عثمان: إن الذين أخرجتهم من أوطانهم وأرسلتهم إلى نواح أخرى بسبب مصلحة رأيتها، فقد كان ذلك الشخص يسيء لي القول باستمرار، ويحرض الناس علي»
+
+[JT126] the delegation of rebels
+  key: rebels-ask-uthman-about-badr-absence
+  told: After accepting his reply on the Quran, they ask why he was absent from Badr. He answers that he was nursing the Prophet's sick daughter by the Prophet's leave, and was given his share. They then ask about the pledge of al-Ridwan.
+  words quoted: «لقد كنت في ذلك الوقت صهرا للنبي محمد عليه الصلاة والسلام وكانت زوجتي مريضة جدا»
+
+[JT068] The rebels who besieged Uthman
+  key: uthman-speech-rebels-three-demands
+  told: Uthman tells the people that the rebels offered him three choices: submit to retaliation, give up the caliphate, or have the provinces sent for. He refused retaliation and abdication with his reasons, and says he met their earlier demands, such as appointing men they named.
+  words quoted: «فقلت لهم أما إقادة من نفسي فقد كان قبلي خلفاء ومن يتول السلطان يخطيء ويصيب فلم يستقد من أحد منهم»
+
+[JT125] the delegation of rebels, Egyptians in R02598
+  key: egyptians-question-uthman-over-hima
+  told: They fault him for one reading of the Quran, the protected pasture, and in R02598 the lapse of the penalties; he answers each: Hudhayfa's warning, the growth of the alms camels, and that he carried out every penalty due.
+  words quoted: «إن وجدتم فيه بعيرا لآل أبي العاص فهو لكم»
+
+[JT441] Abu Rabia, the bearer of the letter
+  key: uthman-and-abu-rabia-letter-writers
+  told: Abu Rabia comes to Uthman, who asks him for the names of those who wrote the letter. He does not tell them. Uthman wishes to beat and imprison him but Ali stops it; no act against him is told.
+  words quoted: «فمنعه علي من ذلك وقال: إنما هو رسول أدى ما حمل»
+
+[JT117] the armed men who entered the house during the siege
+  key: besiegers-enter-and-accuse-uthman-of-changing-the-book
+  told: Armed men come in and say he has changed and altered the Book of God. Uthman answers that the Book of God is between him and them; one of them then strikes him.
+  words quoted: «كتاب الله بيني وبينكم , فضرب رجل بأسهم على منكبه»
+
+[JT194] a man who rose during the Friday sermon
+  key: man-asks-book-of-god-uthman-friday-sermon
+  told: While Uthman preached on Friday a man stood and said he asked for the Book of God. Uthman answered that there was no other seeker of the Book of God and told him to sit; the man rose again and the crowd threw stones.
+  words quoted: «أما لكتاب الله طالب غيرك؟ اجلس»
+
+[JT017] a man who raised his sword or spear against Uthman at the door
+  key: uthman-siege-man-with-sword-at-door
+  told: A man faces Uthman with a weapon, then says God, God, Uthman. Uthman answers in the same words, and in the first telling adds that no cupful of blood will be shed on his account willingly; in the second he holds back until he is killed.
+  words quoted: «لا والله لا يهراق في اليوم محجمة من دم طائعا»
+
+[JT100] A man who rose while Uthman was speaking from the pulpit
+  key: man-demands-book-of-god-uthman-pelted
+  told: While Uthman preached, a man stood and asked him to uphold, or give them, the Book of God. Uthman told him to sit, asking whether there was no seeker of God's Book but him; the people then pelted Uthman with pebbles.
+  words quoted: «فقال له اقعد أما لكتاب الله طالب غيرك»
+
+[JT071] The Saba'i party gathered at Madinah from the provinces
+  brought to the caliph by: The two men Uthman sent, one of Makhzum and one of Zuhra
+  key: saba-i-party-plot-reported-to-uthman
+  told: Uthman sent two men to learn what the party in Madinah wanted. They reported the plan to confront him with grievances and, if he did not yield, to depose or kill him. Uthman laughed and prayed that God keep them safe.
+  words quoted: «فضحك وقال: اللهم سلم هؤلاء فإنك أن لم تسلمهم شقوا»
+
+[JT470] a second man who came in to Uthman saying the Book of God was between them
+  key: men-enter-on-uthman-with-book-of-god
+  told: Another man came in with the same words and reached for Uthman with a sword; Uthman guarded himself and the man cut off a hand. Uthman is reported saying only that it was the first hand to write the mufassal.
+  words quoted: «ثم دخل عليه آخر فقال بيني وبينك كتاب الله فأهوى إليه بالسيف»
+
+[JT281] Sad, Ammar and those with them
+  key: uthman-messenger-strikes-ammar
+  told: Sad and Ammar sent word that they wished to discuss things Uthman had done. His messenger struck Ammar, and at the appointed meeting they objected to the blow. Uthman said he had not ordered or approved it and offered his own hand for retaliation; in R09496 he also sought reconciliation, which Ammar refused.
+  words quoted: «تناوله رسولي عن غير أمري، فوالله ما أمرت ولا رضيت، فهذي يدي لعمار فليصطبر»
+
+[JT207] Saeed (or al-Walid), governor of Kufa
+  brought to the caliph by: the people of Kufa
+  key: critics-demand-removal-of-kinsmen-governors
+  told: The critics said he had appointed foolish kinsmen. Uthman told each province to name the governor it wished. The people of Kufa asked for Saeed (or al-Walid) to be removed and Abu Musa put in his place, and he did so.
+  words quoted: «فليقم أهل كل مصر فليسألوني صاحبهم الذي يحبون فأستعمله عليهم، وأعزل منهم الذي يكرهون»
+
+[JT046] Said ibn al-As
+  key: governors-advise-uthman-on-unrest
+  told: Said ibn al-As told Uthman that idleness had led the people to complaint and evil talk, and that he should keep them busy with raiding. The passage tells no answer to him.
+  words quoted: «وأما سعيد بن العاص فقال له: إنما دعا الناس إلى الشكية وسوء القول الفراغ فاشغلهم بالغزو»
+
+[JT346] Sa'id ibn al-As
+  key: saeed-ibn-al-as-advises-uthman-to-leave-madinah
+  told: While Uthman was besieged, Sa'id ibn al-As advised him to leave for Makkah in ihram, or to fight, or to go to Syria or Basra. Uthman refused each, saying he would not leave Madinah, the city God chose for His Messenger.
+  words quoted: «لا والله لا أختار على هذه المدينة التي أختارها الله تعالى لرسوله محمد صلى الله عليه وسلم»
+
+[JT183] Said ibn al-As
+  key: said-ibn-al-as-asks-leave-to-fight-besiegers
+  told: Said ibn al-As comes to Uthman, says the rebels are shooting and throwing stones, and asks to be given orders. Uthman says he does not want to fight them, leaves them to God, and will not order fighting.
+  words quoted: «إني والله ما أريد قتالهم ولو أردت قتالهم لرجوت أن أمتنع منهم ولكني أكلهم إلى الله»
+
+[JT474] Said ibn al-As, governor of Kufa
+  brought to the caliph by: the people of Kufa
+  key: kufa-complaint-against-said-ibn-al-as
+  told: After Said's speech in Kufa saying the Sawad was a garden for the youths of Quraysh, the Kufans complained of him to Uthman. Uthman did nothing to Said and spoke against their habit of wanting a governor removed.
+  words quoted: «فشكوه إلى عثمان فقال كلما رأى أحدكم من أميره جفوة أرادنا أن نعزله»
+
+[JT491] Said ibn al-As, governor of Kufa
+  brought to the caliph by: the men of Kufa who came to Madinah
+  key: kufa-complaint-against-said-ibn-al-as
+  told: The men of Kufa complained to Uthman of their governor Said ibn al-As. The passage tells no answer.
+  words quoted: «ثم شكوا عاملهم سعيد بن العاص»
+
+[JT135] Said ibn al-As, governor of Kufa
+  brought to the caliph by: al-Ashtar Malik ibn al-Harith and other men of Kufa
+  key: kufa-delegation-asks-removal-of-said
+  told: A group of Kufans came to Uthman asking that Said be removed from them, and Said came as well. Uthman refused to remove him and ordered him to go back to his work.
+  words quoted: «فأبى عثمان أن يعزله عنهم وأمره أن يرجع إلى عمله»
+
+[JT034] Said ibn al-As, governor of Kufa
+  brought to the caliph by: al-Ashtar (Malik ibn al-Harith al-Nakhai) and seventy riders of Kufa; al-Ashtar and a group of men of Kufa
+  key: kufa-delegation-asks-removal-of-said-ibn-al-as
+  told: Al-Ashtar and seventy men of Kufa went to Uthman, spoke of Said's bad conduct and asked for his removal; he delayed for days. Al-Ashtar then wrote that they had barred Said for his conduct. Uthman wrote that they should choose whoever governed under Umar, and they chose Abu Musa.
+  told also: A group of Kufans led by al-Ashtar travelled to Uthman asking him to remove Said ibn al-As from them. Said came too and met them there. Uthman refused to remove him and ordered him to return to his post.
+  words quoted: «فكتب إليهم: انظروا من كان عاملكم أيام عمر بن الخطاب فولوه» | «فأبى عثمان أن يعزله عنهم وأمره أن يرجع إلى عمله»
+
+[JT003] Said ibn al-As, governor of Kufa
+  brought to the caliph by: The people of Kufa, with al-Ashtar and Yazid ibn Qays
+  key: kufa-demands-removal-of-said-ibn-al-as
+  told: The Kufans complain of Said's conduct and ask that he be replaced, and they ask for Abu Musa. After delay Uthman tells them to take the man who governed under Umar, writes that he has appointed whom they chose and relieved them of Said.
+  words quoted: «فكتب إليهم عثمان: بسم الله الرحمن الرحيم أما بعد، فقد أمرت عليكم من اخترتم، وأعفيتكم من سعيد»
+
+[JT093] Sa'id ibn al-As, governor of Kufa
+  brought to the caliph by: notables of Kufa, with Abu Rabi'a al-Anzi carrying the letter
+  key: kufa-letter-against-said-ibn-al-as
+  told: Notables of Kufa write to Uthman that Sa'id has grown strong with him over men of merit and led him to what is not allowed. Uthman asks who wrote the letter; no step about Sa'id is told.
+  words quoted: «أن سعيد بن العاص كثر عندك على قوم من أهل الفضل والدين فحملك من أمرهم على ما لا يحل»
+
+[JT035] Said ibn al-As, governor of Kufa
+  brought to the caliph by: Sad ibn Abi Waqqas, who came to Uthman after Umm al-Hakam and Nafi ibn Abi Waqqas told him
+  key: said-ibn-al-as-beats-hashim-ibn-utba
+  told: Said had Hashim ibn Utba beaten and his house burned. Sad ibn Abi Waqqas told Uthman, who said that Said was theirs for Hashim: they should strike him as he had struck, and burn his house as he had burned Hashim's.
+  words quoted: «فقال عثمان: سعيد لكم بهاشم اضربوه بضربه»
+
+[JT134] Said ibn al-As, governor of Kufa
+  brought to the caliph by: Sad ibn Abi Waqqas, with Hashim's kin; Sad ibn Abi Waqqas, with leading Muhajirun
+  key: said-ibn-al-as-hashim-house-burned
+  told: Sad told Uthman that Said had flogged Hashim and burned his house over the sighting of the new moon. Uthman said Said was theirs for Hashim, to be struck as he struck, and his house to be burned as Hashim's was.
+  told also: Sad came with leading Muhajirun and complained of Said's flogging Hashim and burning his house. Uthman told Sad to do as he saw fit, saying he had no part in it, then wrote to Said blaming him for what he did.
+  words quoted: «فقال عثمان: سعيد لكم بهاشم اضربوه بضربه» | «ثم كتب عثمان إلى سعيد بن العاص يعذله على فعله بهشام»
+
+[JT369] Sa'id ibn al-As, governor of Kufa
+  brought to the caliph by: a group of the better men of Kufa
+  key: uthman-summons-governors-over-complaints
+  told: Good men of Kufa complain of Sa'id ibn al-As to Uthman. He sends for all his governors and sets them before the Companions, offering to remove them if they wish. The passage ends before any outcome.
+  words quoted: «ثم أحضرهم وأقبل على أصحاب رسول الله صلى الله عليه وسلم فقال أيها الناس هؤلاء عمالي الذين أعتمدهم فإن أحببتم عزلتهم ووليت من تحبون»
+
+[JT478] Sad ibn Abi Waqqas
+  key: sad-and-ali-before-uthmans-death
+  told: Sad went in to Uthman on the day he was killed and spoke to him. Sad reports that Uthman then gave up all that was disliked in him and gave his repentance, saying he would not persist in destruction.
+  words quoted: «فنزع عن كل ما كره منه وأعطى التوبة»
+
+[JT407] Sad ibn Abi Waqqas
+  key: sad-offers-support-to-uthman-in-madinah
+  told: Sad sends word to Uthman that jihad with him is right. Uthman replies that he is worth many to him and tells him to go out to the people, give them their right and take Uthman's right from them.
+  words quoted: «فاخرج إلى الناس فأعطهم علي الحق، وخذ لي منهم الحق»
+
+[JT112] Sa'd ibn Abi Waqqas
+  key: uthman-suspects-sad-after-ammar-refuses
+  told: Sa'd, sent by Uthman to bring Ammar out with Ali, returns and reports Ammar's refusal. Uthman suspects Sa'd of not having advised Ammar sincerely; Sa'd swears he urged him, and Uthman accepts it from him.
+  words quoted: «فاتهم عثمان سعدا أن يكون لم يناصحه، فأقسم له سعد بالله، لقد حرض فقبل منه عثمان»

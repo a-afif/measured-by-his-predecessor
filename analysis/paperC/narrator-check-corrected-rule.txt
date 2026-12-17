@@ -1,0 +1,7 @@
+Umar    law       paragraphs   5847 | narrator-marked   162 ( 2.8%) | other man of the name also named  177 ( 3.0%)
+Umar    histories paragraphs   7022 | narrator-marked   115 ( 1.6%) | other man of the name also named  214 ( 3.0%)
+Uthman  law       paragraphs   1013 | narrator-marked    42 ( 4.1%) | other man of the name also named   28 ( 2.8%)
+Uthman  histories paragraphs   4317 | narrator-marked    68 ( 1.6%) | other man of the name also named   68 ( 1.6%)
+as in Figure 2                                 Umar law  5847 (45.4%) | Uthman law  1013 (19.0%) | lead law 5.77 : 1, histories 1.63 : 1
+without narrator-marked paragraphs             Umar law  5685 (45.1%) | Uthman law   971 (18.6%) | lead law 5.85 : 1, histories 1.63 : 1
+without paragraphs naming the other man too    Umar law  5670 (45.4%) | Uthman law   985 (18.8%) | lead law 5.76 : 1, histories 1.60 : 1

@@ -1,0 +1,4 @@
+uthman read1 | context 123816 | output 23892 | turns 9 | seconds 219 | error False
+--- the reader's report:
+I've written groups.jsonl with 102 groups covering 261 entries, and 27 doubts.
+uthman read1: OK | entries 497 | groups 102 | entries in groups 261 | doubts 27

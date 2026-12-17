@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="205" viewBox="0 0 800 205">
+<rect width="800" height="205" fill="#ffffff"/>
+<text x="96.0" y="77.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="end" fill="#1f2328" font-weight="bold">Umar</text>
+<rect x="110" y="60" width="298.9" height="24" fill="#184f95"/>
+<path d="M410.9,60 H766.0 a4,4 0 0 1 4,4 V80 a4,4 0 0 1 -4,4 H410.9 Z" fill="#c5d3e4"/>
+<text x="110.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" font-weight="normal">Works of law and public finance: 5,847 (45%)</text>
+<text x="770.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#1f2328" font-weight="normal">Histories and biographies: 7,022 (55%)</text>
+<text x="96.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="end" fill="#1f2328" font-weight="bold">Uthman</text>
+<rect x="110" y="150" width="124.4" height="24" fill="#eb6834"/>
+<path d="M236.4,150 H766.0 a4,4 0 0 1 4,4 V170 a4,4 0 0 1 -4,4 H236.4 Z" fill="#fad9cc"/>
+<text x="110.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#1f2328" font-weight="normal">Works of law and public finance: 1,013 (19%)</text>
+<text x="770.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#1f2328" font-weight="normal">Histories and biographies: 4,317 (81%)</text>
+</svg>

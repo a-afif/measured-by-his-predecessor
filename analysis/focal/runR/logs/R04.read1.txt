@@ -1,0 +1,30 @@
+R04 read1 | context 46085 | output 25476 | cache read 70621 | turns 6 | seconds 174 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: 9 in part 1 and 9 in part 2.
+
+Encounters: 17 in part 1 and 14 in part 2, so 31 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R04-01:** The two passages differ on the Kufa delegation. R09334 has Uthman let them choose a governor. R05117 has him refuse and send Said back. I logged both with one `occasion_key`. The beating of Hashim is a third encounter, and its retaliation wording is garbled.
+- **R04-02:** The man Umar struck is unnamed. He is the narrator's grandfather. I took his "remember God" as an objection to a measure.
+- **R04-03:** Ibn Umar and others with swords are only told to leave. Nothing is put to Uthman, so I did not log them.
+- **R04-04:** I took Ziyad ibn Labid as a Companion. I read "he forbade him and checked him" as `rebukes`. I read the matter as an objection to a measure, because his verse faults Uthman's decision about al-Hurmuzan.
+- **R04-05:** "The people" are not identified, so I used `other`.
+- **R04-06:** I took Uyayna as `a critic from the provinces` because the passage does not say whether he was a Companion. The second telling breaks off, and "struck him" could mean Malik instead of Uyayna.
+- **R04-08:** Ali is logged as spokesman of the aggrieved group. The removal of Ibn Abi Sarh is only promised in the document.
+- **R04-09:** The judge only tells a dream, and no fault is named. I logged it because Umar takes the man up over it. The sentence could be read as a bar rather than a dismissal.
+- **R04-10:** The complainants and the city are not named. I read Sad as the governor from the context.
+- **R04-11:** R03228 does not say whether Uthman asked for advice. If he did, the advice of Said and Ibn Amir is not an encounter. R02977 and R03228 may tell one offer by Muawiya differently.
+- **R04-14:** The passage does not say who told Umar.
+- **R04-16:** The tellings differ in detail, and Hasan's remark "he disciplines him" is unclear.
+- **R04-18:** I could not tell who "they" were who set terms on Uthman. The encounter is doubtful, and the passage breaks off.
+- **R04-13:** No encounter. The passage breaks off mid-speech.
+--- the check:
+ ~ R04-01, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R04-05, encounter 1: the summary has 52 words (the sheet allows 45)
+ ~ R04-10, encounter 1: the summary has 50 words (the sheet allows 45)
+ ~ R04-11, encounter 2: the summary has 51 words (the sheet allows 45)
+ ~ R04-14, encounter 1: the summary has 54 words (the sheet allows 45)
+ ~ R04-16, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R04-17, encounter 1: the summary has 56 words (the sheet allows 45)
+R04 read1: OK | events 18 | with an encounter 15 | encounters 27 | quotations exact 27, near 0, not found 0 | warnings 7

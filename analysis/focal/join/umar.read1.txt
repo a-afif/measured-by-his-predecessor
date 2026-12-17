@@ -1,0 +1,4 @@
+umar read1 | context 86408 | output 11437 | turns 7 | seconds 106 | error False
+--- the reader's report:
+53 groups, 136 entries in them, 18 doubts.
+umar read1: OK | entries 375 | groups 53 | entries in groups 136 | doubts 18

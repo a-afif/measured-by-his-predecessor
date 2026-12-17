@@ -1,0 +1,17 @@
+R35 read1 | context 33485 | output 17262 | cache read 22736 | turns 4 | seconds 118 | parts written 1 of 1 | denials 0 | error False
+--- the reader's report:
+Part 1: I wrote 7 lines and logged 16 encounters. The 16 are R35-01 two, R35-02 two, R35-03 one, R35-04 one, R35-05 one, R35-06 three and R35-07 six.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R35-01:** The people who found fault with his grants have no stated place, so I took them as `other`. Abdullah ibn al-Arqam first met a refusal and the keys were taken later. I took the later item in list D, `declines`.
+- **R35-02:** The passage opens mid-account. Umar's first reply seems to speak of Jarir, so the second encounter, with Bajila, is uncertain.
+- **R35-03:** The six hundred men who came to defend him are an offer to act for him. I took it as `a measure of the caliph`, with the person kind `other`.
+- **R35-04:** The fetters sayings and "do not kill me" are not addressed to anyone who put something to him, so I did not log them. The Hanzala passage breaks off mid-sentence.
+- **R35-05:** Umar's response (he wept and said he should listen to her) shows no change of course. I took `lets pass or pardons`.
+- **R35-07, three points:**
+  - The silence toward Ali, Talha and al-Zubayr is logged as `no response reported`, though the passage says he gave them no answer.
+  - Ibn Masud is logged as a Companion with the matter `other`, since the passage gives him no office.
+  - The execution of the Kufan youths is logged with `fixed_penalty` set to "no", because the passage does not say the penalty is fixed.
+- **R35-07, not logged:** Umar's question to al-Mughira about his past accusation, in R08983, is not logged as an encounter.
+--- the check:
+R35 read1: OK | events 7 | with an encounter 7 | encounters 16 | quotations exact 16, near 0, not found 0 | warnings 0

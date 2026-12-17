@@ -1,0 +1,22 @@
+R02 read1 | context 47071 | output 24617 | cache read 73789 | turns 6 | seconds 175 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Part 1 has 9 lines and 13 encounters. Part 2 has 9 lines and 9 encounters. I ran no check.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R02-01:** I coded Umar's help with the man's debt as `lets pass or pardons`. The passage doesn't say whether he changed the order of the stipend call. The remark to his son about poets is unclear and not logged.
+- **R02-02:** I coded `accepts and changes`, but the passage shows Umar first telling Arfaja to keep his place. He set Jarir over Bajila only after Arfaja left.
+- **R02-03:** The passage says only "Abdullah" and doesn't say what the words were. The kind and the response (a threat in words) are readings.
+- **R02-04:** I merged Ali and Talha into one encounter. Uthman's answer is in the plural but may be meant for Talha alone.
+- **R02-06:** The official is unnamed, and Umar's wish to retaliate against him is not an act, so I coded `no response reported`. Amr's objection is a second encounter.
+- **R02-09:** The sheet doesn't cover people offering help to a besieged caliph. I coded each offer as `a measure of the caliph`, with the response `declines`. I counted the man at the door as an encounter. Al-Hasan as a Companion is a reading, and the two tellings of the man at the door differ. I did not log Salit's words.
+- **R02-11:** Sad is the person as official, because he sends on his men's request. The passage tells no answer.
+- **R02-13:** The matter could be read as `an alleged fault of an official` or as `a criticism of the caliph himself`. I did not log Ali's dispute with Marwan, because Ali puts nothing to Uthman.
+- **R02-14:** The bystanders who offer to search Kumayl are logged as a second encounter. The poem row tells only of the pardon.
+- **R02-16 and R02-17:** I logged no encounter. In R02-16 Umar asks advice and does not follow it. In R02-17 unnamed speakers suggest names, and the passage names no particular person.
+- **R02-18:** Who reported Amr to Uthman is not said.
+--- the check:
+ ~ R02-01, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R02-04, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R02-09, encounter 5: the summary has 46 words (the sheet allows 45)
+ ~ R02-10, encounter 2: the summary has 46 words (the sheet allows 45)
+R02 read1: OK | events 18 | with an encounter 14 | encounters 22 | quotations exact 22, near 0, not found 0 | warnings 4

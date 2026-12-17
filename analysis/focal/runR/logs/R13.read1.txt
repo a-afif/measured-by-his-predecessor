@@ -1,0 +1,18 @@
+R13 read1 | context 42747 | output 13947 | cache read 76649 | turns 6 | seconds 103 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 1 line and part 2 has 1 line.
+
+Encounters: 2 in part 1 and 8 in part 2.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R13-01, first encounter:** The matter is coded `an alleged fault of an official` by first fit. The reports speak of faulting both Said and Uthman, and R01374 mentions Uthman only.
+- **R13-01, second encounter (R06174):** The passage does not say why the Kufan nobles complained of the group. I coded the matter `other`.
+- **R13-02, Aisha:** Uthman's reply is a prayer to be spared "their guile". I coded it `rebukes`, but it could be read as `no response reported`.
+- **R13-02, Muhammad ibn Abi Bakr:** I coded him as `a critic from the provinces` and the matter as `a criticism of the caliph himself`. He seizes Uthman's beard, and Uthman's words are coded `rebukes`.
+- **R13-02, besiegers:** The demand for Marwan is coded `a request`. The passage does not say whether Marwan held an office.
+- **R13-02, R02624:** Here Uthman answers "whom do you suspect" with "I clear no one". The other tellings have him name Ali. I did not split it into a separate encounter and placed it with the Egyptians' letter encounter.
+- **R13-02, Ibn Maslama (R04112):** Uthman sends him to turn the Egyptians back and he refuses. I did not log it, because Uthman asks for the service and no one raises a matter against him.
+- **R13-02, not logged:** I did not log Ali's refusal to go with the Egyptians (R01437 and similar rows). I also did not log Uthman's message to Sa'd (R02732).
+--- the check:
+ ~ R13-02, encounter 1: the summary has 51 words (the sheet allows 45)
+R13 read1: OK | events 2 | with an encounter 2 | encounters 10 | quotations exact 10, near 0, not found 0 | warnings 1

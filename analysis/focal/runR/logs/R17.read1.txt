@@ -1,0 +1,25 @@
+R17 read1 | context 69661 | output 36738 | cache read 103744 | turns 6 | seconds 256 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 5 and part 2 has 9.
+
+Encounters: part 1 has 13 (R17-01: 6, R17-02: 1, R17-03: 2, R17-04: 2, R17-05: 2). Part 2 has 17 (R17-06: 1, R17-07: 1, R17-08: 5, R17-09: 4, R17-10: 1, R17-12: 2, R17-14: 3). R17-11 and R17-13 have none.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R17-01:** The Abu Dharr tellings differ. Some have Uthman order him to Al-Rabadha, and others leave it to Abu Dharr's choice. I split them by response and flagged this in `cautions`. R09449 (harsh mount) and R01281 (treat him gently) disagree. I logged his requests for a place and for leave as separate encounters, and Ali's escort of Abu Dharr as one more. I read Marwan as "other" because the passage gives him no office.
+- **R17-02:** I read Uthman's letter to Ibn Masud as `rebukes`; `explains or persuades` is possible.
+- **R17-03:** The refusal of renewed office is a second encounter, and it is doubtful. R06563 and R05063 break off, and R05066 tells a different story under the same code.
+- **R17-04:** I read Umar's "how will you answer God" to the collector as `rebukes`.
+- **R17-05:** R08887 has Khalid removed, which the passage itself calls not established. I logged it as a separate telling.
+- **R17-06:** The passage does not say who sent the delegation. The speaker of "I granted it" is read as Uthman.
+- **R17-07:** The jizya payers complain about lodging Muslims, who are not officials. I placed them as `a critic from the provinces`, `a request` and `accepts and changes`, and none of these fits well.
+- **R17-08:**
+  - The Jundub oath order has a pronoun that can be read two ways. The Abu Zaynab summons has no stated outcome, so I logged it as `no response reported`.
+  - R01259 and R06117 differ on who accused Al-Walid and on the outcome, so I gave them one `occasion_key`.
+  - Jundub's companions got two encounters, one with Al-Walid as the person and one with them as the person.
+- **R17-09:** The speakers in the "it was said to him" encounter are unnamed. I logged them as `other`, but the sheet does not say whether unnamed speakers count.
+- **R17-10:** I logged the Tamimi with the dagger under `a criticism of the caliph himself`, as working against him.
+- **R17-12:** I took Al-Zibriqan as a Companion from common knowledge, not from the passage. Hutay'a's verse plea is a second encounter.
+- **R17-14:** Uthman's unasked advice to Umar is an encounter, though he was not yet caliph. The tellings differ on whether Amr had leave. Amr
+--- the check:
+ ~ R17-14, encounter 1: the summary has 49 words (the sheet allows 45)
+R17 read1: OK | events 14 | with an encounter 12 | encounters 30 | quotations exact 30, near 0, not found 0 | warnings 1

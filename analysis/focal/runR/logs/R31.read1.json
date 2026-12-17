@@ -1,0 +1,44 @@
+{
+ "batch": "R31",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 354,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 87643,
+ "cache_read_input_tokens": 122909,
+ "output_tokens": 53211,
+ "context": 87651,
+ "cost_usd_at_list_price": 0.8951706,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1732,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 53211,
+   "cacheReadInputTokens": 122909,
+   "cacheCreationInputTokens": 87643,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 17,
+ "parts": 2,
+ "characters": 70244,
+ "parts_written": [
+  "R31.part1.jsonl",
+  "R31.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 8, part 2 has 9. That makes 37 encounters in all: 19 in part 1 and 18 in part 2. I ran no check.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R31-02**: A man, and an unnamed \"they\" in two other rows, urge Umar to name a successor. I logged them as one encounter, though they may be different moments.\n- **R31-03**: The passage does not say what Umar had stated. The matter value `a measure of the caliph` is a best fit.\n- **R31-04**: I read \"ajjilna\" as a request to be sent out, and logged two encounters (granted, then refused). I coded the Najran people as `a petitioner`. Ali's replies are not encounters with Umar, so I left them out.\n- **R31-05**: I logged no encounter. The only objection, \"do you appoint a man of Thaqif…\", comes from unnamed speakers. A reader could log it.\n- **R31-06**: The passage never names the caliph. I took Umar from who Umm Kulthum is. Whether it is an encounter at all is borderline, and coding the response as `penalises or exiles` is doubtful, because he also repaid her costs.\n- **R31-07**:\n  - The tellings of Ammar's beating differ on the cause, so I logged several encounters under one occasion key.\n  - R09492 does not name the caliph.\n  - Umm Salama's words in R02526 are unclear, so I left them out.\n  - I coded Hisham, the people, Ali, Aisha and Umm Salama in R03243 as separate encounters.\n- **R31-08**: The man's ban from Madinah could be read as exile. I coded the response as `lets pass or pardons`.\n- **R31-09 and R31-17**: Uthman's pulpit speech both defends and blames. I coded it `rebukes`, the later value on list D.\n- **R31-11**: The collector threw down the keys and Uthman gave them to Zayd. I did not code this as removal, and coded the response `explains or persuades`.\n- **R31-12**:\n  - The tellings differ on who flogged first and whether removal followed, so I split them into separate encounters with one occasion key.\n  - I took al-Jarud as a Companion (as the one who brought the matter and in R31-16) and as a provincial group when speaking with his men.\n  - R00854 does not name the caliph, and I set its `fixed_penalty` to yes although its response is removal.\n- **R31-14**: The passage breaks off mid-sentence, so I coded `no response reported`."
+}

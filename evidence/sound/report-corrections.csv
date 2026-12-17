@@ -1,0 +1,6 @@
+batch,printed_page,report_no_printed,occurrence,report_no,reason
+U14,206,257,1,527,the book prints 257 between 526 and 528 on one page: 527 by the sequence (noted by the reader)
+U15,209,357,1,537,the book prints 357 after 536 and before 539: 537 by the sequence (noted by the reader)
+U15,209,358,1,538,the book prints 358 after 536 and before 539: 538 by the sequence (noted by the reader)
+U15,350,901,1,900,the book prints 901 twice after 899 and has no 900: the first is 900 by the sequence (noted by the reader)
+T04,238,238+,1,356++++,an unnumbered passage that follows no. 356 like the three before it; the reader numbered it after its page

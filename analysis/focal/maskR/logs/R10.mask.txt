@@ -1,0 +1,26 @@
+R10 mask | context 64867 | output 40483 | cache read 92344 | turns 6 | seconds 274 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Part 1 has 9 lines with 17 encounters. Part 2 has 9 lines with 13 encounters. That makes 18 lines and 30 encounters. I ran no check.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R10-01:** The dagger plot is told two ways. R02392 and R03363 have him imprisoned, and R02398 has him left alive. I wrote one encounter for each telling.
+- **R10-02:** Sa'd's complaint is told two ways. R05116 has the caliph allow retaliation. R09461 has him say he had no part and then write a reproof. I wrote an encounter for each telling. I did not log the caliph's words "do what you wish, I have no part in it" to Sa'd as a separate encounter.
+- **R10-03:** The writer of the letter about Ka'b is unclear (Walid or Ka'b). Who ordered the discipline and the exile is not stated. I coded the first encounter as no response reported.
+- **R10-04:** The poem's content is not in the passage, so I coded the matter from the caliph's reaction. I used "a measure of the caliph" and "accepts and changes".
+- **R10-05:** Jarir is told to give back the quarter, but he puts nothing to the caliph. I did not log that part. I logged only the Jalula claim (R08963) and Umm Kurz.
+- **R10-06:** The complainers against Ammar are not named. I put them as a critic from the provinces. The Mughira encounter is a doubtful placement. The names س and ص also run together there.
+- **R10-07:** No encounter, because the caliph asked for the advice.
+- **R10-09:** The passage does not say Sa'd held an office, so I coded him as a Companion with the matter "other". The response (an order to return the goods) could also be read as a penalty or a rebuke.
+- **R10-10:** I set fixed_penalty to "yes" for Qudama, though the coded response is removal. Abu Hurayra's refusal of a new post is a doubtful placement.
+- **R10-11:** I logged no encounter, because the caliph asked the question and the passage is cut off.
+- **R10-12:** The prayer against Bilal could also be read as "explains or persuades".
+- **R10-13:** I coded the response as "explains or persuades". It could also be "declines".
+- **R10-14:** The Kufan request to be relieved of Sa'id is not shown reaching the caliph, so I did not log it.
+- **R10-15:** I coded "rebukes" for the order to call himself a liar from the pulpit. The sheet's list has no better fit.
+- **R10-17:** One go-between is named «الخليفة (س)» inside an event where ص is the caliph. I read him as another man and logged him as an encounter. The wife's encounter and the herd
+--- the check:
+ ~ R10-05, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R10-10, encounter 1: fixed penalty marked, but the response is 'removes from office'
+ ~ R10-15, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R10-18, encounter 1: the summary has 52 words (the sheet allows 45)
+R10 mask: OK | events 18 | with an encounter 16 | encounters 29 | quotations exact 29, near 0, not found 0 | warnings 4

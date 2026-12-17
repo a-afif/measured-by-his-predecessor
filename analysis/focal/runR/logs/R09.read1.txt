@@ -1,0 +1,28 @@
+R09 read1 | context 68415 | output 40140 | cache read 97817 | turns 6 | seconds 267 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9, part 2 has 9.
+Encounters: 17 in part 1 and 17 in part 2 (34 in all).
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R09-03:** I logged Sa'd ibn Abi Waqqas, whom Uthman suspects and then believes after his oath. The sheet does not say whether that counts as taking up his conduct. I did not log Ammar's refusal. The passage opens mid-speech.
+- **R09-06:** I logged the chamberlain Buhran as a separate encounter, with Mughira as the one who reported him. Mughira's own encounter is coded `rebukes`, because Uthman threatens him before he speaks.
+- **R09-08:** The passage opens mid-speech, and the speaker of the reminder to Talha is not named. I read it as Uthman, so the Talha encounter is doubtful. I also took Muhammad ibn Abi Bakr as `a critic from the provinces`, which the passage does not state.
+- **R09-09:** Zayd ibn Thabit and Abd al-Rahman ibn al-Arqam are merged into Abu Mihjan's encounter as one exchange. The key quote keeps the guillemets and a spaced comma, as in the source.
+- **R09-12:** R02584 does not name the visitors as Egyptians. In that telling Uthman gives way on the pasture and the Hajj, but I took the later code in list D, `explains or persuades`.
+- **R09-13:**
+  - The two tellings differ, so I wrote two encounters with one `occasion_key`.
+  - R07436 has Umar approve the judgement. R08065 does not.
+  - I took Ibn Mas'ud as `an official`, but the passages do not say he held an office.
+- **R09-14:** I logged no encounter. The speaker is unnamed and may be Uthman, but the passage does not say.
+- **R09-15:** The Ammar encounter is doubtful. Uthman's angry words about Ammar may not have been said to him.
+- **R09-16:** I logged Umar's harsh words to the group as an encounter, but it is doubtful. The passage does not say whether the group's remark was praise or fault.
+- **R09-17:** The tellings contradict each other: some have Umar grant leave, others have Amr go without it. I wrote three encounters with one `occasion_key`, and only R05624 has the division commanders report Amr.
+- **R09-18:**
+  - I split the exchange into five encounters. The delegation's objection to the Quran reading and the pasture is one. A separate one covers the Badr question. The last three are the Kufa governor, Ibn Abi Sarh, and the people of Basra and Syria.
+  - R02550 does not name the speakers.
+  - The Kufan governor is Sa'id or al-Walid, and the narrator is unsure which.
+  - The passage does not say outright 
+--- the check:
+ ~ R09-01, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R09-07, encounter 1: the summary has 46 words (the sheet allows 45)
+R09 read1: OK | events 18 | with an encounter 15 | encounters 34 | quotations exact 34, near 0, not found 0 | warnings 2

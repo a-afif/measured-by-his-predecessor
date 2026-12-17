@@ -1,0 +1,31 @@
+R22 mask | context 85104 | output 49962 | cache read 121461 | turns 6 | seconds 346 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9, part 2 has 6.
+
+Encounters: part 1 has 12 and part 2 has 20, so 32 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R22-01:** I logged no encounter. The passage says people objected, but nothing shows it reaching the caliph.
+- **R22-03 and R22-08:**
+  - **Siege speech:** I logged one encounter for the besiegers, with Sa'sa'a as their spokesman, and coded the response `rebukes` because of "كذبت". Only R05558 and R05562 have that exchange; R05557 and R04121 give only his appeal.
+  - **Sons of Mahduj:** R05558 breaks off before their exchange. In R22-08 I logged the Ash'ath removal as an encounter, although the caliph only recalls it.
+- **R22-04:** I treated Aisha, Umm Farwa and the wailing women as one group. The key quote is his explanation, not the whipping, to avoid punctuation inside the quote.
+- **R22-05:** Jabala's status is not stated, so I coded him `other`. His matter could also read as a criticism of the caliph. The passage tells no answer to him.
+- **R22-06:**
+  - **Tellings differ:** One group has Abu Dharr sent to al-Rabadha. Another has him ask leave and be granted it. R01284 has him leave of his own accord, and R02419 gives no matter or outcome, so I did not log it.
+  - **Ka'b:** I folded the blow to Ka'b into the first encounter instead of splitting it out.
+  - **Ali:** I logged two encounters with Ali, one with Marwan bringing the matter (R09342) and one as adviser (R09450). Whether the asked-for advice in R09450 counts as objecting is a judgement call.
+  - **Marwan:** I coded him `other`, since no office is stated.
+- **R22-07:** I did not log Ali's walking out after his words to Mu'awiya, because those words were not put to the caliph.
+- **R22-10:**
+  - **Hostility of the Tulaqa:** The opening of R05147 has the caliph summoning Ibn Amir over the Tulaqa's hostility, with no fault named, so I did not log it.
+  - **Reporting of Amir:** R06181 tells the reporting of Amir differently. The caliph only writes to Ibn Amir and the letter's content is not given, so I coded `no response reported`.
+  - **Ibn Amir's request:** I logged Ibn Amir's request to raid as an encounter.
+- **R22-11:** Shackling then release. I took the shackling as the later and graver step, so `penalises or exiles`. It could be read as a rebuke.
+- **R22-12:**
+  - **Unnamed man:** The first speaker is unnamed because the passage opens mid-sentence.
+  - **Uyayna:** I split his episode into three encounters by mat
+--- the check:
+ ~ R22-09, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R22-13, encounter 3: the summary has 54 words (the sheet allows 45)
+R22 mask: OK | events 15 | with an encounter 14 | encounters 32 | quotations exact 32, near 0, not found 0 | warnings 2

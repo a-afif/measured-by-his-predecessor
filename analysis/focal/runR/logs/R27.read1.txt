@@ -1,0 +1,38 @@
+R27 read1 | context 61803 | output 34475 | cache read 88644 | turns 6 | seconds 229 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote both files and ran no check, as the sheet says.
+
+- **Part 1:** 9 lines, 6 encounters.
+- **Part 2:** 7 lines, 22 encounters.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R27-03:** R06571 says Uthman gave "the like". It gives no detail, so I left it out of the rows. Abu Abdullah's identity is only a guess by Abbad.
+- **R27-05:** Umar's proverb about Akhzam could be read as a mild reproach. I coded it as `explains or persuades`.
+- **R27-06:** The passage opens mid-text. It does not say what was reported about al-Walid or who reported it. I coded `an alleged fault of an official`.
+- **R27-07:** Umar takes back part of Bilal's land. I coded this as `penalises or exiles`, as taking wealth from him.
+- **R27-09:** The governor and the man struck are unnamed. I coded the group as `other`.
+- **R27-11:** I wrote two encounters for one exchange: the Umayyad man whose conduct is at issue, and the Yemeni who objects. I could not tell which code fits best.
+- **R27-12:**
+  - I wrote four encounters: Abu Dharr reported by Muawiya, Abu Dharr striking Ka'b, Abu Dharr's request, and Ali with Marwan as `brought_by`.
+  - R09451 gives no cause for the exile, so it is not a row of the first.
+  - I coded Marwan's kind as `other`.
+- **R27-13:**
+  - I coded the accusers (Abu Bakra, Shibl and the third witness) as `a critic from the provinces`, though Abu Bakra is known as a Companion.
+  - The passage tells no response to al-Mughira himself.
+  - The flogging of the witnesses is coded `fixed_penalty: yes`.
+- **R27-15:**
+  - The group in the house includes both Ibn al-Zubayr and Marwan. I coded them as `a Companion who objects or advises`.
+  - I left out the attackers other than Muhammad ibn Abi Bakr, since they say nothing to Uthman.
+- **R27-16:**
+  - The tellings differ. R09475 breaks off before any outcome, while the others have the governors sent back. I gave them the same `occasion_key`.
+  - Uthman's angry reply is plural and may be to both Ali and Talha, so I gave both `rebukes`.
+  - I coded Hajjaj al-Ansari as `other`, since the passage does not call him a Companion.
+  - I counted Amr ibn al-As's asked-for advice as an encounter, because it faults what Uthman had done.
+  - Mu'awiya's offer of an army is logged separately from the governors' encounter.
+- **R27-01, R27-02 and R27-08:** I found no encounter.
+--- the check:
+ ~ R27-05, encounter 1: the summary has 50 words (the sheet allows 45)
+ ~ R27-07, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R27-11, encounter 2: the summary has 49 words (the sheet allows 45)
+ ~ R27-16, encounter 9: the summary has 46 words (the sheet allows 45)
+R27 read1: OK | events 16 | with an encounter 13 | encounters 28 | quotations exact 28, near 0, not found 0 | warnings 4

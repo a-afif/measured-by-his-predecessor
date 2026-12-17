@@ -1,0 +1,10 @@
+event_id,first_theme,report,distinct_report,points_to,chain,strict_keep,note
+EV-BOT-ALL-01-E59,severity and gentleness,"Muhammad ibn Talhah: 'Umar did not compel me'; Uthman: 'but I compel you'",R1 Talhah,Uthman the firmer,Ibn Abi Shaybah via Ibn Uyaynah,yes,in the first four
+EV-BOT-ALL-01-E92,severity and gentleness,"al-Zuhri: Umar was severe with Quraysh, Uthman gentle and generous to them",R2 al-Zuhri,Umar the firmer,Ibn Sa'd via al-Waqidi from al-Zuhri,no,"in the first four; the same report as EV-UTH-FIS-01-E27"
+EV-UTH-FIS-01-E27,severity and gentleness,the same al-Zuhri report,R2 al-Zuhri,Umar the firmer,Ibn Sa'd via al-Waqidi from al-Zuhri,no,in the first four; counted twice in the first coding
+EV-BOT-ALL-01-E94,severity and gentleness,"Uyaynah ibn Hisn: Umar gave to us and enriched us, made us fear and made us godfearing",R3 Uyaynah,Umar the firmer,al-Baladhuri via al-Mada'ini,yes,in the first four
+EV-UTH-FIS-02-E33,wealth and gifts,"Uyaynah's same remark, in Ibn Shabba",R3 Uyaynah,Umar the firmer,Ibn Shabba via Muhammad ibn Yahya,yes,found by test 4; a second telling of R3
+EV-BOT-ALL-01-E41,kin and appointments,"Ali: Mu'awiyah feared Umar more than Umar's servant Yarfa did; Umar pressed on every governor",R4 Ali on Umar's governors,Umar the firmer,al-Waqidi (al-Tabari; al-Baladhuri),no,found by test 4
+EV-UTH-DIS-Arabia-01-E02,the people's attitude,"Uthman: 'only my forbearance emboldened you; Umar did this to you and you did not cry out'",R5 Uthman's forbearance,Umar the firmer (Uthman's own word),al-Waqidi; al-Baladhuri and al-Ya'qubi without chain,no,found by test 4
+EV-UTH-DIS-genera-01-E70,continuity of practice,"the written list: he was the first to strike backs with the whip; the two caliphs before him struck with the dirra and the cane",R6 the whip,Uthman the firmer (a critics' charge),pseudo-Ibn Qutaybah without chain,no,found by test 4
+EV-UMA-OFF-Madina-01-E17,kin and appointments,"the Catholicos: after the blessed man 'a horn of iron, strong, severe', then a caliph who prefers his kin",R7 the Catholicos,Umar the firmer,Ibn A'tham without chain,no,found by test 4

@@ -1,0 +1,32 @@
+R24 read1 | context 65593 | output 37144 | cache read 95694 | turns 6 | seconds 255 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9.
+
+Encounters: part 1 has 8 and part 2 has 15, so 23 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R24-01, R24-15:** These are speeches answering unnamed critics, and the speaker is not named in the passages. I logged no encounter.
+- **R24-02:** The speaker in R04519 is unnamed, and the passage does not show whether Umar had asked. I logged an unasked-advice encounter.
+- **R24-03:** Ali's advice in R01442 and his later warning in R01446 are two encounters. The bracketed exchange is inside R01442.
+- **R24-05:** Aslam, Umar's doorkeeper, has no stated office, so I coded him `other`.
+- **R24-07:** The tellings give different causes. I wrote one encounter because the codes agree.
+- **R24-09:** This is a general habit, not one dated occasion. I logged Marwan as an official whom Uthman rebukes.
+- **R24-10:** I logged no encounter, because Umar asked for the advice. R04016 reads as Mughira offering it first. R03124 adds a remark to Uthman.
+- **R24-12:**
+  - I split it into nine encounters: Walid twice (brought by the Kufans, and by Talha and al-Zubayr), the Kufan witnesses, Jundab's party twice, Jundab, and Ali twice. The ninth is al-Ashtar's request.
+  - I took the response as removal from office, but marked `fixed_penalty` yes for the flogging. Some tellings give only the flogging.
+  - Ali's flogging of Walid, and Uthman's remark that it is not for Ali to do this, is a judgment call.
+- **R24-13:** Amr is not otherwise identified, and the passage opens mid-account. I took the later apology as a lesser step than the whipping.
+- **R24-14:** Sa'id's report and Mu'awiya's report are two encounters. The tellings differ on whether the men went straight to Hims.
+- **R24-17:** Abu Musa's later report that Sabigh had improved, which led Umar to lift the ban, is not logged as a separate encounter.
+- **R24-18:** I took the freedman as the person. It is unclear who took the case to Ali, and the passage does not say the bedouin complained to Uthman.
+--- the check:
+ ~ R24-03, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R24-06, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R24-07, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R24-12, encounter 1: fixed penalty marked, but the response is 'removes from office'
+ ~ R24-12, encounter 2: fixed penalty marked, but the response is 'removes from office'
+ ~ R24-12, encounter 8: the summary has 47 words (the sheet allows 45)
+ ~ R24-13, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R24-17, encounter 1: the summary has 50 words (the sheet allows 45)
+R24 read1: OK | events 18 | with an encounter 13 | encounters 23 | quotations exact 23, near 0, not found 0 | warnings 8

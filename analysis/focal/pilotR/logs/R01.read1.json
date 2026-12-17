@@ -1,0 +1,42 @@
+{
+ "batch": "R01",
+ "stage": "pilot",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 330,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 84735,
+ "cache_read_input_tokens": 121297,
+ "output_tokens": 49784,
+ "context": 84743,
+ "cost_usd_at_list_price": 0.8491079,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1737,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 49784,
+   "cacheReadInputTokens": 121297,
+   "cacheCreationInputTokens": 84735,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "events": 13,
+ "parts": 2,
+ "characters": 74262,
+ "parts_written": [
+  "R01.part1.jsonl",
+  "R01.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 6 and part 2 has 7. Encounters: part 1 has 14 (R01-01: 1, R01-02: 2, R01-03: 2, R01-04: 6, R01-05: 3, R01-06: 0). Part 2 has 17 (R01-07: 5, R01-08: 6, R01-09: 1, R01-10: 2, R01-11: 1, R01-12: 0, R01-13: 2). The total is 31. I ran no check.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R01-03:** The Ali and al-Abbas dispute is coded \"no response reported\". The passages break off before any ruling, and Umar only questions them on oath.\n- **R01-04 (Mughira's request):** The response is coded \"rebukes\" under the two-acts rule. Umar calls him sinful and then appoints him.\n- **R01-04 (the Kufans):** The \"Kufans questioned by Umar\" encounter is my reading of the \"those who complained\" rule.\n- **R01-05:** The governor's encounter is coded \"penalises or exiles\", because Umar ordered retaliation. It was then settled for money, so it was not carried out. Some passages read \"أنا لا أقيد\", which can be a refusal or a question.\n- **R01-05 (Amr):** Amr's objection and his later request to settle are two encounters. I split them because the matters are of different kinds.\n- **R01-07:** Whether R00102 (Umar presses Khalid himself) counts as an encounter is uncertain. The five tellings about Khalid also differ on whether he was removed first. R06008 and R00101 differ in code, so I wrote each as its own encounter with a shared occasion_key.\n- **R01-08:** The R09477 encounter (Uthman sends Said back) is a loose fit, and its response code is my reading. The tellings also differ on where Said was stopped.\n- **R01-09:** The besiegers' demand is logged as an encounter. It sits close to the \"fighting\" exclusion.\n- **R01-10:** Kaab ibn Sur's kind is \"other\", because I could not say he is known as a Companion.\n- **R01-12:** R01418 is coded as no encounter. No caliph can be placed from the fragment.\n- **R01-13 (Mughira):** The matter, \"a request\", is only implied in the passages."
+}

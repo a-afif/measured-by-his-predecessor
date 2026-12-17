@@ -1,0 +1,41 @@
+{
+ "batch": "U14",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 357,
+ "turns": 31,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 113327,
+ "cache_read_input_tokens": 288505,
+ "output_tokens": 54650,
+ "context": 113339,
+ "cost_usd_at_list_price": 1.0288741000000001,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 22,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 54650,
+   "cacheReadInputTokens": 288505,
+   "cacheCreationInputTokens": 113327,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 24,
+ "images": 25,
+ "parts_written": [
+  "U14.p1.jsonl",
+  "U14.p2.jsonl",
+  "U14.p3.jsonl"
+ ],
+ "reply": "All three parts of batch U14 are written.\n\n**Lines written**\n- Part 1 (pp. 185–192): 18 lines, 3 acts of leading (467, 471, 474), plus 481 and 482, so 5 in all.\n- Part 2 (pp. 193–200): 33 lines, 14 acts of leading (483, 485, 488–492, 494, 500–503). The 14 is by my own count and I did not verify it.\n- Part 3 (pp. 201–208): 20 lines, 11 acts of leading (518, 519, 521, 522, 523, 525, 257, 529, 530, 531, 534), plus 535, so 12 in all.\n\nThe part 1 and part 3 act counts differ from my first tally: I recounted from the files and the totals above are the corrected ones.\n\n**Footnote words I could not read with confidence**\n- 483: the words just before the verdict \"ورجال إسناده ثقات…\". I could not tell whether \"قلت\" is printed there, so I copied the verdict without it.\n- 500: the Musnad volume and page, which I read as \"(4/ 96)\".\n- 522: the Dārimī number \"(2892)\" and the phrase \"ويقويه الأثر التالي\". The line they sit in is cramped on the page.\n- 494 and 525: the source lists and the page numbers beside the grading phrases were hard to make out.\n- 525: the page numbers in the Lisān al-Mīzān reference \"(2/ 412 ـ 2901)\".\n\n**Things the sheet did not foresee**\n- Page 206 prints the report number as \"257\". It sits between 526 and 528, so it is really 527. I kept \"257\" as printed and noted it in `cautions`.\n- Page 187 has the report \"470 (ز)\" after 470. I wrote its number as `470(ز)`.\n- Pages 185 and 205 are chapter title pages, and pages 186 and 204 are blank. They have no lines.\n- Many reports are rulings on marriage, divorce and inheritance. I read the sheet's rule on private law strictly and wrote most of them as short lines. I wrote a full line only where an objection or an order was present. Where the case was unclear I chose the act and said so in `cautions`: 467, 494, 502, 503, 519, 522, 523, 531.\n- Where the page does not print a Companion mark after a name (Ibn Abbas, Ibn al-Zubayr, al-Dahhak), I wrote \"(not stated to be a Companion)\". I did not supply it from memory.\n- In 535 the body gives no reply from Umar, so I wrote `no response reported`."
+}

@@ -1,0 +1,23 @@
+R25 read1 | context 58721 | output 25952 | cache read 95265 | turns 6 | seconds 177 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9.
+
+Encounters: part 1 has 9 and part 2 has 11, so 20 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R25-01**: Uthman's reply to al-Abbas may be read as granting his request. I logged a second encounter for Ali, but its matter is uncertain.
+- **R25-03**: Hudhayfa offers to correct Umar. I logged no encounter, because no matter is raised.
+- **R25-04**: Ali asks Umar why he stopped the advance on Khurasan. I read it as a question, not an objection, and logged none.
+- **R25-05**: the two tellings differ on who spoke and who was struck. I logged two encounters with the same `occasion_key`, and the matter code is uncertain.
+- **R25-08**: the people in R03215 are unnamed, so their kind is a guess.
+- **R25-10**: the matter code for the man flogged by Abu Musa is `other`, and I am doubtful about it. The second encounter rests on the scene where he strikes Umar's chest, which R03635 lacks.
+- **R25-11**: R09485 names no Egyptian governor. I logged an unnamed governor as the person, and it may be a different telling of the meeting.
+- **R25-12**: the matter (`a request`) and the response (`explains or persuades` rather than `rebukes`) are uncertain.
+- **R25-13**: the response could instead be `accepts and changes`.
+- **R25-16**: the letter mentions a report from the people of Madinah, but no one is named. I logged no encounter.
+- **R25-17**: Ibn Umar's arming is not logged, because no offer from him is stated. The sheet's exclusion for fighting might also apply to the offers of Zayd ibn Thabit and Abu Hurayra, which I did log.
+- **R25-18**: R08544 names no fault, so I left it out of `rows`.
+--- the check:
+ ~ R25-08, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R25-14, encounter 1: the summary has 48 words (the sheet allows 45)
+R25 read1: OK | events 18 | with an encounter 13 | encounters 20 | quotations exact 20, near 0, not found 0 | warnings 2

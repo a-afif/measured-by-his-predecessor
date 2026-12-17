@@ -1,0 +1,1335 @@
+{
+ "lines": [
+  {
+   "group": "No complainant named",
+   "line": "cases, selected",
+   "umar": 25,
+   "uthman": 2,
+   "expected": 7.4,
+   "p": 0.010365156009322137
+  },
+  {
+   "group": "No complainant named",
+   "line": "cases, with the cases found outside",
+   "umar": 29,
+   "uthman": 3,
+   "expected": 8.8,
+   "p": 0.011934596976824433
+  },
+  {
+   "group": "No complainant named",
+   "line": "cases, with the borderline cases too",
+   "umar": 32,
+   "uthman": 4,
+   "expected": 9.9,
+   "p": 0.01590959826118027
+  },
+  {
+   "group": "No complainant named",
+   "line": "cases, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 29,
+   "uthman": 4,
+   "expected": 9.1,
+   "p": 0.0300990944011526
+  },
+  {
+   "group": "No complainant named",
+   "line": "reports, selected",
+   "umar": 23,
+   "uthman": 2,
+   "expected": 6.9,
+   "p": 0.017149296106686147
+  },
+  {
+   "group": "No complainant named",
+   "line": "reports, with the cases found outside",
+   "umar": 27,
+   "uthman": 3,
+   "expected": 8.3,
+   "p": 0.0189731932807692
+  },
+  {
+   "group": "No complainant named",
+   "line": "reports, with the borderline cases too",
+   "umar": 30,
+   "uthman": 4,
+   "expected": 9.4,
+   "p": 0.024407891528887428
+  },
+  {
+   "group": "No complainant named",
+   "line": "reports, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 27,
+   "uthman": 4,
+   "expected": 8.5,
+   "p": 0.045334167600472555
+  },
+  {
+   "group": "No complainant named",
+   "line": "stories, selected",
+   "umar": 22,
+   "uthman": 2,
+   "expected": 6.6,
+   "p": 0.021974279977947552
+  },
+  {
+   "group": "No complainant named",
+   "line": "stories, with the cases found outside",
+   "umar": 26,
+   "uthman": 3,
+   "expected": 8.0,
+   "p": 0.023823443777847873
+  },
+  {
+   "group": "No complainant named",
+   "line": "stories, with the borderline cases too",
+   "umar": 28,
+   "uthman": 4,
+   "expected": 8.8,
+   "p": 0.03700073117762302
+  },
+  {
+   "group": "No complainant named",
+   "line": "stories, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 26,
+   "uthman": 4,
+   "expected": 8.3,
+   "p": 0.05535007200885925
+  },
+  {
+   "group": "No complainant named",
+   "line": "officials, selected",
+   "umar": 18,
+   "uthman": 2,
+   "expected": 5.5,
+   "p": 0.05745951406324133
+  },
+  {
+   "group": "No complainant named",
+   "line": "officials, with the cases found outside",
+   "umar": 20,
+   "uthman": 3,
+   "expected": 6.3,
+   "p": 0.08703438940707142
+  },
+  {
+   "group": "No complainant named",
+   "line": "officials, with the borderline cases too",
+   "umar": 21,
+   "uthman": 4,
+   "expected": 6.9,
+   "p": 0.14138201157946573
+  },
+  {
+   "group": "No complainant named",
+   "line": "officials, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 20,
+   "uthman": 4,
+   "expected": 6.6,
+   "p": 0.16819924803662484
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "cases, selected",
+   "umar": 15,
+   "uthman": 1,
+   "expected": 4.4,
+   "p": 0.0409413858424699
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "cases, with the cases found outside",
+   "umar": 19,
+   "uthman": 2,
+   "expected": 5.8,
+   "p": 0.04541480590326613
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "cases, with the borderline cases too",
+   "umar": 21,
+   "uthman": 2,
+   "expected": 6.3,
+   "p": 0.028077672190849202
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "cases, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 19,
+   "uthman": 2,
+   "expected": 5.8,
+   "p": 0.04541480590326613
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "reports, selected",
+   "umar": 13,
+   "uthman": 1,
+   "expected": 3.9,
+   "p": 0.0695945515056245
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "reports, with the cases found outside",
+   "umar": 17,
+   "uthman": 2,
+   "expected": 5.2,
+   "p": 0.07241852105832218
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "reports, with the borderline cases too",
+   "umar": 19,
+   "uthman": 2,
+   "expected": 5.8,
+   "p": 0.04541480590326613
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "reports, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 17,
+   "uthman": 2,
+   "expected": 5.2,
+   "p": 0.07241852105832218
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "stories, selected",
+   "umar": 12,
+   "uthman": 1,
+   "expected": 3.6,
+   "p": 0.09026286971971198
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "stories, with the cases found outside",
+   "umar": 16,
+   "uthman": 2,
+   "expected": 5.0,
+   "p": 0.09088831540939138
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "stories, with the borderline cases too",
+   "umar": 18,
+   "uthman": 2,
+   "expected": 5.5,
+   "p": 0.05745951406324133
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "stories, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 16,
+   "uthman": 2,
+   "expected": 5.0,
+   "p": 0.09088831540939138
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "officials, selected",
+   "umar": 10,
+   "uthman": 1,
+   "expected": 3.0,
+   "p": 0.14989313942209204
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "officials, with the cases found outside",
+   "umar": 12,
+   "uthman": 2,
+   "expected": 3.9,
+   "p": 0.21427277900423697
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "officials, with the borderline cases too",
+   "umar": 13,
+   "uthman": 2,
+   "expected": 4.1,
+   "p": 0.17443749496481908
+  },
+  {
+   "group": "Seen or asked by the caliph himself",
+   "line": "officials, least favourable: Umar's without his borderline cases, Uthman's with his",
+   "umar": 12,
+   "uthman": 2,
+   "expected": 3.9,
+   "p": 0.21427277900423697
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "cases: Umar's selected and found, without his borderline ones; Uthman's all, with the wider net",
+   "umar": 29,
+   "uthman": 7,
+   "expected": 9.9,
+   "p": 0.18551223317511512
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "cases: the same with Umar's borderline cases of the first net",
+   "umar": 32,
+   "uthman": 7,
+   "expected": 10.7,
+   "p": 0.12037881717674145
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "reports: Umar's selected and found, without his borderline ones; Uthman's all, with the wider net",
+   "umar": 27,
+   "uthman": 7,
+   "expected": 9.4,
+   "p": 0.24219169630943876
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "reports: the same with Umar's borderline cases of the first net",
+   "umar": 30,
+   "uthman": 7,
+   "expected": 10.2,
+   "p": 0.1612780464011367
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "stories: Umar's selected and found, without his borderline ones; Uthman's all, with the wider net",
+   "umar": 26,
+   "uthman": 7,
+   "expected": 9.1,
+   "p": 0.2747821723794393
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "stories: the same with Umar's borderline cases of the first net",
+   "umar": 28,
+   "uthman": 7,
+   "expected": 9.6,
+   "p": 0.21245163337532716
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "officials: Umar's selected and found, without his borderline ones; Uthman's all, with the wider net",
+   "umar": 20,
+   "uthman": 6,
+   "expected": 7.2,
+   "p": 0.3985311971810632
+  },
+  {
+   "group": "Wider net, one-sided",
+   "line": "officials: the same with Umar's borderline cases of the first net",
+   "umar": 21,
+   "uthman": 6,
+   "expected": 7.4,
+   "p": 0.35448224310164894
+  },
+  {
+   "group": "Wider net, one-sided, narrower",
+   "line": "cases: Umar's selected and found, without his borderline ones; Uthman's all, with the wider net",
+   "umar": 19,
+   "uthman": 3,
+   "expected": 6.1,
+   "p": 0.10651327765691153
+  },
+  {
+   "group": "Wider net, one-sided, narrower",
+   "line": "officials: Umar's selected and found, without his borderline ones; Uthman's all, with the wider net",
+   "umar": 12,
+   "uthman": 3,
+   "expected": 4.1,
+   "p": 0.37361391516190845
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "cases, selected",
+   "umar": 25,
+   "uthman": 2,
+   "expected": 7.4,
+   "p": 0.010365156009322137
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "cases, clear cases only",
+   "umar": 30,
+   "uthman": 3,
+   "expected": 9.1,
+   "p": 0.009429149056227444
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "cases, with the borderline and the doubtful on both sides",
+   "umar": 44,
+   "uthman": 7,
+   "expected": 14.0,
+   "p": 0.015582354015594229
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "cases, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 30,
+   "uthman": 7,
+   "expected": 10.2,
+   "p": 0.1612780464011367
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "reports, selected",
+   "umar": 23,
+   "uthman": 2,
+   "expected": 6.9,
+   "p": 0.017149296106686147
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "reports, clear cases only",
+   "umar": 28,
+   "uthman": 3,
+   "expected": 8.5,
+   "p": 0.015067863751924256
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "reports, with the borderline and the doubtful on both sides",
+   "umar": 42,
+   "uthman": 7,
+   "expected": 13.5,
+   "p": 0.02256573198264701
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "reports, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 28,
+   "uthman": 7,
+   "expected": 9.6,
+   "p": 0.21245163337532716
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "stories, selected",
+   "umar": 22,
+   "uthman": 2,
+   "expected": 6.6,
+   "p": 0.021974279977947552
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "stories, clear cases only",
+   "umar": 27,
+   "uthman": 3,
+   "expected": 8.3,
+   "p": 0.0189731932807692
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "stories, with the borderline and the doubtful on both sides",
+   "umar": 40,
+   "uthman": 7,
+   "expected": 12.9,
+   "p": 0.032332334628097155
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "stories, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 27,
+   "uthman": 7,
+   "expected": 9.4,
+   "p": 0.24219169630943876
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "officials, selected",
+   "umar": 18,
+   "uthman": 2,
+   "expected": 5.5,
+   "p": 0.05745951406324133
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "officials, clear cases only",
+   "umar": 21,
+   "uthman": 3,
+   "expected": 6.6,
+   "p": 0.07080141768116073
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "officials, with the borderline and the doubtful on both sides",
+   "umar": 28,
+   "uthman": 6,
+   "expected": 9.4,
+   "p": 0.13417841876516928
+  },
+  {
+   "group": "Both nets, no complainant named",
+   "line": "officials, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 21,
+   "uthman": 6,
+   "expected": 7.4,
+   "p": 0.35448224310164894
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "cases, selected",
+   "umar": 15,
+   "uthman": 1,
+   "expected": 4.4,
+   "p": 0.0409413858424699
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "cases, clear cases only",
+   "umar": 19,
+   "uthman": 2,
+   "expected": 5.8,
+   "p": 0.04541480590326613
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "cases, with the borderline and the doubtful on both sides",
+   "umar": 28,
+   "uthman": 3,
+   "expected": 8.5,
+   "p": 0.015067863751924256
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "cases, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 19,
+   "uthman": 3,
+   "expected": 6.1,
+   "p": 0.10651327765691153
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "reports, selected",
+   "umar": 13,
+   "uthman": 1,
+   "expected": 3.9,
+   "p": 0.0695945515056245
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "reports, clear cases only",
+   "umar": 17,
+   "uthman": 2,
+   "expected": 5.2,
+   "p": 0.07241852105832218
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "reports, with the borderline and the doubtful on both sides",
+   "umar": 26,
+   "uthman": 3,
+   "expected": 8.0,
+   "p": 0.023823443777847873
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "reports, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 17,
+   "uthman": 3,
+   "expected": 5.5,
+   "p": 0.1571862273637803
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "stories, selected",
+   "umar": 12,
+   "uthman": 1,
+   "expected": 3.6,
+   "p": 0.09026286971971198
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "stories, clear cases only",
+   "umar": 16,
+   "uthman": 2,
+   "expected": 5.0,
+   "p": 0.09088831540939138
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "stories, with the borderline and the doubtful on both sides",
+   "umar": 25,
+   "uthman": 3,
+   "expected": 7.7,
+   "p": 0.02982416558130816
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "stories, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 16,
+   "uthman": 3,
+   "expected": 5.2,
+   "p": 0.1893938852817605
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "officials, selected",
+   "umar": 10,
+   "uthman": 1,
+   "expected": 3.0,
+   "p": 0.14989313942209204
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "officials, clear cases only",
+   "umar": 12,
+   "uthman": 2,
+   "expected": 3.9,
+   "p": 0.21427277900423697
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "officials, with the borderline and the doubtful on both sides",
+   "umar": 18,
+   "uthman": 3,
+   "expected": 5.8,
+   "p": 0.12972776302309252
+  },
+  {
+   "group": "Both nets, seen or asked by the caliph himself",
+   "line": "officials, least favourable: Umar's clear cases only, Uthman's with every borderline and doubtful one",
+   "umar": 12,
+   "uthman": 3,
+   "expected": 4.1,
+   "p": 0.37361391516190845
+  }
+ ],
+ "sides": {
+  "Umar": {
+   "read": 82,
+   "new": 4,
+   "borderline": 3,
+   "named teller": 3,
+   "already events": 4,
+   "already cases": 3,
+   "checks": 3,
+   "not a case": 66,
+   "doubt": 7,
+   "counts": [
+    1666,
+    1399,
+    659,
+    82
+   ]
+  },
+  "Uthman": {
+   "read": 18,
+   "new": 1,
+   "borderline": 1,
+   "named teller": 1,
+   "already events": 0,
+   "already cases": 0,
+   "checks": 1,
+   "not a case": 15,
+   "doubt": 0,
+   "counts": [
+    633,
+    347,
+    162,
+    18
+   ]
+  }
+ },
+ "rates": {
+  "clear": [
+   4,
+   82,
+   1,
+   18,
+   1.0
+  ],
+  "with borderline": [
+   7,
+   82,
+   2,
+   18,
+   0.662740124591011
+  ]
+ },
+ "outside": {
+  "umar": 19,
+  "uthman": 5,
+  "clear": [
+   5,
+   1
+  ],
+  "share of events outside": 0.19873997709049254,
+  "events outside": [
+   1399,
+   347
+  ],
+  "events read": [
+   334,
+   58
+  ],
+  "p against share outside": 0.6617488239949418,
+  "p against share of all events": 0.3162252423103554
+ },
+ "strict": {
+  "selected": [
+   18,
+   0
+  ],
+  "with found": [
+   22,
+   0
+  ],
+  "with borderline": [
+   25,
+   0
+  ]
+ },
+ "row": [
+  {
+   "line": "by case, selected",
+   "umar": [
+    25,
+    54
+   ],
+   "uthman": [
+    2,
+    24
+   ],
+   "difference": [
+    37.96296296296296,
+    16.38258185480869,
+    52.377415371073596
+   ],
+   "p": 0.0015503840107687005
+  },
+  {
+   "line": "by case, with the cases found outside",
+   "umar": [
+    29,
+    61
+   ],
+   "uthman": [
+    3,
+    26
+   ],
+   "difference": [
+    36.002522068095836,
+    14.829038871251901,
+    50.42872185651963
+   ],
+   "p": 0.00144151494382618
+  },
+  {
+   "line": "by case, with the borderline cases too",
+   "umar": [
+    32,
+    64
+   ],
+   "uthman": [
+    4,
+    27
+   ],
+   "difference": [
+    35.18518518518518,
+    13.887944178079275,
+    50.04285458543942
+   ],
+   "p": 0.002039954304784342
+  },
+  {
+   "line": "by official, selected",
+   "umar": [
+    18,
+    35
+   ],
+   "uthman": [
+    2,
+    14
+   ],
+   "difference": [
+    37.14285714285714,
+    6.980871773525821,
+    55.80436097925392
+   ],
+   "p": 0.024213829346495214
+  },
+  {
+   "line": "by official, with the cases found outside",
+   "umar": [
+    20,
+    38
+   ],
+   "uthman": [
+    3,
+    15
+   ],
+   "difference": [
+    32.63157894736842,
+    3.1252425047246457,
+    52.36632350320568
+   ],
+   "p": 0.036805054811572584
+  },
+  {
+   "line": "by official, with the borderline cases too",
+   "umar": [
+    21,
+    39
+   ],
+   "uthman": [
+    4,
+    15
+   ],
+   "difference": [
+    27.17948717948718,
+    -2.3611056825673105,
+    48.66081645391402
+   ],
+   "p": 0.12649014082247861
+  },
+  {
+   "line": "by case: Umar's selected and found; Uthman's all, with the wider net (one-sided)",
+   "umar": [
+    29,
+    61
+   ],
+   "uthman": [
+    7,
+    30
+   ],
+   "difference": [
+    24.20765027322404,
+    2.904228222216984,
+    41.07564251396097
+   ],
+   "p": 0.03940691409782147
+  },
+  {
+   "line": "by official: Umar's selected and found; Uthman's all, with the wider net (one-sided)",
+   "umar": [
+    20,
+    38
+   ],
+   "uthman": [
+    6,
+    16
+   ],
+   "difference": [
+    15.131578947368418,
+    -13.250933442013297,
+    39.2854125922642
+   ],
+   "p": 0.3790607658792777
+  },
+  {
+   "line": "by case, clear cases only, both nets",
+   "umar": [
+    30,
+    62
+   ],
+   "uthman": [
+    3,
+    26
+   ],
+   "difference": [
+    36.848635235732004,
+    15.694000359944116,
+    51.15868458675805
+   ],
+   "p": 0.0014005530940833632
+  },
+  {
+   "line": "by case, with the borderline and the doubtful on both sides",
+   "umar": [
+    40,
+    72
+   ],
+   "uthman": [
+    7,
+    30
+   ],
+   "difference": [
+    32.22222222222222,
+    11.219780129560538,
+    48.10052803180405
+   ],
+   "p": 0.004243850399084504
+  },
+  {
+   "line": "by case, least favourable, both nets",
+   "umar": [
+    30,
+    62
+   ],
+   "uthman": [
+    7,
+    30
+   ],
+   "difference": [
+    25.053763440860216,
+    3.769074645291634,
+    41.822527090182824
+   ],
+   "p": 0.02485908596528916
+  },
+  {
+   "line": "by official, clear cases only, both nets",
+   "umar": [
+    21,
+    39
+   ],
+   "uthman": [
+    3,
+    15
+   ],
+   "difference": [
+    33.84615384615384,
+    4.389667969030659,
+    53.35372663012837
+   ],
+   "p": 0.0337741933136858
+  },
+  {
+   "line": "by official, with the borderline and the doubtful on both sides",
+   "umar": [
+    27,
+    43
+   ],
+   "uthman": [
+    6,
+    16
+   ],
+   "difference": [
+    25.290697674418606,
+    -2.855019194949726,
+    48.234072806426866
+   ],
+   "p": 0.13911866490859637
+  },
+  {
+   "line": "by official, least favourable, both nets",
+   "umar": [
+    21,
+    39
+   ],
+   "uthman": [
+    6,
+    16
+   ],
+   "difference": [
+    16.346153846153843,
+    -11.984530570147795,
+    40.31473605251755
+   ],
+   "p": 0.37534061978786487
+  }
+ ],
+ "kinds": {
+  "an order or instruction": [
+   11,
+   6
+  ],
+  "a ruling or sharing of wealth": [
+   12,
+   2
+  ],
+  "a question or consultation": [
+   9,
+   1
+  ],
+  "an appointment": [
+   6,
+   3
+  ],
+  "private persons": [
+   6,
+   1
+  ],
+  "a son of the caliph": [
+   5,
+   0
+  ],
+  "not an official": [
+   4,
+   1
+  ],
+  "a check that found nothing amiss": [
+   3,
+   1
+  ],
+  "an objection to the caliph's own act": [
+   2,
+   0
+  ],
+  "a Companion's personal conduct": [
+   1,
+   0
+  ],
+  "a collective reproach": [
+   1,
+   0
+  ],
+  "a gift shared out": [
+   1,
+   0
+  ],
+  "a query with no fault stated": [
+   1,
+   0
+  ],
+  "a summary of practice": [
+   1,
+   0
+  ],
+  "a view rejected": [
+   1,
+   0
+  ],
+  "the caliph's household": [
+   1,
+   0
+  ],
+  "the caliph's own affairs": [
+   1,
+   0
+  ]
+ },
+ "wider": {
+  "net": {
+   "Umar": [
+    577,
+    252
+   ],
+   "Uthman": [
+    144,
+    40
+   ]
+  },
+  "read": [
+   60,
+   40
+  ],
+  "clear": [
+   1,
+   0
+  ],
+  "doubtful": [
+   3,
+   3
+  ],
+  "tellings": [
+   1,
+   2
+  ],
+  "already": [
+   0,
+   4
+  ],
+  "not a case": [
+   55,
+   31
+  ],
+  "fisher clear": 1.0,
+  "fisher clear and doubtful": 1.0,
+  "scaled clear": [
+   4.2,
+   0.10631236199019434,
+   22.52856061448672
+  ],
+  "scaled clear and doubtful": [
+   16.8,
+   4.652367949122129,
+   40.82066230982769
+  ],
+  "seed": 20261216,
+  "sample": 60,
+  "threshold": 3,
+  "cases": {
+   "NUW1": {
+    "caliph": "Umar",
+    "official": "Hurqus ibn Zuhayr",
+    "answer": "2",
+    "response": "rebukes",
+    "strict": false,
+    "no_sayf": false
+   },
+   "BW1": {
+    "caliph": "Uthman",
+    "official": "Abd Allah ibn Amir",
+    "answer": "2",
+    "response": "rebukes",
+    "strict": false,
+    "no_sayf": true
+   },
+   "BW2": {
+    "caliph": "Uthman",
+    "official": "Abd Allah ibn Sa'd ibn Abi Sarh",
+    "answer": "1",
+    "response": "rebukes",
+    "strict": false,
+    "no_sayf": true
+   },
+   "BW3": {
+    "caliph": "Uthman",
+    "official": "Abd al-Rahman ibn Rabi'ah",
+    "answer": "4",
+    "response": "explains or persuades",
+    "strict": false,
+    "no_sayf": false
+   }
+  }
+ },
+ "wider_full": {
+  "amendment": "97ca359bd96e9a29da77c8cbe9c4096609419ef05c30b85a8f425b9223391a70",
+  "read": {
+   "sample": 60,
+   "rest": 192,
+   "all": 252,
+   "Uthman": 40
+  },
+  "clear": {
+   "sample": 1,
+   "rest": 0,
+   "all": 1,
+   "Uthman": 0
+  },
+  "doubtful events": {
+   "sample": 3,
+   "rest": 9,
+   "all": 12,
+   "Uthman": 3
+  },
+  "doubtful matters": 11,
+  "tellings": [
+   1,
+   1,
+   2
+  ],
+  "already": [
+   0,
+   6,
+   4
+  ],
+  "checks": [
+   0,
+   4,
+   0
+  ],
+  "fisher clear": 1.0,
+  "fisher clear and doubtful events": 0.4674474177472825,
+  "fisher clear and doubtful matters": 0.4415295325218467,
+  "alike": true,
+  "estimate": {
+   "clear": [
+    4.2,
+    0.10631236199019434,
+    22.52856061448672
+   ],
+   "clear and doubtful": [
+    16.8,
+    4.652367949122129,
+    40.82066230982769
+   ]
+  },
+  "count": {
+   "clear": 1,
+   "clear and doubtful events": 13,
+   "clear and doubtful matters": 12
+  },
+  "strict": {
+   "clear": [
+    22,
+    0
+   ],
+   "with borderline and doubtful": [
+    31,
+    0
+   ]
+  },
+  "matters": {
+   "DUW1": {
+    "official": "those addressed after the stabbing, as a group",
+    "official_unit": "those addressed after the stabbing (DUW1)",
+    "title": "grown captives brought to Madinah against what he had said",
+    "kind": "a collective reproach",
+    "answer": "1",
+    "response": "rebukes",
+    "side": "firmer",
+    "events": [
+     "EV-UMA-LEAD-02-E35",
+     "EV-UMA-LEAD-01-E95"
+    ],
+    "rows": [
+     "R02078",
+     "R04535"
+    ],
+    "strict": true,
+    "no_sayf": true
+   },
+   "DUW2": {
+    "official": "Amr ibn al-As",
+    "official_unit": "Amr ibn al-As",
+    "title": "the army settled with water between it and the caliph",
+    "kind": "a correction with no fault stated",
+    "answer": "1",
+    "response": "explains or persuades",
+    "side": "gentler",
+    "events": [
+     "EV-UMA-LEAD-03-E27"
+    ],
+    "rows": [
+     "R06078"
+    ],
+    "strict": false,
+    "no_sayf": true
+   },
+   "DUW3": {
+    "official": "Utbah ibn Ghazwan",
+    "official_unit": "Utbah ibn Ghazwan",
+    "title": "the people settled in scattered places",
+    "kind": "a correction with no fault stated",
+    "answer": "1",
+    "response": "declines",
+    "side": "neither",
+    "events": [
+     "EV-UMA-OFF-Basra-01-E17"
+    ],
+    "rows": [
+     "R00457"
+    ],
+    "strict": false,
+    "no_sayf": true
+   },
+   "DUW4": {
+    "official": "Abu Ubaydah ibn al-Jarrah",
+    "official_unit": "Abu Ubaydah ibn al-Jarrah",
+    "title": "forces sent on into the lands held by the Roman king",
+    "kind": "a correction with no fault stated",
+    "answer": "1",
+    "response": "declines",
+    "side": "neither",
+    "events": [
+     "EV-UMA-FIS-01-E85"
+    ],
+    "rows": [
+     "R09560"
+    ],
+    "strict": false,
+    "no_sayf": true
+   },
+   "DUW5": {
+    "official": "Abu Ubaydah ibn al-Jarrah and the army of Syria",
+    "official_unit": "Abu Ubaydah ibn al-Jarrah",
+    "title": "the withdrawal from Homs to Damascus",
+    "kind": "a collective reproach",
+    "answer": "1",
+    "response": "rebukes",
+    "side": "firmer",
+    "events": [
+     "EV-UMA-LEAD-01-E20"
+    ],
+    "rows": [
+     "R06013"
+    ],
+    "strict": false,
+    "no_sayf": true
+   },
+   "DUW6": {
+    "official": "Abd Allah ibn Mas'ud",
+    "official_unit": "Abd Allah ibn Mas'ud",
+    "title": "the Qur'an taught in the dialect of Hudhayl",
+    "kind": "a correction with no fault stated",
+    "answer": "1",
+    "response": "explains or persuades",
+    "side": "gentler",
+    "events": [
+     "EV-UMA-LEAD-01-E59"
+    ],
+    "rows": [
+     "R02345"
+    ],
+    "strict": true,
+    "no_sayf": true
+   },
+   "DUW7": {
+    "official": "Urwah ibn Zayd al-Khayl",
+    "official_unit": "Urwah ibn Zayd al-Khayl",
+    "title": "he brings the news himself and does not send it",
+    "kind": "a query with no fault stated",
+    "answer": "1",
+    "response": "lets pass or pardons",
+    "side": "gentler",
+    "events": [
+     "EV-UMA-LEAD-03-E02"
+    ],
+    "rows": [
+     "R09002"
+    ],
+    "strict": false,
+    "no_sayf": true
+   },
+   "DUW8": {
+    "official": "Amr ibn al-As",
+    "official_unit": "Amr ibn al-As",
+    "title": "captives taken from villages under covenant",
+    "kind": "a correction with no fault stated",
+    "answer": "2",
+    "response": "declines",
+    "side": "neither",
+    "events": [
+     "EV-UMA-LEAD-03-E21"
+    ],
+    "rows": [
+     "R05719"
+    ],
+    "strict": true,
+    "no_sayf": true
+   },
+   "DUW9": {
+    "official": "Mujashi' ibn Mas'ud",
+    "official_unit": "Mujashi' ibn Mas'ud",
+    "title": "the curtains of his wife's house",
+    "kind": "a correction with no fault stated",
+    "answer": "2",
+    "response": "declines",
+    "side": "neither",
+    "events": [
+     "EV-UMA-LEAD-04-E39"
+    ],
+    "rows": [
+     "R01965"
+    ],
+    "strict": true,
+    "no_sayf": true
+   },
+   "DUW10": {
+    "official": "Utbah ibn Farqad",
+    "official_unit": "Utbah ibn Farqad",
+    "title": "the fast broken on a new moon seen late in the day",
+    "kind": "a correction with no fault stated",
+    "answer": "2",
+    "response": "explains or persuades",
+    "side": "gentler",
+    "events": [
+     "EV-UMA-LEAD-05-E90"
+    ],
+    "rows": [
+     "R07760"
+    ],
+    "strict": true,
+    "no_sayf": true
+   },
+   "DUW11": {
+    "official": "Utbah ibn Ghazwan",
+    "official_unit": "Utbah ibn Ghazwan",
+    "title": "months at his post without a raid; another man is sent over it",
+    "kind": "a replacement with no fault stated",
+    "answer": "4",
+    "response": "removes from office",
+    "side": "firmer",
+    "events": [
+     "EV-UMA-OFF-Basra-01-E16"
+    ],
+    "rows": [
+     "R05350"
+    ],
+    "strict": true,
+    "no_sayf": true
+   }
+  }
+ }
+}

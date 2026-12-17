@@ -1,0 +1,42 @@
+R31 read2 | context 89872 | output 55615 | cache read 122942 | turns 6 | seconds 372 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Both output files are written.
+
+- **Part 1:** 8 lines, 22 encounters.
+- **Part 2:** 9 lines, 24 encounters. Every event of part 2 has at least one encounter.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+
+- **R31-04:** Najran's first request, "ajjilna", could mean "give us time". The next words say Umar expelled them, so I read it as a request he granted. I logged the later request for release (which he refused) separately.
+- **R31-05:** I logged Abu Ubayd's volunteering as a request he accepted, though it could be read as outside the sheet. Those who questioned the appointment are unnamed. Umar's asking for advice is not logged.
+- **R31-06:** The passage never names the caliph. I entered Umar because the batch is of Umar and Uthman, and "explains or persuades" is only a close fit for the response.
+- **R31-07:**
+  - The passages give five different causes for the beating of Ammar, so I made separate encounters under one `occasion_key` and flagged it.
+  - The kind for "Ammar and Abbas" is uncertain.
+  - I logged the reactions of Hisham, Marwan, Aisha, Umm Salama and Ali, and those who spoke sharply about the jewels, as separate encounters.
+  - I did not log the Muslims' general reproach in R09447 separately.
+- **R31-08:** Uthman's bar on the man entering Madinah is coded "penalises or exiles", though he was otherwise freed unharmed. Nothing is said of the Yemen governor.
+- **R31-09 and R31-17:** I logged Uthman's pulpit speech against faultfinders as an encounter with "rebukes" and a Companion kind. This is uncertain, because the speech names no one.
+- **R31-11:** I coded the response as "removes from office". The official threw down the keys himself, and Uthman took them and passed them on.
+- **R31-12:**
+  - Abu Hurayra's kind is read as "an official", from his carrying out Umar's order.
+  - I logged Qudama's removal (R00854) as its own encounter.
+  - I gave it `fixed_penalty` "yes", as the passage also says he was given the fixed penalty.
+  - The tellings differ on who flogged Qudama.
+  - The encounter where Qudama complains of Abu Hurayra (no response reported) is uncertain.
+- **R31-13:** The tellings differ in order (flogging ordered by letter, or after Ka'b was brought in), but the codes agree.
+- **R31-14:** The passage breaks off, so the response is "no response reported".
+- **R31-16:** The speakers in the last exchange are not marked, so I assigned them by reading.
+--- the check:
+ ~ R31-02, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R31-05, encounter 2: the summary has 46 words (the sheet allows 45)
+ ~ R31-06, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R31-07, encounter 3: the summary has 47 words (the sheet allows 45)
+ ~ R31-07, encounter 13: the summary has 48 words (the sheet allows 45)
+ ~ R31-08, encounter 1: the summary has 52 words (the sheet allows 45)
+ ~ R31-10, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R31-11, encounter 1: the summary has 55 words (the sheet allows 45)
+ ~ R31-12, encounter 2: fixed penalty marked, but the response is 'removes from office'
+ ~ R31-12, encounter 3: the summary has 47 words (the sheet allows 45)
+ ~ R31-12, encounter 4: the summary has 47 words (the sheet allows 45)
+R31 read2: OK | events 17 | with an encounter 16 | encounters 41 | quotations exact 40, near 1, not found 0 | warnings 11

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 602 352" width="602" height="352" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>Events per year</title><desc>Two bar charts by year 13 to 35 AH: events in which the caliph acts, and dissent events.</desc>
+<rect x="0" y="0" width="602" height="352" fill="#ffffff"/>
+<line x1="34.0" y1="136.0" x2="594.0" y2="136.0" stroke="#c3c2b7" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="139.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">0</text>
+<line x1="34.0" y1="108.0" x2="594.0" y2="108.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="111.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">50</text>
+<line x1="34.0" y1="80.0" x2="594.0" y2="80.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="83.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">100</text>
+<line x1="34.0" y1="52.0" x2="594.0" y2="52.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="55.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">150</text>
+<line x1="34.0" y1="24.0" x2="594.0" y2="24.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="27.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">200</text>
+<text x="34.0" y="16.0" font-size="10.5" text-anchor="start" fill="#0b0b0b" font-weight="bold">Events in which the caliph acts</text>
+<path d="M38.2 136.0 V119.0 Q38.2 117.0 40.2 117.0 H52.2 Q54.2 117.0 54.2 119.0 V136.0 Z" fill="#184f95"/>
+<path d="M62.5 136.0 V112.8 Q62.5 110.8 64.5 110.8 H76.5 Q78.5 110.8 78.5 112.8 V136.0 Z" fill="#184f95"/>
+<path d="M86.9 136.0 V124.6 Q86.9 122.6 88.9 122.6 H100.9 Q102.9 122.6 102.9 124.6 V136.0 Z" fill="#184f95"/>
+<path d="M111.2 136.0 V118.4 Q111.2 116.4 113.2 116.4 H125.2 Q127.2 116.4 127.2 118.4 V136.0 Z" fill="#184f95"/>
+<path d="M135.6 136.0 V94.9 Q135.6 92.9 137.6 92.9 H149.6 Q151.6 92.9 151.6 94.9 V136.0 Z" fill="#184f95"/>
+<text x="143.6" y="88.9" font-size="9.0" text-anchor="middle" fill="#0b0b0b" font-weight="normal">77</text>
+<path d="M159.9 136.0 V125.7 Q159.9 123.7 161.9 123.7 H173.9 Q175.9 123.7 175.9 125.7 V136.0 Z" fill="#184f95"/>
+<path d="M184.3 136.0 V136.0 Q184.3 134.3 185.9 134.3 H198.6 Q200.3 134.3 200.3 136.0 V136.0 Z" fill="#184f95"/>
+<path d="M208.6 136.0 V114.5 Q208.6 112.5 210.6 112.5 H222.6 Q224.6 112.5 224.6 114.5 V136.0 Z" fill="#184f95"/>
+<path d="M233.0 136.0 V117.3 Q233.0 115.3 235.0 115.3 H247.0 Q249.0 115.3 249.0 117.3 V136.0 Z" fill="#184f95"/>
+<path d="M257.3 136.0 V125.7 Q257.3 123.7 259.3 123.7 H271.3 Q273.3 123.7 273.3 125.7 V136.0 Z" fill="#184f95"/>
+<path d="M281.7 136.0 V101.6 Q281.7 99.6 283.7 99.6 H295.7 Q297.7 99.6 297.7 101.6 V136.0 Z" fill="#184f95"/>
+<text x="289.7" y="95.6" font-size="9.0" text-anchor="middle" fill="#0b0b0b" font-weight="normal">65</text>
+<path d="M306.0 136.0 V133.5 Q306.0 131.5 308.0 131.5 H320.0 Q322.0 131.5 322.0 133.5 V136.0 Z" fill="#eb6834"/>
+<path d="M330.3 136.0 V134.6 Q330.3 132.6 332.3 132.6 H344.3 Q346.3 132.6 346.3 134.6 V136.0 Z" fill="#eb6834"/>
+<path d="M354.7 136.0 V135.8 Q354.7 133.8 356.7 133.8 H368.7 Q370.7 133.8 370.7 135.8 V136.0 Z" fill="#eb6834"/>
+<path d="M379.0 136.0 V132.4 Q379.0 130.4 381.0 130.4 H393.0 Q395.0 130.4 395.0 132.4 V136.0 Z" fill="#eb6834"/>
+<path d="M403.4 136.0 V136.0 Q403.4 134.3 405.1 134.3 H417.7 Q419.4 134.3 419.4 136.0 V136.0 Z" fill="#eb6834"/>
+<path d="M427.7 136.0 V134.6 Q427.7 132.6 429.7 132.6 H441.7 Q443.7 132.6 443.7 134.6 V136.0 Z" fill="#eb6834"/>
+<path d="M452.1 136.0 V125.1 Q452.1 123.1 454.1 123.1 H466.1 Q468.1 123.1 468.1 125.1 V136.0 Z" fill="#eb6834"/>
+<path d="M476.4 136.0 V136.0 Q476.4 134.9 477.6 134.9 H491.3 Q492.4 134.9 492.4 136.0 V136.0 Z" fill="#eb6834"/>
+<path d="M500.8 136.0 V136.0 Q500.8 134.3 502.5 134.3 H515.1 Q516.8 134.3 516.8 136.0 V136.0 Z" fill="#eb6834"/>
+<path d="M525.1 136.0 V132.4 Q525.1 130.4 527.1 130.4 H539.1 Q541.1 130.4 541.1 132.4 V136.0 Z" fill="#eb6834"/>
+<path d="M549.5 136.0 V126.8 Q549.5 124.8 551.5 124.8 H563.5 Q565.5 124.8 565.5 126.8 V136.0 Z" fill="#eb6834"/>
+<path d="M573.8 136.0 V35.5 Q573.8 33.5 575.8 33.5 H587.8 Q589.8 33.5 589.8 35.5 V136.0 Z" fill="#eb6834"/>
+<text x="581.8" y="29.5" font-size="9.0" text-anchor="middle" fill="#0b0b0b" font-weight="normal">183</text>
+<line x1="34.0" y1="296.0" x2="594.0" y2="296.0" stroke="#c3c2b7" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="299.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">0</text>
+<line x1="34.0" y1="268.0" x2="594.0" y2="268.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="271.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">50</text>
+<line x1="34.0" y1="240.0" x2="594.0" y2="240.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="243.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">100</text>
+<line x1="34.0" y1="212.0" x2="594.0" y2="212.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="215.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">150</text>
+<line x1="34.0" y1="184.0" x2="594.0" y2="184.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="29.0" y="187.5" font-size="9.0" text-anchor="end" fill="#898781" font-weight="normal">200</text>
+<text x="34.0" y="176.0" font-size="10.5" text-anchor="start" fill="#0b0b0b" font-weight="bold">Events of dissent (opposition, complaint against the caliph, or his handling of a critic)</text>
+<path d="M62.5 296.0 V296.0 Q62.5 294.9 63.6 294.9 H77.4 Q78.5 294.9 78.5 296.0 V296.0 Z" fill="#184f95"/>
+<path d="M111.2 296.0 V296.0 Q111.2 295.4 111.8 295.4 H126.7 Q127.2 295.4 127.2 296.0 V296.0 Z" fill="#184f95"/>
+<path d="M135.6 296.0 V296.0 Q135.6 294.9 136.7 294.9 H150.4 Q151.6 294.9 151.6 296.0 V296.0 Z" fill="#184f95"/>
+<path d="M159.9 296.0 V296.0 Q159.9 295.4 160.5 295.4 H175.4 Q175.9 295.4 175.9 296.0 V296.0 Z" fill="#184f95"/>
+<path d="M208.6 296.0 V296.0 Q208.6 294.3 210.3 294.3 H222.9 Q224.6 294.3 224.6 296.0 V296.0 Z" fill="#184f95"/>
+<path d="M281.7 296.0 V295.2 Q281.7 293.2 283.7 293.2 H295.7 Q297.7 293.2 297.7 295.2 V296.0 Z" fill="#184f95"/>
+<path d="M306.0 296.0 V296.0 Q306.0 294.9 307.1 294.9 H320.9 Q322.0 294.9 322.0 296.0 V296.0 Z" fill="#eb6834"/>
+<path d="M354.7 296.0 V296.0 Q354.7 294.9 355.8 294.9 H369.6 Q370.7 294.9 370.7 296.0 V296.0 Z" fill="#eb6834"/>
+<path d="M427.7 296.0 V296.0 Q427.7 295.4 428.3 295.4 H443.2 Q443.7 295.4 443.7 296.0 V296.0 Z" fill="#eb6834"/>
+<path d="M452.1 296.0 V288.5 Q452.1 286.5 454.1 286.5 H466.1 Q468.1 286.5 468.1 288.5 V296.0 Z" fill="#eb6834"/>
+<text x="460.1" y="282.5" font-size="9.0" text-anchor="middle" fill="#0b0b0b" font-weight="normal">17</text>
+<path d="M476.4 296.0 V296.0 Q476.4 294.9 477.6 294.9 H491.3 Q492.4 294.9 492.4 296.0 V296.0 Z" fill="#eb6834"/>
+<path d="M500.8 296.0 V296.0 Q500.8 294.9 501.9 294.9 H515.7 Q516.8 294.9 516.8 296.0 V296.0 Z" fill="#eb6834"/>
+<path d="M525.1 296.0 V291.8 Q525.1 289.8 527.1 289.8 H539.1 Q541.1 289.8 541.1 291.8 V296.0 Z" fill="#eb6834"/>
+<text x="533.1" y="285.8" font-size="9.0" text-anchor="middle" fill="#0b0b0b" font-weight="normal">11</text>
+<path d="M549.5 296.0 V290.7 Q549.5 288.7 551.5 288.7 H563.5 Q565.5 288.7 565.5 290.7 V296.0 Z" fill="#eb6834"/>
+<text x="557.5" y="284.7" font-size="9.0" text-anchor="middle" fill="#0b0b0b" font-weight="normal">13</text>
+<path d="M573.8 296.0 V200.0 Q573.8 198.0 575.8 198.0 H587.8 Q589.8 198.0 589.8 200.0 V296.0 Z" fill="#eb6834"/>
+<text x="581.8" y="194.0" font-size="9.0" text-anchor="middle" fill="#0b0b0b" font-weight="normal">175</text>
+<text x="46.2" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">13</text>
+<text x="70.5" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">14</text>
+<text x="94.9" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">15</text>
+<text x="119.2" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">16</text>
+<text x="143.6" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">17</text>
+<text x="167.9" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">18</text>
+<text x="192.3" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">19</text>
+<text x="216.6" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">20</text>
+<text x="241.0" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">21</text>
+<text x="265.3" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">22</text>
+<text x="289.7" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">23</text>
+<text x="314.0" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">24</text>
+<text x="338.3" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">25</text>
+<text x="362.7" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">26</text>
+<text x="387.0" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">27</text>
+<text x="411.4" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">28</text>
+<text x="435.7" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">29</text>
+<text x="460.1" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">30</text>
+<text x="484.4" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">31</text>
+<text x="508.8" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">32</text>
+<text x="533.1" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">33</text>
+<text x="557.5" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">34</text>
+<text x="581.8" y="309.0" font-size="9.0" text-anchor="middle" fill="#52514e" font-weight="normal">35</text>
+<line x1="36.0" y1="318.0" x2="298.8" y2="318.0" stroke="#184f95" stroke-width="2.00" stroke-linecap="butt"/>
+<text x="167.9" y="331.0" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">Umar, 13–23 AH</text>
+<line x1="304.8" y1="318.0" x2="592.0" y2="318.0" stroke="#eb6834" stroke-width="2.00" stroke-linecap="butt"/>
+<text x="447.9" y="331.0" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">Uthman, 24–35 AH</text>
+</svg>

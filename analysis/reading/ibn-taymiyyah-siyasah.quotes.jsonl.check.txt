@@ -1,0 +1,27 @@
+line 1: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.6
+line 3: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.15
+line 4: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.17
+line 7: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.18
+line 10: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.22
+line 11: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.22
+line 12: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.23
+line 13: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.23
+line 14: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.24
+line 15: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.24
+line 16: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.25
+line 17: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.30
+line 18: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.31
+line 19: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.31
+line 20: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.35
+line 21: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.35
+line 22: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.37
+line 23: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.37
+line 25: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.37
+line 26: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.37
+line 27: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.38
+line 28: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.227
+line 29: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.227
+line 31: ok, punctuation differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.227
+line 32: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.228
+line 33: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.228
+line 34: ok, Arabic spelling of the text layer differs: ibn-taymiyyah-nd-al-siyasah-al-shariyyah.pdf p.228

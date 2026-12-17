@@ -1,0 +1,86 @@
+﻿case,occasion,caliph,person,tellings,rows,person_kind,matter,response,responses_told,brought_by,place_in_sheet_1,place_in_sheet_2
+A01,OU056,Umar,The Ansar,T0129,R09591,a Companion who objects or advises,a measure of the caliph,declines,declines,,1,2
+A02,OT245,Uthman,the people who spoke of it and asked him to go back,T0607,R03215,other,a measure of the caliph,declines,declines,,2,40
+A03,OT081,Uthman,Ali ibn Abi Talib,T0163,R01450 R03292,a Companion who objects or advises,a criticism of the caliph himself,no response reported,no response reported,,3,51
+A04,OT208,Uthman,Ibn Abi Hudhayfa,T0493,R03249,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,4,53
+A05,OT093,Uthman,"Abdullah ibn Sa'd ibn Abi Sarh, governor of Egypt",T0190,R01481,an official,an alleged fault of an official,no response reported,no response reported,"The Egyptian delegation, speaking through Ibn Udays",5,14
+A06,OT194,Uthman,Marwan ibn al-Hakam,T0450,R03318,other,a measure of the caliph,no response reported,no response reported,,6,5
+A07,OT229,Uthman,Ali ibn Abi Talib,T0578,R01446,a Companion who objects or advises,a criticism of the caliph himself,no response reported,no response reported,,7,82
+A08,OT278,Uthman,the Egyptians who had come to Madinah,T0724,R01432 R06214,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,8,56
+A09,OT123,Uthman,Marwan ibn al-Hakam,T0265,R09348,an official,an alleged fault of an official,declines,declines,"the besiegers of Uthman's house, men from Kufa, Basra and Egypt",9,62
+A10,OT281,Uthman,Abd Allah ibn al-Zubayr,T0733,R05565 R02743 R03319 R04136 R04134,a Companion who objects or advises,a measure of the caliph,declines,declines,,10,36
+A11,OU022,Umar,an unnamed official of Umar in Syria,T0035,R07565,an official,an alleged fault of an official,no response reported,no response reported,a man who sought redress against him,11,13
+A12,OT220,Uthman,Abd Allah ibn Masud,T0564,R03207,a Companion who objects or advises,a request,declines,declines,,12,10
+A13,OU222,Umar,Sabra and his people,T0645,R07561,a petitioner,a request,no response reported,no response reported,,13,27
+A14,OT168,Uthman,"the men of Kufa, Basra and Egypt who came to Madinah",T0374,R09487,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,14,69
+A15,OT067,Uthman,Walid ibn Uqba,T0141 T0198,R03276 R03277 R08942,an official,an alleged fault of an official,no response reported,no response reported,The people of Kufa,15,25
+A16,OT014,Uthman,Abdullah ibn Umar,T0038 T0821,R05567 R09246 R05570,a Companion who objects or advises,a measure of the caliph,declines,declines,,16,64
+A17,OT333,Uthman,"the men who came to defend him, six hundred in number",T0888,R02955,other,a measure of the caliph,declines,declines,,17,81
+A18,OU284,Umar,Muawiya ibn Abi Sufyan,T0875,R08851,an official,a request,declines,declines,,18,8
+A19,OT303,Uthman,Ali,T0804,R03158,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,19,43
+A20,OT072,Uthman,the Muslims of Madinah,T0150,R03168,other,a measure of the caliph,no response reported,no response reported,,20,75
+A21,OT185,Uthman,Marwan ibn al-Hakam,T0434,R02739,other,a measure of the caliph,declines,declines,,21,73
+A22,OT321,Uthman,"al-Hasan, al-Husayn, Ibn Umar, Ibn al-Zubayr and Marwan",T0854,R05575 R09526,a Companion who objects or advises,a measure of the caliph,declines,declines,,22,54
+A23,OU063,Umar,"Ibn Abbas and the kin of the Prophet (""us"")",T0159,R06275 R06593 R06924 R08284,a Companion who objects or advises,a request,declines,declines,,23,34
+A24,OT323,Uthman,a second man who came in to Uthman saying the Book of God was between them,T0856,R05575,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,24,37
+A25,OT263,Uthman,"Sa'id ibn al-As, governor of Kufa",T0681,R09475,an official,an alleged fault of an official,no response reported,no response reported,a group of the better men of Kufa,25,46
+A26,OT273,Uthman,a group of men who demanded that Marwan be handed over,T0702,R09250,a critic from the provinces,a request,declines,declines,,26,76
+A27,OU057,Umar,Abu al-Darda,T0132,R01985,a Companion who objects or advises,a request,declines,declines,,27,12
+A28,OT009,Uthman,Marwan,T0023,R01491,other,a measure of the caliph,no response reported,no response reported,,28,47
+A29,OT080,Uthman,Marwan ibn al-Hakam,T0162,R01450,other,a measure of the caliph,no response reported,no response reported,,29,16
+A30,OU189,Umar,Uyayna ibn Hisn,T0546,R01699,other,a criticism of the caliph himself,declines,declines,"Umar's informants, whom he sent after Uyayna",30,31
+A31,OT167,Uthman,Said ibn Zayd,T0373,R09426,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,31,45
+A32,OT015,Uthman,Al-Hasan ibn Ali,T0039 T0433,R09246 R02739,a Companion who objects or advises,a measure of the caliph,declines,explains or persuades; declines,,32,38
+A33,OT036,Uthman,"Abd Allah ibn al-Arqam, keeper of the treasury, and his companion",T0078 T0568 T0885,R03381 R03382 R03380,an official,a measure of the caliph,declines,accepts and changes; declines,,33,21
+A34,OT276,Uthman,"Ali ibn Abi Talib, Talha and al-Zubayr",T0718 T0894,R03182 R03181,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,34,11
+A35,OT161,Uthman,Jabala ibn Amr al-Saidi,T0339,R01462 R03238,other,a criticism of the caliph himself,no response reported,no response reported,,35,50
+A36,OT222,Uthman,"the Egyptian group that marched to Uthman, through the man who brought their letter",T0570,R01473,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,36,15
+A37,OU267,Umar,Abdullah ibn Abi Rabia and those who spoke to Umar for him,T0802,R01111 R03821,a petitioner,a request,declines,declines,,37,70
+A38,OT154,Uthman,al-Mughira ibn Shuba,T0315,R02602 R03290,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,38,35
+A39,OT016,Uthman,Abu Hurayra,T0040 T0075 T0432 T0617 T0820,R05567 R09246 R05571 R02709 R02739 R05572 R05573 R02543 R05566 R05570,a Companion who objects or advises,a measure of the caliph,declines,declines,,39,79
+A40,OT084,Uthman,"Sa'id ibn al-As, governor of Kufa",T0171,R02608,an official,an alleged fault of an official,no response reported,no response reported,"notables of Kufa, with Abu Rabi'a al-Anzi carrying the letter",40,65
+A41,OU111,Umar,Kab (al-Ahbar),T0323,R00518,other,other,no response reported,no response reported,,41,67
+A42,OU145,Umar,Nasr ibn al-Hajjaj,T0392,R01868,other,a request,no response reported,no response reported,,42,66
+A43,OT256,Uthman,Ali ibn Abi Talib,T0654 T0778,R03242 R03243,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,43,74
+A44,OT044,Uthman,those who set terms for Uthman when he sought amends from his governors,T0096,R05149,a critic from the provinces,a request,no response reported,no response reported,,44,29
+A45,OU125,Umar,"Abu Lulu, slave of al-Mughira ibn Shuba",T0348 T0349 T0693,R08429 R09295 R01026 R02079 R03998 R07295 R02081 R01027,a petitioner,a request,declines,explains or persuades; declines,,45,42
+A46,OT043,Uthman,Abd Allah ibn Amir,T0091,R03228,an official,a measure of the caliph,no response reported,no response reported,,46,80
+A47,OT288,Uthman,"two water-carriers (in one telling, a man) in dispute",T0750,R02366 R01524,other,other,no response reported,no response reported,,47,17
+A48,OT144,Uthman,"Ali and Companions (Talha, al-Zubayr, Sa'd, Ammar and others)",T0297 T0467,R02637 R03300,a Companion who objects or advises,a request,declines,declines,,48,55
+A49,OT329,Uthman,Ali ibn Abi Talib,T0868,R01486,a Companion who objects or advises,a measure of the caliph,declines,declines,,49,68
+A50,OT258,Uthman,"Umm Salama, wife of the Prophet",T0657 T0780,R03242 R03243,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,50,85
+A51,OT317,Uthman,the people who objected to the grant,T0845,R03172 R04108,other,a measure of the caliph,no response reported,no response reported,,51,60
+A52,OT058,Uthman,"the two men who rose and told him to kill them, and a speaker named Umar ibn al-Khattab",T0118,R06197,other,a measure of the caliph,declines,declines,,52,28
+A53,OT118,Uthman,Kab ibn Dhi al-Hubka,T0245,R06249,a critic from the provinces,an alleged fault of an official,no response reported,no response reported,al-Walid ibn Uqba,53,1
+A54,OU062,Umar,Uthman and a company of the Banu Umayya,T0149 T0510,R03168 R06109,a Companion who objects or advises,a request,declines,explains or persuades; declines,,54,7
+A55,OU021,Umar,Muawiya ibn Abi Sufyan,T0033 T0045 T0058 T0155,R01213 R01208 R01209 R09612 R09613 R01210 R08850 R08875,an official,a request,declines,explains or persuades; declines,,55,78
+A56,OU232,Umar,"Shibl, with Abu Bakra",T0675,R09024,a critic from the provinces,a measure of the caliph,declines,declines,,56,3
+A57,OT053,Uthman,Talha,T0113 T0479,R08122 R08455,a Companion who objects or advises,a measure of the caliph,declines,declines,,57,18
+A58,OU032,Umar,the other members of the Basra delegation,T0064,R00765,a critic from the provinces,a request,no response reported,no response reported,,58,52
+A59,OT225,Uthman,al-Miqdad ibn Amr,T0573,R06106,a Companion who objects or advises,a measure of the caliph,declines,declines,,59,63
+A60,OU257,Umar,the people of Najran,T0766,R08810,a petitioner,a request,declines,declines,,60,77
+A61,OT042,Uthman,Said ibn al-As,T0090,R03228,an official,a measure of the caliph,no response reported,no response reported,,61,19
+A62,OU221,Umar,Imran ibn Husayn,T0640,R08649,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,62,23
+A63,OT041,Uthman,Muawiya,T0088 T0089,R02977 R03228,an official,a measure of the caliph,declines,explains or persuades; declines,,63,32
+A64,OT125,Uthman,Ali ibn Abi Talib,T0268,R01556,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,64,58
+A65,OU074,Umar,A man who stood up to him over the division of booty,T0185,R06032,other,a measure of the caliph,no response reported,no response reported,,65,59
+A66,OT335,Uthman,"Said ibn al-As, governor of Kufa",T0892,R09466,an official,an alleged fault of an official,no response reported,no response reported,the men of Kufa who came to Madinah,66,26
+A67,OT020,Uthman,the people gathered round Kumayl,T0048,R06252 R01547,other,a measure of the caliph,declines,declines,,67,84
+A68,OT262,Uthman,"Muawiya, governor of Syria",T0680,R09475,an official,an alleged fault of an official,no response reported,no response reported,a group of men of Syria,68,33
+A69,OT031,Uthman,"Niyar ibn Iyad, an old Companion",T0069,R01494,a Companion who objects or advises,a criticism of the caliph himself,no response reported,no response reported,,69,4
+A70,OT160,Uthman,al-Abbas ibn Abd al-Muttalib,T0331 T0730,R03113 R02431,a Companion who objects or advises,a measure of the caliph,declines,declines,,70,6
+A71,OT286,Uthman,"Aisha, the Mother of the Believers",T0745,R03206,a Companion who objects or advises,a measure of the caliph,no response reported,no response reported,,71,30
+A72,OU264,Umar,"an old man, said to be Sila ibn Zufar, who asked Umar for help",T0796,R06682,a petitioner,a request,no response reported,no response reported,,72,9
+A73,OT059,Uthman,Muhammad ibn Abi Bakr and Muhammad ibn Abi Hudhayfa,T0121,R02564,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,"Abd Allah ibn Sa'd ibn Abi Sarh, governor of Egypt",73,41
+A74,OT192,Uthman,al-Ashtar (Malik ibn al-Harith) and the Kufans with him,T0446,R09479 R03234,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,74,61
+A75,OT334,Uthman,a group from Kufa,T0891,R09466,a critic from the provinces,a measure of the caliph,no response reported,no response reported,,75,39
+A76,OT336,Uthman,"Abdullah ibn Amir ibn Kurayz, governor of Basra",T0893,R09466,an official,an alleged fault of an official,no response reported,no response reported,other groups from Basra,76,24
+A77,OT082,Uthman,"Na'ila bint al-Furafisa, his wife",T0164,R01450 R03292,other,a measure of the caliph,no response reported,no response reported,,77,71
+A78,OU237,Umar,people who asked Umar to appoint a successor,T0692,R03130 R04089,other,a measure of the caliph,declines,declines,,78,20
+A79,OT140,Uthman,"Aisha, the wife of the Prophet",T0291 T0658 T0779,R03385 R03242 R03383 R03243,a Companion who objects or advises,a criticism of the caliph himself,no response reported,no response reported,,79,83
+A80,OT085,Uthman,"the Kufan notables who wrote the letter, with Abu Rabi'a al-Anzi",T0172,R02608,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,80,72
+A81,OU078,Umar,Ya'la ibn Umayya and his brother Abd al-Rahman,T0200,R06977 R07186,an official,an alleged fault of an official,no response reported,no response reported,A man of Yemen who had sold a mare,81,48
+A82,OT145,Uthman,"Zumayl, accused of wounding Ibn Darra",T0300,R02461,other,other,no response reported,no response reported,"the men of Abd, with their wounded man Ibn Darra",82,22
+A83,OU002,Umar,Malik ibn Aws ibn al-Hadathan,T0004,R06404 R06648 R07294,a petitioner,a request,declines,declines,,83,49
+A84,OU121,Umar,"Utba ibn Ghazwan, governor of Basra",T0337 T0629 T0649,R09021 R00787 R05218 R09031 R09026 R00784,an official,a request,declines,declines,,84,44
+A85,OT322,Uthman,a man who came in to Uthman saying the Book of God was between them,T0855,R05575,a critic from the provinces,a criticism of the caliph himself,no response reported,no response reported,,85,57

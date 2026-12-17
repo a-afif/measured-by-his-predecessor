@@ -1,0 +1,13 @@
+caliph,reading,model,date,tokens,context,output,cache_read,turns,seconds,list_price_usd,entries,groups,entries_joined,doubts
+uthman,read1 (trial on a partial list),"claude-sonnet-5-5 (claude -p, a session of its own)",2026-11-29,17902,15983,1919,19427,4,16,0.0852097,56,10,21,5
+uthman,read1 (trial on a partial list),"claude-sonnet-5-5 (claude -p, a session of its own)",2026-11-29,18174,16414,1760,20349,4,15,0.085437,56,8,16,3
+uthman,read1 (trial on a partial list),"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,20037,18056,1981,18866,4,23,0.1879742,56,6,12,3
+umar,read2,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,93188,84407,8781,81718,7,78,0.8674551,375,51,132,17
+umar,read1,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,97845,86408,11437,81711,7,106,0.9366452,375,53,136,18
+uthman,read2,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,138970,119634,19336,107769,9,171,1.3655069,497,94,247,22
+uthman,read1,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,147708,123816,23892,107731,9,219,1.4900747,497,102,261,27
+uthman,case read1 (trial on a partial list),"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,13023,11332,1691,15308,4,22,0.1276707,51,3,6,3
+umar,case read2,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,63402,53219,10183,48975,6,101,0.6393507,293,14,29,13
+umar,case read1,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,66280,54666,11614,48998,6,109,0.6796473000000001,293,14,28,19
+uthman,case read2,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,80770,67885,12885,61083,7,127,0.8131456,339,21,58,20
+uthman,case read1,"claude-haiku-5-5 + claude-opus-5-5 (claude -p, a session of its own)",2026-11-29,85210,70107,15103,61096,7,144,0.8752848000000001,339,20,49,31

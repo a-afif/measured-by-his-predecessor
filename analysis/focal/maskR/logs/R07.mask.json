@@ -1,0 +1,44 @@
+{
+ "batch": "R07",
+ "stage": "mask",
+ "reading": "mask",
+ "date": "2026-11-29",
+ "seconds": 291,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 69373,
+ "cache_read_input_tokens": 98843,
+ "output_tokens": 42088,
+ "context": 69381,
+ "cost_usd_at_list_price": 0.7086119,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1861,
+   "outputTokens": 307,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 42088,
+   "cacheReadInputTokens": 98843,
+   "cacheCreationInputTokens": 69373,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 18,
+ "parts": 2,
+ "characters": 52849,
+ "parts_written": [
+  "R07.part1.jsonl",
+  "R07.part2.jsonl"
+ ],
+ "reply": "I wrote 9 lines to each part file. Part 1 has 13 encounters and part 2 has 18, so 31 in all. I ran no checks.\n\n**Cases the sheet did not foresee or that I could not place with confidence:**\n- **R07-01:** Nothing says who spoke \"I have forgiven you\". \"أقيد\" can be read as consent or as a question. I coded the response as `explains or persuades`. The passage does not show whether he was already caliph, so `while_caliph` is `unclear`.\n- **R07-02:** The passage does not say to whom the narrator's father appealed against Ibn Umar. I logged no encounter.\n- **R07-03:**\n  - The second caliph (ص) let Hakam's family into Madinah and the Muslims objected. The passage does not say the objection reached him, so I logged no encounter for it.\n  - The one encounter logged is the caliph س declining ص's request.\n- **R07-05:**\n  - The group is mixed (Ibn al-Zubayr, Marwan and others), so `person_kind` is a rough choice.\n  - `while_caliph` is `unclear`.\n- **R07-06:**\n  - The tellings differ. R09403 gives one refusal with a \"take your family\" condition. R08875 tells a first refusal and a later conditional leave.\n  - I logged the first refusal once with both rows. The conditional leave is a separate encounter with R08875 only.\n- **R07-09:**\n  - The frame speaker is a later man and I did not code him.\n  - I logged the notables' request for time as an encounter. R02506 does not say outright that he granted it.\n  - `while_caliph` is `unclear`.\n- **R07-10:** The group speaks as \"us\" in Ibn Abbas's letter, so I coded the kind as `a petitioner`, which is a rough choice.\n- **R07-11:** The passage does not say which of the two men appealed. I coded the response as `lets pass or pardons`, since he kept the judge in his post.\n- **R07-12:**\n  - I logged Ali (advice, then his reproach), Marwan, and Nailah.\n  - R01450 breaks off before the caliph's answer to Nailah, and R03292 shows only that he sent for Ali.\n  - The Marwan encounter is a judgement call. I coded it `accepts and changes`.\n- **R07-13:**\n  - The Mughira exchange is told two ways, so I logged two encounters with one `occasion_key`. In R06069 he asks for a post and is called sinful. In R08981 the caliph asks about his past conduct.\n  - R00969 (Ammar rebuked) is logged apart from the removal telling.\n  - I did not code Amr ibn Ma'dikarib's exchange.\n  - R00971 has an unclear speaker.\n- **R07-15:** The passage does not say what the exiled men did, so the matter is `other`.\n- **R07-16:** I logged the Kufan writers as the person with `a criticism of the caliph himself`. I logged no separate encounter for Sa'id ibn al-As.\n- **R07-17:** The number of strokes is not given, so I set `fixed_penalty` to `no`. The passage does not say who brought the man or whether the caliph was already caliph (`unclear`).\n- **R07-18:** The tellings differ. R04229, R04230 and R03573 end in blame of Hafsa, coded `rebukes`. R03837 gives his reasons and a conditional threat to those who urged it, coded `explains or persuades`. I logged two encounters with one `occasion_key`.\n\n**Events with no encounter:** R07-02, R07-07, R07-08 and R07-14."
+}

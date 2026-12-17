@@ -1,0 +1,4 @@
+uthman read2 | context 67885 | output 12885 | turns 7 | seconds 127 | error False
+--- the reader's report:
+Groups: 21. Exchanges in groups: 61. Doubts: 20.
+uthman read2: OK | entries 339 | groups 21 | entries in groups 58 | doubts 20

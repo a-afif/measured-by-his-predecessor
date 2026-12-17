@@ -1,0 +1,29 @@
+R26 mask | context 91222 | output 59698 | cache read 123419 | turns 6 | seconds 387 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Part 1 has 9 lines and 21 encounters. Part 2 has 9 lines and 19 encounters. That makes 18 lines and 40 encounters in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R26-01:** The two tellings give different responses to the Taghlib delegation: peace at once in R06412, a rebuke first in R00707. I wrote two encounters with one occasion key. The bracketed remark by Ali in R00707 is a third encounter.
+- **R26-02:** Sa'id ibn al-As is coded `other`, since the passages do not call him a Companion. His three offers are one encounter coded `declines`, though the caliph gave a reason for the first.
+- **R26-03:** The group demands both that he repent and changes in appointments. I coded it as a criticism of the caliph himself.
+- **R26-04:** No one is named as having reported Ibn Awf's words to the caliph, so `brought_by` is empty. R03274 does not tell the exchange.
+- **R26-05:** The second encounter (R05841, Amr writes to the caliph about the Copt's offer) is inferred, since the text of the letter is not given.
+- **R26-06 and R26-14:**
+  - Utba's leave and his request to be excused are told in different settings in different rows.
+  - The caliph's reply to his complaint about Sa'd is coded as `explains or persuades`.
+  - Al-Mughira's own case is not an encounter in R26-06, because the passage tells it only through the witnesses.
+  - I logged Shibl and Ali as encounters with no response in R26-06.
+- **R26-07:** Qudama's removal and flogging is logged as an encounter, though the passage does not say how the matter reached the caliph. Abu Hurayra's removal names no fault, so it is not logged.
+- **R26-08:** The Banu Adi request is inferred from the caliph's reply, because the passage begins mid-speech. Ibn Jahsh is coded `other`.
+- **R26-10:** The Copt leaders put their request to Amr, and it reaches the caliph only through the delegates. I coded it as an encounter on that basis.
+- **R26-11:** The caliph's warning to al-Mughira is conditional, and I coded it `rebukes`. The passage does not say who wrote to the caliph.
+- **R26-12:** The flogging order is conditional. I coded the response as `accepts and changes`, with Sufyan as the person.
+- **R26-16:** The content of the Kufan letter is not told. I coded the matter from the caliph's reaction.
+- **R26-18:**
+  - "أعلي يا ابن المتكاء" could be read as addressed to Ali. I took it as addressed to Ammar.
+  - Hisham's and Umm Salama's matter and response codes are uncertain.
+  - Aisha is c
+--- the check:
+ ~ R26-02, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R26-09, encounter 1: the summary has 50 words (the sheet allows 45)
+R26 mask: OK | events 18 | with an encounter 17 | encounters 40 | quotations exact 40, near 0, not found 0 | warnings 2

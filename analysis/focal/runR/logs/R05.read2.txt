@@ -1,0 +1,28 @@
+R05 read2 | context 53176 | output 29452 | cache read 79501 | turns 6 | seconds 196 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9. There are 32 encounters in all: 16 in part 1 and 16 in part 2.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R05-02:** The governor's request to punish Ammar is a second encounter, with the governor as the person. I coded the matter as a request and the response as rebukes.
+- **R05-03:** The passage tells of a new appointment but does not say Ibn Abi Sarh was dismissed. I coded it as `removes from office`. R02634 breaks off before the event.
+- **R05-04:** I logged Marwan as `other`, with unasked advice, which is a judgement call. The unnamed caller is also logged as `other`.
+- **R05-05:**
+  - Banu Adi's request is inferred, because R09102 opens mid-speech.
+  - The unnamed people who spoke to Umar about Abu Bakr's equal division are a judgement call.
+  - Ibn Jahsh's kind is uncertain.
+- **R05-07:** There are two letters, so two encounters with the same occasion key. The matter code is a judgement call, and the response could also read as sending away.
+- **R05-08:** The truncated R06782 is left out of the rows. "You too?" is coded as `lets pass or pardons`. The soldier's status is uncertain.
+- **R05-09:** The Ansar are unnamed; I coded them as Companions. I read "تمنعون" as addressed to the Bedouins.
+- **R05-10:** Talha's encounter is coded `declines`, which is a judgement call. The threats are words only.
+- **R05-11:** One exchange is split in two by kind of matter.
+- **R05-13:** The passage is fragmentary. The speaker "Umar ibn al-Khattab" cannot be placed under Uthman. The two men who urged killing are unnamed.
+- **R05-14:** The Saad and Muslims encounters may tell one happening.
+- **R05-15:** Muhammad ibn Abi Bakr's status is uncertain.
+- **R05-16:** Ka'b is not logged separately, because he puts nothing to the caliph.
+- **R05-17:** The second man's matter is read as unasked advice.
+--- the check:
+ ~ R05-03, encounter 1: the summary has 54 words (the sheet allows 45)
+ ~ R05-05, encounter 3: the summary has 47 words (the sheet allows 45)
+ ~ R05-11, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R05-13, encounter 1: the summary has 46 words (the sheet allows 45)
+R05 read2: OK | events 18 | with an encounter 16 | encounters 30 | quotations exact 30, near 0, not found 0 | warnings 4

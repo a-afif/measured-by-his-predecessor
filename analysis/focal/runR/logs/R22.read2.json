@@ -1,0 +1,44 @@
+{
+ "batch": "R22",
+ "stage": "full",
+ "reading": "read2",
+ "date": "2026-11-29",
+ "seconds": 279,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 76840,
+ "cache_read_input_tokens": 112412,
+ "output_tokens": 42075,
+ "context": 76848,
+ "cost_usd_at_list_price": 0.7395504,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1737,
+   "outputTokens": 19,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 42075,
+   "cacheReadInputTokens": 112412,
+   "cacheCreationInputTokens": 76840,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 15,
+ "parts": 2,
+ "characters": 70973,
+ "parts_written": [
+  "R22.part1.jsonl",
+  "R22.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 9 and part 2 has 6.\n\nEncounters: part 1 has 15 and part 2 has 18, which makes 33.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R22-03 and R22-08 (besiegers' encounter):** Sa'sa'a ibn Sawhan speaks for the besiegers, so I logged one group encounter. The besiegers' own demand is not stated. Uthman mostly pleads, and the rebuke (\"you lie\") is to Sa'sa'a. I picked `rebukes` under the later-in-list rule.\n- **R22-05:** The people who spoke to Uthman about taking the market from al-Harith are unnamed, so I used `other` for them. Jabala's own encounter has no reported answer.\n- **R22-06 (Abu Dharr):** The tellings differ. In some Uthman sends him to al-Rabadha. In others he asks leave and is granted it. R01284 has him go of his own accord, and R02419 tells a loud talk with no outcome. I logged the first two as separate encounters with one `occasion_key`, and did not log R01284 or R02419. The Ali–Marwan and Ali–Uthman encounters, and the Ka'b incident, were hard to place.\n- **R22-07:** The grievances appear only in Uthman's words. The passage does not say the group spoke them to him.\n- **R22-10:** It is unclear who sent Amir ibn Abd Qays away in R01377, R06180 and R06181, Uthman or Ibn Amir. I did not log Uthman's summoning of Ibn Amir in R05147, because no fault is stated.\n- **R22-11:** I chose `penalises or exiles` for the order to put themselves in fetters. He then released them. A reader could take it as `rebukes`.\n- **R22-12:** The passage opens in a gap, so the first speaker is unnamed. The Uyayna material is split into three encounters, with `other` used for Uyayna's kind.\n- **R22-13:** R09626 and R09627 differ from the other rows on Abu Musa, so I logged them separately. R01015 gives no answer from Umar, so I left it out of the rows. I treated Dabba and Ziyad as separate persons under the complaint rules.\n- **R22-14:** The Ali \"suspicion\" encounter is doubtful, because it is Uthman's own suspicion. The letter-and-siege exchange is logged as a separate encounter from the earlier grievances.\n- **R22-15:** The response is `explains or persuades` under the later-in-list rule, though Umar did grant the allowance."
+}

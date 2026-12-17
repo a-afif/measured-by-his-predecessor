@@ -1,0 +1,18 @@
+{
+ "batch": "O01.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 61,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 52978,
+ "cache_read_input_tokens": 72752,
+ "output_tokens": 9279,
+ "context": 52986,
+ "cost_usd_at_list_price": 0.3121455,
+ "sheet_sha256": "ec850fce35c9089e70275bcfd1186c8a34df2d9e6609fb48fd92dd0d0ee75286",
+ "passages": 58,
+ "written": true,
+ "reply": "I coded 58 passages and wrote them to `out.jsonl`. One is `report` (O0027). One is `poetry_list` (O0026), one is `rule` (O0024), and the other 55 are `not_omission`.\n\nI wrote the `quote` fields by hand and did not check them against the batch file. Some may not match the passage exactly. A few probably run past the 25-word limit, and some may contain page-break marks (`~~` or `PageV…`) copied from the text."
+}

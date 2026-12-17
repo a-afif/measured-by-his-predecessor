@@ -1,0 +1,44 @@
+{
+ "batch": "R27",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 229,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 61795,
+ "cache_read_input_tokens": 88644,
+ "output_tokens": 34475,
+ "context": 61803,
+ "cost_usd_at_list_price": 0.6009931,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1742,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 34475,
+   "cacheReadInputTokens": 88644,
+   "cacheCreationInputTokens": 61795,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 16,
+ "parts": 2,
+ "characters": 52846,
+ "parts_written": [
+  "R27.part1.jsonl",
+  "R27.part2.jsonl"
+ ],
+ "reply": "I wrote both files and ran no check, as the sheet says.\n\n- **Part 1:** 9 lines, 6 encounters.\n- **Part 2:** 7 lines, 22 encounters.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R27-03:** R06571 says Uthman gave \"the like\". It gives no detail, so I left it out of the rows. Abu Abdullah's identity is only a guess by Abbad.\n- **R27-05:** Umar's proverb about Akhzam could be read as a mild reproach. I coded it as `explains or persuades`.\n- **R27-06:** The passage opens mid-text. It does not say what was reported about al-Walid or who reported it. I coded `an alleged fault of an official`.\n- **R27-07:** Umar takes back part of Bilal's land. I coded this as `penalises or exiles`, as taking wealth from him.\n- **R27-09:** The governor and the man struck are unnamed. I coded the group as `other`.\n- **R27-11:** I wrote two encounters for one exchange: the Umayyad man whose conduct is at issue, and the Yemeni who objects. I could not tell which code fits best.\n- **R27-12:**\n  - I wrote four encounters: Abu Dharr reported by Muawiya, Abu Dharr striking Ka'b, Abu Dharr's request, and Ali with Marwan as `brought_by`.\n  - R09451 gives no cause for the exile, so it is not a row of the first.\n  - I coded Marwan's kind as `other`.\n- **R27-13:**\n  - I coded the accusers (Abu Bakra, Shibl and the third witness) as `a critic from the provinces`, though Abu Bakra is known as a Companion.\n  - The passage tells no response to al-Mughira himself.\n  - The flogging of the witnesses is coded `fixed_penalty: yes`.\n- **R27-15:**\n  - The group in the house includes both Ibn al-Zubayr and Marwan. I coded them as `a Companion who objects or advises`.\n  - I left out the attackers other than Muhammad ibn Abi Bakr, since they say nothing to Uthman.\n- **R27-16:**\n  - The tellings differ. R09475 breaks off before any outcome, while the others have the governors sent back. I gave them the same `occasion_key`.\n  - Uthman's angry reply is plural and may be to both Ali and Talha, so I gave both `rebukes`.\n  - I coded Hajjaj al-Ansari as `other`, since the passage does not call him a Companion.\n  - I counted Amr ibn al-As's asked-for advice as an encounter, because it faults what Uthman had done.\n  - Mu'awiya's offer of an army is logged separately from the governors' encounter.\n- **R27-01, R27-02 and R27-08:** I found no encounter."
+}

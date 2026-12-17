@@ -1,0 +1,413 @@
+{
+ "rows": [
+  {
+   "label": "pooled (all, firmest)",
+   "umar": [
+    100,
+    248
+   ],
+   "uthman": [
+    94,
+    245
+   ],
+   "diff_points": 2.0,
+   "ci": [
+    -6.6,
+    10.5
+   ],
+   "p": 0.712
+  },
+  {
+   "label": "Companion / measure (all, firmest)",
+   "umar": [
+    6,
+    39
+   ],
+   "uthman": [
+    10,
+    43
+   ],
+   "diff_points": -7.9,
+   "ci": [
+    -24.5,
+    9.7
+   ],
+   "p": 0.415
+  },
+  {
+   "label": "official / fault (all, firmest)",
+   "umar": [
+    44,
+    54
+   ],
+   "uthman": [
+    13,
+    24
+   ],
+   "diff_points": 27.3,
+   "ci": [
+    5.6,
+    48.1
+   ],
+   "p": 0.025
+  },
+  {
+   "label": "without the caliph faulted (all, firmest)",
+   "umar": [
+    100,
+    241
+   ],
+   "uthman": [
+    60,
+    177
+   ],
+   "diff_points": 7.6,
+   "ci": [
+    -1.8,
+    16.7
+   ],
+   "p": 0.127
+  },
+  {
+   "label": "without the caliph faulted and the officials (all, firmest)",
+   "umar": [
+    56,
+    187
+   ],
+   "uthman": [
+    47,
+    153
+   ],
+   "diff_points": -0.8,
+   "ci": [
+    -10.6,
+    8.9
+   ],
+   "p": 0.906
+  },
+  {
+   "label": "pooled (all, gentlest)",
+   "umar": [
+    91,
+    251
+   ],
+   "uthman": [
+    83,
+    247
+   ],
+   "diff_points": 2.7,
+   "ci": [
+    -5.7,
+    10.9
+   ],
+   "p": 0.573
+  },
+  {
+   "label": "Companion / measure (all, gentlest)",
+   "umar": [
+    6,
+    40
+   ],
+   "uthman": [
+    9,
+    43
+   ],
+   "diff_points": -5.9,
+   "ci": [
+    -22.3,
+    11.1
+   ],
+   "p": 0.574
+  },
+  {
+   "label": "official / fault (all, gentlest)",
+   "umar": [
+    40,
+    54
+   ],
+   "uthman": [
+    11,
+    24
+   ],
+   "diff_points": 28.2,
+   "ci": [
+    5.1,
+    48.7
+   ],
+   "p": 0.021
+  },
+  {
+   "label": "without the caliph faulted (all, gentlest)",
+   "umar": [
+    91,
+    244
+   ],
+   "uthman": [
+    55,
+    179
+   ],
+   "diff_points": 6.6,
+   "ci": [
+    -2.6,
+    15.4
+   ],
+   "p": 0.179
+  },
+  {
+   "label": "without the caliph faulted and the officials (all, gentlest)",
+   "umar": [
+    51,
+    190
+   ],
+   "uthman": [
+    44,
+    155
+   ],
+   "diff_points": -1.5,
+   "ci": [
+    -11.1,
+    7.8
+   ],
+   "p": 0.809
+  },
+  {
+   "label": "pooled (strict, firmest)",
+   "umar": [
+    78,
+    186
+   ],
+   "uthman": [
+    42,
+    116
+   ],
+   "diff_points": 5.7,
+   "ci": [
+    -5.6,
+    16.6
+   ],
+   "p": 0.336
+  },
+  {
+   "label": "Companion / measure (strict, firmest)",
+   "umar": [
+    3,
+    26
+   ],
+   "uthman": [
+    4,
+    18
+   ],
+   "diff_points": -10.7,
+   "ci": [
+    -34.9,
+    11.2
+   ],
+   "p": 0.419
+  },
+  {
+   "label": "official / fault (strict, firmest)",
+   "umar": [
+    34,
+    39
+   ],
+   "uthman": [
+    7,
+    11
+   ],
+   "diff_points": 23.5,
+   "ci": [
+    -1.8,
+    52.7
+   ],
+   "p": 0.093
+  },
+  {
+   "label": "without the caliph faulted (strict, firmest)",
+   "umar": [
+    78,
+    179
+   ],
+   "uthman": [
+    27,
+    83
+   ],
+   "diff_points": 11.0,
+   "ci": [
+    -1.7,
+    22.7
+   ],
+   "p": 0.104
+  },
+  {
+   "label": "without the caliph faulted and the officials (strict, firmest)",
+   "umar": [
+    44,
+    140
+   ],
+   "uthman": [
+    20,
+    72
+   ],
+   "diff_points": 3.7,
+   "ci": [
+    -9.7,
+    15.8
+   ],
+   "p": 0.638
+  },
+  {
+   "label": "pooled (strict, gentlest)",
+   "umar": [
+    72,
+    187
+   ],
+   "uthman": [
+    38,
+    117
+   ],
+   "diff_points": 6.0,
+   "ci": [
+    -5.1,
+    16.6
+   ],
+   "p": 0.327
+  },
+  {
+   "label": "Companion / measure (strict, gentlest)",
+   "umar": [
+    3,
+    26
+   ],
+   "uthman": [
+    4,
+    18
+   ],
+   "diff_points": -10.7,
+   "ci": [
+    -34.9,
+    11.2
+   ],
+   "p": 0.419
+  },
+  {
+   "label": "official / fault (strict, gentlest)",
+   "umar": [
+    31,
+    39
+   ],
+   "uthman": [
+    7,
+    11
+   ],
+   "diff_points": 15.9,
+   "ci": [
+    -10.1,
+    45.7
+   ],
+   "p": 0.424
+  },
+  {
+   "label": "without the caliph faulted (strict, gentlest)",
+   "umar": [
+    72,
+    180
+   ],
+   "uthman": [
+    26,
+    85
+   ],
+   "diff_points": 9.4,
+   "ci": [
+    -3.1,
+    20.8
+   ],
+   "p": 0.173
+  },
+  {
+   "label": "without the caliph faulted and the officials (strict, gentlest)",
+   "umar": [
+    41,
+    141
+   ],
+   "uthman": [
+    19,
+    74
+   ],
+   "diff_points": 3.4,
+   "ci": [
+    -9.5,
+    15.1
+   ],
+   "p": 0.634
+  }
+ ],
+ "steps": {
+  "all": {
+   "Umar": {
+    "rebukes": 47,
+    "penalises or exiles": 37,
+    "removes from office": 16,
+    "sided": 248
+   },
+   "Uthman": {
+    "rebukes": 52,
+    "penalises or exiles": 33,
+    "removes from office": 9,
+    "sided": 245
+   }
+  },
+  "strict": {
+   "Umar": {
+    "rebukes": 36,
+    "penalises or exiles": 31,
+    "removes from office": 11,
+    "sided": 186
+   },
+   "Uthman": {
+    "rebukes": 25,
+    "penalises or exiles": 10,
+    "removes from office": 7,
+    "sided": 116
+   }
+  }
+ },
+ "patrol": {
+  "unasked": {
+   "Umar": 28,
+   "Uthman": 3
+  },
+  "uthman_share_of_acts": 0.275,
+  "expected_by_share_of_acts": 8.5,
+  "expected_by_years": 16.5
+ },
+ "totals": {
+  "all": {
+   "Umar": {
+    "cases_in_counts": 278,
+    "occasions": 281,
+    "fixed_penalty": 3,
+    "faulted": 8
+   },
+   "Uthman": {
+    "cases_in_counts": 313,
+    "occasions": 314,
+    "fixed_penalty": 1,
+    "faulted": 82
+   }
+  },
+  "strict": {
+   "Umar": {
+    "cases_in_counts": 205,
+    "occasions": 208,
+    "fixed_penalty": 3,
+    "faulted": 8
+   },
+   "Uthman": {
+    "cases_in_counts": 145,
+    "occasions": 146,
+    "fixed_penalty": 1,
+    "faulted": 41
+   }
+  }
+ }
+}

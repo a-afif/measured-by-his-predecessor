@@ -1,0 +1,44 @@
+{
+ "batch": "R28",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 169,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 51625,
+ "cache_read_input_tokens": 82383,
+ "output_tokens": 24686,
+ "context": 51633,
+ "cost_usd_at_list_price": 0.46179600000000004,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1732,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 24686,
+   "cacheReadInputTokens": 82383,
+   "cacheCreationInputTokens": 51625,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 18,
+ "parts": 2,
+ "characters": 50813,
+ "parts_written": [
+  "R28.part1.jsonl",
+  "R28.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 9, part 2 has 9.\nEncounters: part 1 has 17, part 2 has 10, so 27 in all.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R28-01:** Muawiya speaks to the Companions, not to Uthman, so I did not log him.\n- **R28-02:** I did not log Abd al-Rahman's refusal of Umar's offer, or Ali's remark in R03990. I am unsure of the matter code for Kab al-Ahbar and for Ibn Umar.\n- **R28-05:** Talha's words are only an answer to Uthman's questions, so the matter code is uncertain.\n- **R28-06:** I did not log Ibn Salam, who speaks to the crowd and not to Uthman. The person kind for the three men who entered is a judgement.\n- **R28-07:** It is unclear whether the demand for Marwan was spoken to Uthman. It could also be read as a complaint about Marwan.\n- **R28-08:** I logged Umar's wife as a second encounter under the rule that he takes up a person's conduct himself. Its codes are uncertain.\n- **R28-12:** The codes for Abu al-Darda (kind, matter, response) are uncertain. Umar does not fault him, and the passage shows only agreement and weeping.\n- **R28-17:** The tellings differ: R08434 has Uthman call Sasaa a liar, and R08446 does not. R02466 may be a separate occasion. What Sasaa said is not told, so the matter code is uncertain.\n- **R28-09, R28-11, R28-14, R28-15, R28-18:** I logged no encounter in these."
+}

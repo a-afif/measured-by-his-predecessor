@@ -1,0 +1,22 @@
+R33 mask | context 58585 | output 33039 | cache read 86441 | turns 6 | seconds 233 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote both files. Part 1 has 9 lines and 15 encounters. Part 2 has 9 lines and 15 encounters. I did not run any check.
+
+**Cases the sheet did not foresee, or that I could not place with confidence**
+- **R33-01:** I logged no encounter. The men tell the caliph of the letters, he asks their advice, and no one advises against anything he did.
+- **R33-05:** The passage has no caliph tag, so I logged no encounter. It may be one if the ruler is identified from elsewhere.
+- **R33-10:** I logged no encounter. The man struck is itself tagged as a caliph, and his reply could be read as a pointed remark.
+- **R33-16:** I logged al-Ahnaf, but the caliph had asked how matters stood, so this may be asked-for advice. I coded the response from his praise alone.
+- **R33-07:** Jabala's kind of person is not stated, so I coded him `other`.
+- **R33-06 and R33-12:** The kind of person for the crowds and the two men is judged from their standing against the caliph, not from the text.
+- **R33-13:** I coded Iyad as the person with an alleged fault of an official. It could also be read as an objection to the caliph's measure.
+- **R33-15:** It is not clear that the people's objection reached the caliph. Who bought the fifth of the spoils can be read two ways.
+- **R33-18:** I took Muayqib to be a Companion from common knowledge. He also handled the treasury.
+- **R33-03:** In the Ali encounter, the summary wrongly says "a woman of Banu Bajala's people". The passage says only "a woman of ours". I could not fix it, because the sheet allows one Write per part.
+- **R33-09:** The caution in this event is garbled. Its person, Malik al-Dar, is taken from the chain of narrators.
+--- the check:
+ ~ R33-13, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R33-15, encounter 2: the summary has 46 words (the sheet allows 45)
+ ~ R33-16, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R33-18, encounter 1: the summary has 49 words (the sheet allows 45)
+R33 mask: OK | events 18 | with an encounter 13 | encounters 25 | quotations exact 25, near 0, not found 0 | warnings 4

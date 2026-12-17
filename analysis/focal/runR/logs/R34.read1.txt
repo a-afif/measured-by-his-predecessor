@@ -1,0 +1,33 @@
+R34 read1 | context 58747 | output 31220 | cache read 88120 | turns 6 | seconds 215 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Part 1 has 9 lines and 15 encounters. Part 2 has 9 lines and 17 encounters. That makes 18 lines and 32 encounters in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R34-02:** Marwan's office is not stated, so Talha is the person and Marwan is not logged. The Umar–Yarfa story is told inside Talha's speech to Uthman. I logged it as a separate Umar encounter.
+- **R34-03:** I logged two unnamed men who came in saying "the Book of God is between us". Whether they were from the provinces is not stated. Uthman's remark about the cut hand is coded as no response.
+- **R34-05:**
+  - Walid: the response is removal, but the passage also has Uthman order him flogged. I took the later response in list D and left `fixed_penalty` as "no".
+  - R01247, R05508 and R09327 tell only a removal with no fault named, so I left them out of `rows`.
+  - R05113, Kufans' complaint: I coded Sa'id as "lets pass or pardons" and the Kufans as "explains or persuades". This is uncertain.
+  - R05113 also has Sa'id asking Umar for more land, logged as a separate Umar encounter.
+- **R34-06:** Uthman's question to Ali is coded "rebukes". It could be read as a mere inquiry. R02428 is not a row, because nothing in it reaches Uthman.
+- **R34-08:** The passage says Ziyad was excused in the passive, without naming Umar.
+- **R34-10:** What Sa'd said to Uthman is not told, so the matter is inferred. Ali's account of Uthman's answer is second-hand and coded "declines".
+- **R34-11:** The passage starts mid-verse and the people are unnamed. The two tellings differ, but both are a penalty followed by release.
+- **R34-12:** Abu Dharr's "go to your post" could be a rebuke or a sending away. I coded a rebuke.
+- **R34-13:** Umar's reply to Amr is a threat in words, coded "rebukes".
+- **R34-14:** The speaker is not named, and I took Uthman from the batch. This is uncertain.
+- **R34-15:** I logged no encounter. Uthman speaks to Ali and Ali puts nothing to him in this passage.
+- **R34-16:** Under Umar the passage never says Mu'awiya asked for sea raiding. I inferred the request from Umar not giving leave.
+- **R34-17:**
+  - The Salama telling (R01021, R01022) and the Sariya telling (R01004) differ in the man's name and in Umar's response. I gave them the same `occasion_key`.
+  - It is unclear whether they are one happening.
+  - The messengers are coded "an official" as envoys.
+- **R34-18:** R06278 is a consultation, so I logged only those who asked for division and Abd al-Rahm
+--- the check:
+ ~ R34-01, encounter 1: the summary has 61 words (the sheet allows 45)
+ ~ R34-07, encounter 1: the summary has 52 words (the sheet allows 45)
+ ~ R34-09, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R34-17, encounter 1: the summary has 51 words (the sheet allows 45)
+ ~ R34-18, encounter 2: the summary has 48 words (the sheet allows 45)
+R34 read1: OK | events 18 | with an encounter 17 | encounters 33 | quotations exact 33, near 0, not found 0 | warnings 5

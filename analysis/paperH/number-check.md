@@ -1,0 +1,245 @@
+# Numbers in `paper-H.md` checked against the source files
+
+Source files read: 72. Numbers in the text (citations set aside): 579; found in a source file: 579; not found: 0.
+
+## Numbers not found in any source file (to be read by hand)
+
+
+## Claims checked against an exact string in their source
+
+- ok: firm answers 40% and 38% (`analysis/response-counts.md`)
+- ok: strict 42% and 36% (`analysis/response-counts.md`)
+- ok: Companion/measure 15% and 23% (`analysis/response-counts.md`)
+- ok: Companion/measure strict (`analysis/response-counts.md`)
+- ok: official/fault all firmest (`analysis/response-counts.md`)
+- ok: official/fault all gentlest (`analysis/response-counts.md`)
+- ok: official/fault strict firmest (`analysis/response-counts.md`)
+- ok: official/fault strict gentlest (`analysis/response-counts.md`)
+- ok: complaint brought 16/26 and 11/21 (`analysis/response-counts.md`)
+- ok: unasked 28 and 3 (`analysis/response-counts.md`)
+- ok: faulted 8 of 278 and 82 of 313 (`analysis/response-counts.md`)
+- ok: Uthman firm 34 of 68 (`analysis/response-counts.md`)
+- ok: provinces gentle 24 firm 12 (`analysis/response-counts.md`)
+- ok: cases 281 and 314 (`analysis/response-counts.md`)
+- ok: 899 encounters, 555 events (`analysis/response-counts.md`)
+- ok: shares consult/appoint/grant (`analysis/leading-counts.md`)
+- ok: appointing 12% and 12%; grants 11% and 11% (`analysis/leading-counts.md`)
+- ok: asks 70% and 74% (`analysis/leading-counts.md`)
+- ok: follows 54% and 53% (`analysis/leading-counts.md`)
+- ok: Uthman third adviser 17 (`analysis/leading-counts.md`)
+- ok: 40% of Uthman's consultations on complaint (`analysis/leading-counts.md`)
+- ok: events a year 158.7 and 52.8 (`analysis/leading-counts.md`)
+- ok: events 1666/1152 and 633/340 (`analysis/leading-counts.md`)
+- ok: rulings 21% and 6%; critics 2% and 24% (`analysis/leading-counts.md`)
+- ok: handling of a critic 2% and 24% (`analysis/leading-counts.md`)
+- ok: precedent 10% and 32% (`analysis/leading-counts.md`)
+- ok: 80 comparisons, 35 continuity (`analysis/leading-counts.md`)
+- ok: confronting 26 against 3 (`analysis/leading-counts.md`)
+- ok: like for like 34/99, 41/63 (`analysis/thesis-b-tests/results.md`)
+- ok: like for like no Sayf (`analysis/thesis-b-tests/results.md`)
+- ok: like for like strict (`analysis/thesis-b-tests/results.md`)
+- ok: precedent defence 12 attack 11; strict 5/3 (`analysis/thesis-b-tests/results.md`)
+- ok: Uthman sets his practice beside Umar's 5 (`analysis/thesis-b-tests/results.md`)
+- ok: manner 9 of 80, 7 reports (`analysis/thesis-b-tests/results.md`)
+- ok: 5 make Umar firmer, 2 Uthman (`analysis/thesis-b-tests/results.md`)
+- ok: agreement side 91%, person 89%, matter 93% (`analysis/response-counts.md`)
+- ok: 891 of 899 quotations (`analysis/focal/runR/full-run-report.md`)
+- ok: 632 exchanges, 595 cases (`analysis/focal/runR/full-run-report.md`)
+- ok: authors 87% (0.79) (`evidence/author-sample/agreement.md`)
+- ok: author 1 with reading 78% (0.66) (`evidence/author-sample/agreement.md`)
+- ok: author 2 with reading 88% (0.82) (`evidence/author-sample/agreement.md`)
+- ok: one encounter 90% and 97% (`evidence/author-sample/agreement.md`)
+- ok: one encounter 97% (`evidence/author-sample/agreement.md`)
+- ok: sample reading 43% / 41% (`evidence/author-sample/agreement.md`)
+- ok: author 1 56% / 37% (`evidence/author-sample/agreement.md`)
+- ok: sound occasions 402/104, 173/38 (`evidence/sound/step7-report.md`)
+- ok: 17 occasions on Uthman's side (`evidence/sound/step7-report.md`)
+- ok: 613 pages, 1,485 reports, 515 occasions (`evidence/sound/stage2-report.md`)
+- ok: tier agreement 99% and 96% (`evidence/sound/agreement-stage1.md`)
+- ok: blind check 27 of 27 (`evidence/sound/stage1-report.md`)
+- ok: events 3,188 (`evidence/counts.md`)
+- ok: 632 hits (`analysis/reception/results.md`)
+- ok: 902 reports; 50/53 v 46/50 p 0.71 (`analysis/reception/results.md`)
+- ok: 10 of the 14 rejections (`analysis/reception/results.md`)
+- ok: 582 works, fifteen strings (`method/search-log.md`)
+- ok: pooled interval (`analysis/paperC/stats.md`)
+- ok: without the faulted (`analysis/paperC/stats.md`)
+- ok: without the faulted and the officials (`analysis/paperC/stats.md`)
+- ok: Companion interval (`analysis/paperC/stats.md`)
+- ok: official interval (`analysis/paperC/stats.md`)
+- ok: steps Umar (`analysis/paperC/stats.md`)
+- ok: steps Uthman (`analysis/paperC/stats.md`)
+- ok: cases less fixed penalties, Umar (`analysis/paperC/stats.md`)
+- ok: cases less fixed penalties, Uthman (`analysis/paperC/stats.md`)
+- ok: distinct acts pooled all (`analysis/distinct-acts/results.md`)
+- ok: distinct acts pooled strict (`analysis/distinct-acts/results.md`)
+- ok: distinct acts: 59 and 27 (`analysis/distinct-acts/results.md`)
+- ok: pasture acts: Umar 4, 3 objected; Uthman 2 acts in 11 events (`analysis/distinct-acts/results.md`)
+- ok: objected events 34 and 41 (`analysis/distinct-acts/results.md`)
+- ok: paragraphs words checked whole (`analysis/paperC/figure2-boundary.md`)
+- ok: authors' sample author 2 50% and 48% (`evidence/author-sample/agreement.md`)
+- ok: validation 86 events, 134 paired (`analysis/focal/runR/full-run-report.md`)
+- ok: masking: 158 events (`analysis/focal/maskR/masking-results.md`)
+- ok: sound gentler 46 of 70, 14 of 20 (`evidence/sound/step7-report.md`)
+- ok: 28 and 3 cases with brought_by empty, 3 of Uthman 2 firm (`analysis/response-cell-detail.md`)
+- ok: no complainant named 25 v 2; 7.4, p 0.010; 14.4, p < 0.0001 (`analysis/unasked/results.md`)
+- ok: borderline moved: p 0.070 (`analysis/unasked/results.md`)
+- ok: 10 and 1 reached, 3 and 1 named (`analysis/unasked/results.md`)
+- ok: 6 saw himself (`analysis/unasked/results.md`)
+- ok: 8 brought by the official (`analysis/unasked/results.md`)
+- ok: strict 18 and none (`analysis/unasked/results.md`)
+- ok: complaint row 19/29 v 11/22 (`analysis/unasked/results.md`)
+- ok: Holm 0.15 (`analysis/unasked/results.md`)
+- ok: with Ibn Amir 25 v 3, p 0.030 (`analysis/unasked/recall-check.md`)
+- ok: neither side Umar 14 and 16 (`analysis/paperD/neither-side.md`)
+- ok: neither side Uthman 22 and 46, 14 faulted (`analysis/paperD/neither-side.md`)
+- ok: authors' side agreement 74%, kappa 0.42 (`evidence/author-apart/agreement.md`)
+- ok: authors put 32 and 27, 16 alike (`evidence/author-apart/agreement.md`)
+- ok: author 1: Umar 5+4, Uthman 19+4 (`evidence/author-apart/agreement.md`)
+- ok: author 2: Umar 7+3 (`evidence/author-apart/agreement.md`)
+- ok: author 1: Uthman 19+4 (`evidence/author-apart/agreement.md`)
+- ok: author 2: Uthman 15+2 (`evidence/author-apart/agreement.md`)
+- ok: pooled, author 1 (`evidence/author-apart/agreement.md`)
+- ok: pooled, author 2 (`evidence/author-apart/agreement.md`)
+- ok: pooled, all gentle (`evidence/author-apart/agreement.md`)
+- ok: pooled, all firm (`evidence/author-apart/agreement.md`)
+- ok: official, author 1 (`evidence/author-apart/agreement.md`)
+- ok: official, author 2 (`evidence/author-apart/agreement.md`)
+- ok: narrator corrected: 4.1% (`analysis/paperC/narrator-check-corrected-rule.txt`)
+- ok: narrator corrected: 2.8% (`analysis/paperC/narrator-check-corrected-rule.txt`)
+- ok: narrator corrected: 5.77 to 5.85 (`analysis/paperC/narrator-check-corrected-rule.txt`)
+- ok: narrator corrected: 5.76 (`analysis/paperC/narrator-check-corrected-rule.txt`)
+- ok: narrator corrected: 5.77 as in Figure 2 (`analysis/paperC/narrator-check-corrected-rule.txt`)
+- ok: 85 cases coded on the new sheets (`evidence/author-apart/agreement.md`)
+- ok: masking (`analysis/focal/maskR/masking-results.md`)
+- ok: masking (`analysis/focal/maskR/masking-results.md`)
+- ok: masking (`analysis/focal/maskR/masking-results.md`)
+- ok: masking (`analysis/focal/maskR/masking-results.md`)
+- ok: the official row: 58 and 33 cases (`analysis/unasked/units-results.md`)
+- ok: the row's officials: 35 and 14 (`analysis/unasked/units-results.md`)
+- ok: 23 reports against 2 (`analysis/unasked/units-results.md`)
+- ok: 18 officials against 2 (`analysis/unasked/units-results.md`)
+- ok: seen or asked himself: 13 reports (`analysis/unasked/units-results.md`)
+- ok: cases 25 v 2: 7.4, p 0.010 (`analysis/unasked/units-results.md`)
+- ok: officials 18 v 2: 5.5, p 0.057 (`analysis/unasked/units-results.md`)
+- ok: seen himself 15 v 1 by case: p 0.041 (`analysis/unasked/units-results.md`)
+- ok: seen himself 13 v 1 by report: p 0.070 (`analysis/unasked/units-results.md`)
+- ok: inside the row by case: p 0.002 (`analysis/unasked/units-results.md`)
+- ok: inside the row by official: p 0.024 (`analysis/unasked/units-results.md`)
+- ok: brought cases: 22 of 51 are Uthman's, 14.0 expected (`analysis/unasked/units-results.md`)
+- ok: 18 candidates outside the 555, saved tool (`analysis/unasked/recall-check.md`)
+- ok: all 18 read (`analysis/unasked/recall-check.md`)
+- ok: without the two expulsions: 49% and 67%, p 0.16 (`analysis/distinct-acts/without-expulsions.md`)
+- ok: word search: 1,036 events not read (`analysis/thesis-b-tests/comparison-recall.md`)
+- ok: word search: nine added (`analysis/thesis-b-tests/comparison-recall.md`)
+- ok: word search: four by critics, one by Uthman (`analysis/thesis-b-tests/comparison-recall.md`)
+- ok: first net: 82 and 18 events read (`analysis/unasked/recall-umar-results.md`)
+- ok: first net: 4 cases and 1 (`analysis/unasked/recall-umar-results.md`)
+- ok: first net: 3 borderline and 1 (`analysis/unasked/recall-umar-results.md`)
+- ok: five for each hundred events read (Umar) (`analysis/unasked/recall-umar-results.md`)
+- ok: six for each hundred events read (Uthman) (`analysis/unasked/recall-umar-results.md`)
+- ok: the two rates cannot be told apart (`analysis/unasked/recall-umar-results.md`)
+- ok: wider net: 252 and 40 events (`analysis/unasked/recall-umar-results.md`)
+- ok: wider net read whole: 60, 192, 252 and 40 events (`analysis/unasked/recall-umar-results.md`)
+- ok: wider net read whole: one clear case, Umar's (`analysis/unasked/recall-umar-results.md`)
+- ok: clear and doubtful events: 13 of 252 (5.2%) and 3 of 40 (`analysis/unasked/recall-umar-results.md`)
+- ok: clear and doubtful events: 7.5%, p 0.467 (`analysis/unasked/recall-umar-results.md`)
+- ok: the two records yield such events alike (fixed beforehand) (`analysis/unasked/recall-umar-results.md`)
+- ok: cases, clear only, both nets: 30 v 3, p 0.009 (`analysis/unasked/recall-umar-results.md`)
+- ok: cases, borderline and doubtful on both sides: 44 v 7, p 0.016 (`analysis/unasked/recall-umar-results.md`)
+- ok: cases, least favourable: 30 v 7, p 0.161 (`analysis/unasked/recall-umar-results.md`)
+- ok: officials, clear only, both nets: 21 v 3, p 0.071 (`analysis/unasked/recall-umar-results.md`)
+- ok: officials, borderline and doubtful on both sides: 28 v 6, p 0.134 (`analysis/unasked/recall-umar-results.md`)
+- ok: officials, least favourable: 21 v 6, p 0.354 (`analysis/unasked/recall-umar-results.md`)
+- ok: the caliph himself sees or asks, clear cases, both nets: 19 v 2 (`analysis/unasked/recall-umar-results.md`)
+- ok: the caliph himself sees or asks, least favourable: 19 v 3, p 0.107 (`analysis/unasked/recall-umar-results.md`)
+- ok: found outside the selection: 19 matters and 5 (`analysis/unasked/recall-umar-results.md`)
+- ok: Uthman's share of the events outside the selection: 347 of 1,746, 20% (`analysis/unasked/recall-umar-results.md`)
+- ok: 515 occasions of the sound reports (`evidence/sound/stage2-report.md`)
+- ok: tier agreement in the second stage: 96% (`evidence/sound/agreement-stage2.md`)
+- ok: confronting acts: 26 v 3, and 27 v 3 without the four recodings (`analysis/leading-counts.md`)
+- ok: authors' reading: both sheets filled, 59 of 59 (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: how it came, 95%, 88% and 82% (kappa 0.91, 0.82, 0.72) (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: the class, 71%, 69% and 63% (kappa 0.42, 0.33, 0.31) (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: clear cases 25 v 2 (0.010), 29 v 5 (0.063), both 21 v 2 (0.028) (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: with every doubtful matter 43 v 7 (0.019), 36 v 7 (0.064), both 35 v 6 (0.041) (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: least favourable line within chance on every coding (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: by official, clear cases only (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: by official, with the borderline and the doubtful (`evidence/author-oversight/agreement.md`)
+- ok: authors' reading: by official, least favourable (`evidence/author-oversight/agreement.md`)
+
+## Shares and sums recomputed
+
+- 45% of paragraphs naming Umar in law works: computed 0.4543, shown 0.45: ok
+- 19% of paragraphs naming Uthman in law works: computed 0.1901, shown 0.19: ok
+- lead 5.8 to 1 in law books: computed 5.7720, shown 5.8: ok
+- lead 1.6 to 1 in histories: computed 1.6266, shown 1.6: ok
+- change of the name rule at most 1.3%: computed 0.0131, shown 0.013: ok
+- 3% of Umar's cases: caliph faulted: computed 0.0288, shown 0.03: ok
+- 26% of Uthman's cases: caliph faulted: computed 0.2620, shown 0.26: ok
+- 69% kept by the strict count (Umar): computed 0.6915, shown 0.69: ok
+- 54% kept by the strict count (Uthman): computed 0.5371, shown 0.54: ok
+- 159 events a year (1,666 / 10.5): computed 158.6667, shown 159: ok
+- 53 events a year (633 / 12): computed 52.7500, shown 53: ok
+- distinct acts Umar 51%: computed 0.5085, shown 0.51: ok
+- distinct acts Uthman 67%: computed 0.6667, shown 0.67: ok
+- without the expulsions, Umar 49%: computed 0.4912, shown 0.49: ok
+- author 1 places 9 of Umar's on a side: computed 9.0000, shown 9: ok
+- author 1 places 23 of Uthman's on a side: computed 23.0000, shown 23: ok
+- author 2 places 10 of Umar's on a side: computed 10.0000, shown 10: ok
+- author 2 places 17 of Uthman's on a side: computed 17.0000, shown 17: ok
+- Uthman's share of events 27.5%: computed 0.2753, shown 0.275: ok
+- official row = complaint 19 + unnamed 25 (Umar 44 of 54): computed 0.8148, shown 0.8148148148148148: ok
+- official row = complaint 11 + unnamed 2 (Uthman 13 of 24): computed 0.5417, shown 0.5416666666666666: ok
+- Holm: 0.025 x 6 = 0.15: computed 0.1500, shown 0.15: ok
+- authors coded 145 cases (60 + 85): computed 145.0000, shown 145: ok
+- 27 cases with no complainant named (25 + 2): computed 27.0000, shown 27: ok
+- the caliph sees or asks in 16 (15 + 1): computed 16.0000, shown 16: ok
+- the matter 'reached' him in 11 (10 + 1): computed 11.0000, shown 11: ok
+- 16 + 11 = 27: computed 27.0000, shown 27: ok
+- Umar's 15 = 6 + 8 + 1: computed 15.0000, shown 15: ok
+- 7.4 of 27 cases expected for Uthman: computed 7.4341, shown 7.4: ok
+- 5.5 of 20 officials expected for Uthman: computed 5.5067, shown 5.5: ok
+- brought cases on a side: 51 (29 + 22): computed 51.0000, shown 51: ok
+- 14 of the 51 expected for Uthman: computed 14.0422, shown 14: ok
+- uses for Uthman with the word search: 13 (12 + 1): computed 13.0000, shown 13: ok
+- uses against him with the word search: 15 (11 + 4): computed 15.0000, shown 15: ok
+- strict, for him: 6 (5 + 1): computed 6.0000, shown 6: ok
+- strict, against him: 5 (3 + 2): computed 5.0000, shown 5: ok
+- events not read by the comparison reading: 1,036 (1,157 - 121): computed 1036.0000, shown 1036: ok
+- seven manner reports: 3 + 2 + 1 + 1: computed 7.0000, shown 7: ok
+- cases with the found ones, Uthman: 3 (2 + 1): computed 3.0000, shown 3: ok
+- the caliph sees or asks, with the found cases, Umar: 19 (15 + 4): computed 19.0000, shown 19: ok
+- the caliph sees or asks, with the found cases, Uthman: 2 (1 + 1): computed 2.0000, shown 2: ok
+- five for each hundred events read: 4 of 82: computed 4.8780, shown 5: ok
+- six for each hundred events read: 1 of 18: computed 5.5556, shown 6: ok
+- the rest of Umar's wider net: 192 (252 - 60): computed 192.0000, shown 192: ok
+- 13 of 252 as a share: 5.2%: computed 5.1587, shown 5.2: ok
+- 3 of 40 as a share: 7.5%: computed 7.5000, shown 7.5: ok
+- p 0.467 shown as 0.47: computed 0.4670, shown 0.47: ok
+- p 0.161 shown as 0.16: computed 0.1610, shown 0.16: ok
+- p 0.134 shown as 0.13: computed 0.1340, shown 0.13: ok
+- p 0.354 shown as 0.35: computed 0.3540, shown 0.35: ok
+- p 0.107 shown as 0.11: computed 0.1070, shown 0.11: ok
+- clear cases, both nets, Umar: 30 (25 + 4 + 1): computed 30.0000, shown 30: ok
+- with every borderline and doubtful one, Umar: 44 (30 + 3 + 11): computed 44.0000, shown 44: ok
+- with every borderline and doubtful one, Uthman: 7 (3 + 1 + 3): computed 7.0000, shown 7: ok
+- found outside the selection, Umar: 19 (4 + 3 + 1 + 11): computed 19.0000, shown 19: ok
+- found outside the selection, Uthman: 5 (1 + 1 + 3): computed 5.0000, shown 5: ok
+- Uthman's share of the events outside the selection: 20% (347 of 1,746): computed 19.8740, shown 20: ok
+- the caliph sees or asks, least favourable, Uthman: 3 (1 + 1 + 1): computed 3.0000, shown 3: ok
+- matters on the authors' sheets: 59 (31 + 17 + 11): computed 59.0000, shown 59: ok
+- reports in the census: 9,648 (lines of evidence/evidence-table.csv): computed 9648.0000, shown 9648: ok
+- events: 3,188 (lines of evidence/events.csv): computed 3188.0000, shown 3188: ok
+- terms of the keyword filter: 41 (ADM in method/scripts/make_chunk.py): computed 41.0000, shown 41: ok
+- events with a critical report about Uthman: 215 (analysis/figures/figure-data.json): computed 215.0000, shown 215: ok
+- of them on al-Waqidi, Abu Mikhnaf or no chain alone: 96 (45 + 51): computed 96.0000, shown 96: ok
+- confronting acts on named officials, Umar: 23 (analysis/robustness.json): computed 23.0000, shown 23: ok
+- confronting acts on named officials, Uthman: 2 (analysis/robustness.json): computed 2.0000, shown 2: ok
+- sound acts other than answers, Uthman: 17 (evidence/sound-occasions.csv, tiers 1 and 2): computed 17.0000, shown 17: ok
+- of them with an objection recorded: 2: computed 2.0000, shown 2: ok
+- sound acts other than answers, Umar: 95 (evidence/sound-occasions.csv, tiers 1 and 2): computed 95.0000, shown 95: ok
+- of them with an objection recorded: 10: computed 10.0000, shown 10: ok
+
+0 claim(s) failed.
+

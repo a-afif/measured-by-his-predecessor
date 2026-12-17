@@ -1,0 +1,11 @@
+Caliph: Uthman ibn Affan. Part 6 of 6 of the list. Entries in this part: 2.
+
+[JT036] Zayd ibn Thabit, speaking for the Ansar at the door
+  key: uthman-besieged-offers-of-defence
+  told: While Uthman was in his house, Zayd ibn Thabit told him the Ansar were at the door and would be helpers of God a second time if he wished. Uthman said he had no need of that and told them to hold back.
+  words quoted: «هؤلاء الأنصار بالباب يقولون إن شئت كنا أنصار الله مرتين فقال لا حاجة لي في ذلك كفوا»
+
+[JT324] Abu Zaynab and the other Kufan witnesses against Walid
+  key: kufans-testify-against-walid-for-wine
+  told: When the Kufans testify that Walid drank and show his ring, Uthman drives them off, pushing them in the chest and telling them to stand aside from him.
+  words quoted: «فزجرهما ودفع في صدروهما، وقال: تنحيا عني»

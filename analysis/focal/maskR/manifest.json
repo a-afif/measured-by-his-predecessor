@@ -1,0 +1,119 @@
+{
+ "rule": "method/masking-test-rule.md",
+ "rule_sha256": "ed838a60d46c79d0d92f511070acf59fcb76be992a3c08431e0b3882941c6f5b",
+ "seed": 20261130,
+ "double": [
+  "R05",
+  "R06",
+  "R14",
+  "R22",
+  "R31"
+ ],
+ "drawn": [
+  "R07",
+  "R10",
+  "R26",
+  "R33"
+ ],
+ "batches": [
+  {
+   "batch": "R05",
+   "events": 18,
+   "parts": 2,
+   "read_twice_unmasked": true,
+   "characters": 27236,
+   "caliphs": {
+    "Uthman": 11,
+    "Umar": 7
+   }
+  },
+  {
+   "batch": "R06",
+   "events": 18,
+   "parts": 2,
+   "read_twice_unmasked": true,
+   "characters": 27019,
+   "caliphs": {
+    "Uthman": 11,
+    "Umar": 7
+   }
+  },
+  {
+   "batch": "R07",
+   "events": 18,
+   "parts": 2,
+   "read_twice_unmasked": false,
+   "characters": 32036,
+   "caliphs": {
+    "Uthman": 11,
+    "Umar": 7
+   }
+  },
+  {
+   "batch": "R10",
+   "events": 18,
+   "parts": 2,
+   "read_twice_unmasked": false,
+   "characters": 27661,
+   "caliphs": {
+    "Uthman": 7,
+    "Umar": 11
+   }
+  },
+  {
+   "batch": "R14",
+   "events": 18,
+   "parts": 2,
+   "read_twice_unmasked": true,
+   "characters": 32015,
+   "caliphs": {
+    "Uthman": 6,
+    "Umar": 12
+   }
+  },
+  {
+   "batch": "R22",
+   "events": 15,
+   "parts": 2,
+   "read_twice_unmasked": true,
+   "characters": 42842,
+   "caliphs": {
+    "Uthman": 9,
+    "Umar": 6
+   }
+  },
+  {
+   "batch": "R26",
+   "events": 18,
+   "parts": 2,
+   "read_twice_unmasked": false,
+   "characters": 37929,
+   "caliphs": {
+    "Umar": 11,
+    "Uthman": 7
+   }
+  },
+  {
+   "batch": "R31",
+   "events": 17,
+   "parts": 2,
+   "read_twice_unmasked": true,
+   "characters": 43063,
+   "caliphs": {
+    "Umar": 9,
+    "Uthman": 8
+   }
+  },
+  {
+   "batch": "R33",
+   "events": 18,
+   "parts": 2,
+   "read_twice_unmasked": false,
+   "characters": 28771,
+   "caliphs": {
+    "Uthman": 10,
+    "Umar": 8
+   }
+  }
+ ]
+}

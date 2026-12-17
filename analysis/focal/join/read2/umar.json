@@ -1,0 +1,566 @@
+{
+ "caliph": "umar",
+ "reading": "read2",
+ "groups": [
+  {
+   "person": "Abdullah ibn Umar",
+   "group": [
+    "JU158",
+    "JU269",
+    "JU323",
+    "JU047",
+    "JU092"
+   ],
+   "why": "Objects that Usama's stipend is larger than his own"
+  },
+  {
+   "person": "Abdullah ibn Mas'ud",
+   "group": [
+    "JU066",
+    "JU099"
+   ],
+   "why": "Complained of for flogging man and woman forty; Umar approves"
+  },
+  {
+   "person": "a bedouin (man of the desert people)",
+   "group": [
+    "JU348",
+    "JU120",
+    "JU347"
+   ],
+   "why": "Objects to Umar closing off tribal land as protected pasture"
+  },
+  {
+   "person": "the freed slave woman of Hatib's household",
+   "group": [
+    "JU163",
+    "JU194"
+   ],
+   "why": "Pregnant by fornication; Umar follows Uthman's view and flogs without stoning"
+  },
+  {
+   "person": "Abd al-Rahman ibn Awf and the men of opinion",
+   "group": [
+    "JU036",
+    "JU239"
+   ],
+   "why": "Advise Umar to stay and send another man against Persia"
+  },
+  {
+   "person": "Bajila, with Jarir as spokesman",
+   "group": [
+    "JU373",
+    "JU021"
+   ],
+   "why": "Ask to be relieved of Arfaja as their commander"
+  },
+  {
+   "person": "Abu Bakra",
+   "group": [
+    "JU263",
+    "JU273"
+   ],
+   "why": "After flogging repeats that al-Mughira is an adulterer"
+  },
+  {
+   "person": "Abu Bakra, Shibl and Nafi, the accusers of al-Mughira",
+   "group": [
+    "JU233",
+    "JU262",
+    "JU272",
+    "JU288"
+   ],
+   "why": "Flogged when Ziyad's testimony fell short"
+  },
+  {
+   "person": "Ali ibn Abi Talib",
+   "group": [
+    "JU234",
+    "JU264",
+    "JU274"
+   ],
+   "why": "Says flogging Abu Bakra again means stoning al-Mughira"
+  },
+  {
+   "person": "al-Mughira ibn Shu'ba",
+   "group": [
+    "JU261",
+    "JU271",
+    "JU287",
+    "JU232"
+   ],
+   "why": "Accused of adultery at Basra; hearing of the witnesses"
+  },
+  {
+   "person": "Banu Adi",
+   "group": [
+    "JU156",
+    "JU266",
+    "JU049",
+    "JU320"
+   ],
+   "why": "Ask a higher place in the register; Umar refuses"
+  },
+  {
+   "person": "Hafsa",
+   "group": [
+    "JU325",
+    "JU078"
+   ],
+   "why": "Asks share of incoming wealth for Umar's kin"
+  },
+  {
+   "person": "al-Hurr ibn Qays",
+   "group": [
+    "JU223",
+    "JU039"
+   ],
+   "why": "Recites verse of pardon to angry Umar"
+  },
+  {
+   "person": "Abu Hurayra",
+   "group": [
+    "JU169",
+    "JU109"
+   ],
+   "why": "Questioned over Bahrain wealth; Umar takes twelve thousand"
+  },
+  {
+   "person": "Ammar ibn Yasir",
+   "group": [
+    "JU207",
+    "JU105",
+    "JU005",
+    "JU018",
+    "JU071",
+    "JU375"
+   ],
+   "why": "Kufans complain he is weak; Umar removes him"
+  },
+  {
+   "person": "Ammar ibn Yasir",
+   "group": [
+    "JU075",
+    "JU185"
+   ],
+   "why": "Tells Jarir he lies; Umar calls Ammar the bigger liar"
+  },
+  {
+   "person": "a man who had become Muslim",
+   "group": [
+    "JU152",
+    "JU056"
+   ],
+   "why": "Asks to lift kharaj; refused, land taken by force"
+  },
+  {
+   "person": "another man speaking of a treaty land",
+   "group": [
+    "JU057",
+    "JU153"
+   ],
+   "why": "Says treaty land can bear more kharaj; Umar refuses"
+  },
+  {
+   "person": "Kab al-Ahbar",
+   "group": [
+    "JU296",
+    "JU142"
+   ],
+   "why": "Tells Umar to make his will, dying in three days"
+  },
+  {
+   "person": "al-Ala ibn al-Hadrami",
+   "group": [
+    "JU260",
+    "JU277"
+   ],
+   "why": "Dismissed for sending army by sea to Fars"
+  },
+  {
+   "person": "Abu Lulu, slave of al-Mughira",
+   "group": [
+    "JU140",
+    "JU295"
+   ],
+   "why": "Complains of his master's heavy levy"
+  },
+  {
+   "person": "al-Mughira ibn Shu'ba",
+   "group": [
+    "JU208",
+    "JU008",
+    "JU073"
+   ],
+   "why": "Asks for Kufa; called sinner, then appointed"
+  },
+  {
+   "person": "Muhammad ibn Abdullah ibn Jahsh",
+   "group": [
+    "JU268",
+    "JU157",
+    "JU322",
+    "JU048",
+    "JU093"
+   ],
+   "why": "Objects to Umar ibn Abi Salama's higher stipend"
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JU101",
+    "JU181"
+   ],
+   "why": "Asks Umar's leave to go to Egypt"
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JU102",
+    "JU183"
+   ],
+   "why": "Umar's letter rebuking him for going to Egypt"
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JU064",
+    "JU302"
+   ],
+   "why": "Umar's night visit finds him sitting on silk"
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "JU363",
+    "JU112"
+   ],
+   "why": "Man of Tujib complains Amr called him hypocrite"
+  },
+  {
+   "person": "Abu Musa al-Ash'ari",
+   "group": [
+    "JU200",
+    "JU227"
+   ],
+   "why": "Dabba's charges against Abu Musa heard by Umar"
+  },
+  {
+   "person": "Dabba ibn Mihsan",
+   "group": [
+    "JU201",
+    "JU228"
+   ],
+   "why": "Reported by Abu Musa; summoned and questioned by Umar"
+  },
+  {
+   "person": "the messenger of Sariya ibn Zunaym",
+   "group": [
+    "JU367",
+    "JU368"
+   ],
+   "why": "Brings jewel casket; Umar sends him back, gives camel"
+  },
+  {
+   "person": "Mu'awiya ibn Abi Sufyan",
+   "group": [
+    "JU032",
+    "JU068",
+    "JU022",
+    "JU028"
+   ],
+   "why": "Asks leave for sea raid; Umar refuses"
+  },
+  {
+   "person": "people who urged the wounded Umar to name a successor",
+   "group": [
+    "JU090",
+    "JU305"
+   ],
+   "why": "Umar: whichever he does, one better did it"
+  },
+  {
+   "person": "a man who urged naming Abdullah ibn Umar",
+   "group": [
+    "JU315",
+    "JU326"
+   ],
+   "why": "Suggests Abdullah as successor; Umar refuses, divorce reason"
+  },
+  {
+   "person": "those who urged Abdullah ibn Umar as successor",
+   "group": [
+    "JU316",
+    "JU292"
+   ],
+   "why": "Enough for family of al-Khattab; refuses his son"
+  },
+  {
+   "person": "people speaking of Abu Bakr's equal division",
+   "group": [
+    "JU159",
+    "JU050",
+    "JU267",
+    "JU321"
+   ],
+   "why": "Umar won't equal those who fought Prophet with his fighters"
+  },
+  {
+   "person": "the jizya-paying people of Syria",
+   "group": [
+    "JU174",
+    "JU131",
+    "JU212"
+   ],
+   "why": "Complain of feeding Muslims chickens and sheep"
+  },
+  {
+   "person": "Ziyad ibn Hudayr",
+   "group": [
+    "JU080",
+    "JU318"
+   ],
+   "why": "Old Taghlibi complains of tithing more than once yearly"
+  },
+  {
+   "person": "an unnamed governor who flogged a man",
+   "group": [
+    "JU231",
+    "JU009"
+   ],
+   "why": "Hajj complaint of hundred lashes; ransomed for two hundred dinars"
+  },
+  {
+   "person": "a man who told Umar to fear God",
+   "group": [
+    "JU113",
+    "JU327"
+   ],
+   "why": "Umar tells objectors to leave him; no good otherwise"
+  },
+  {
+   "person": "Qudama ibn Maz'un",
+   "group": [
+    "JU331",
+    "JU265",
+    "JU108"
+   ],
+   "why": "Removed from Bahrain and flogged for drinking wine"
+  },
+  {
+   "person": "Sa'id ibn Amir ibn Hudhaym",
+   "group": [
+    "JU312",
+    "JU346"
+   ],
+   "why": "Whipped and asked why slow with land tax"
+  },
+  {
+   "person": "Sa'd ibn Abi Waqqas",
+   "group": [
+    "JU042",
+    "JU072",
+    "JU004",
+    "JU204",
+    "JU196"
+   ],
+   "why": "Kufans complain of his prayer; Umar removes him"
+  },
+  {
+   "person": "the Muslims at al-Mada'in, with Sa'd writing for them",
+   "group": [
+    "JU055",
+    "JU054"
+   ],
+   "why": "Complain of unwholesome site; told to seek new place"
+  },
+  {
+   "person": "Sharhabil ibn Hasana",
+   "group": [
+    "JU311",
+    "JU341"
+   ],
+   "why": "Asks why removed; Umar says he found stronger man"
+  },
+  {
+   "person": "Utba ibn Ghazwan",
+   "group": [
+    "JU259",
+    "JU279",
+    "JU136"
+   ],
+   "why": "Asks to be excused from Basra; Umar refuses"
+  },
+  {
+   "person": "Yazid ibn Abi Sufyan",
+   "group": [
+    "JU063",
+    "JU301"
+   ],
+   "why": "Umar's night visit finds him on silk from fay"
+  },
+  {
+   "person": "al-Zubayr ibn al-Awwam",
+   "group": [
+    "JU307",
+    "JU240"
+   ],
+   "why": "Struck Umar's doorkeeper Aslam at the door"
+  },
+  {
+   "person": "Uthman and men of Banu Umayya",
+   "group": [
+    "JU211",
+    "JU067"
+   ],
+   "why": "Ask Umar to let al-Hakam return; refused"
+  },
+  {
+   "person": "Uyayna ibn Hisn",
+   "group": [
+    "JU040",
+    "JU224"
+   ],
+   "why": "Malik complains of his boasting; Umar strikes him"
+  },
+  {
+   "person": "the first holders of the Prophet's land grant",
+   "group": [
+    "JU358",
+    "JU187",
+    "JU186"
+   ],
+   "why": "Dispute with those who revived idle granted land"
+  },
+  {
+   "person": "Ali and al-Abbas",
+   "group": [
+    "JU111",
+    "JU003"
+   ],
+   "why": "Al-Abbas asks Umar to judge between him and Ali"
+  }
+ ],
+ "maybe": [
+  {
+   "maybe": [
+    "JU143",
+    "JU306",
+    "JU293"
+   ],
+   "why": "Ibn Umar urges successor; answers differ, occasion uncertain"
+  },
+  {
+   "maybe": [
+    "JU202",
+    "JU120"
+   ],
+   "why": "Men of Banu Thalaba versus a single bedouin; persons unclear"
+  },
+  {
+   "maybe": [
+    "JU213",
+    "JU188"
+   ],
+   "why": "Abu Bakra alone versus group of officials sharing wealth"
+  },
+  {
+   "maybe": [
+    "JU030",
+    "JU252"
+   ],
+   "why": "Ubada ibn al-Nu'man and al-Nu'man may not be one man"
+  },
+  {
+   "maybe": [
+    "JU038",
+    "JU222"
+   ],
+   "why": "Speaker's name lost; probably Uyayna but not stated"
+  },
+  {
+   "maybe": [
+    "JU334",
+    "JU336"
+   ],
+   "why": "Same Qudama hearing but different matters for Abu Hurayra"
+  },
+  {
+   "maybe": [
+    "JU179",
+    "JU180"
+   ],
+   "why": "Imprisonment and later plea from pit may be separate steps"
+  },
+  {
+   "maybe": [
+    "JU012",
+    "JU013"
+   ],
+   "why": "Khalid's wealth taken, but sums and setting differ"
+  },
+  {
+   "maybe": [
+    "JU010",
+    "JU024"
+   ],
+   "why": "Amr objects to retaliation; Hajj versus Syria occasion"
+  },
+  {
+   "maybe": [
+    "JU029",
+    "JU300"
+   ],
+   "why": "Najran convert versus non-Arab convert; persons may differ"
+  },
+  {
+   "maybe": [
+    "JU238",
+    "JU314"
+   ],
+   "why": "Unnamed speaker may be Sa'id ibn Zayd; not stated"
+  },
+  {
+   "maybe": [
+    "JU146",
+    "JU317"
+   ],
+   "why": "People urge successor; answers differ, may be separate occasions"
+  },
+  {
+   "maybe": [
+    "JU308",
+    "JU080"
+   ],
+   "why": "Unnamed official may be Ziyad ibn Hudayr; not stated"
+  },
+  {
+   "maybe": [
+    "JU352",
+    "JU037"
+   ],
+   "why": "Malik al-Dar versus narrator's grandfather; persons may differ"
+  },
+  {
+   "maybe": [
+    "JU257",
+    "JU278"
+   ],
+   "why": "Leave to come versus leave for pilgrimage; unclear if one"
+  },
+  {
+   "maybe": [
+    "JU114",
+    "JU197"
+   ],
+   "why": "Iyad of Syria and Ayad of Egypt; different posts and charges"
+  },
+  {
+   "maybe": [
+    "JU289",
+    "JU288"
+   ],
+   "why": "Shibl's objection versus the three accusers flogged; persons differ"
+  }
+ ]
+}

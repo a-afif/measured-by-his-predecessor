@@ -1,0 +1,1492 @@
+{
+ "matters": 59,
+ "key_lines_checked": 32,
+ "sheets": [
+  "f0dffa139053502a086d3b041569ab124c67e0d3bdf7aa4d28dc79a36a2efb22",
+  "c91bbda354dc6375ea76f93759d578530101739f92b8d39eeff1f8d61308fc32"
+ ],
+ "key": "000b8adeb5397f6aafcceba64a6907444a9d182f7e14a0853057fc15fcd8f770",
+ "filled": {
+  "Author 1": {
+   "filled": 59,
+   "not_filled": [],
+   "problems": []
+  },
+  "Author 2": {
+   "filled": 59,
+   "not_filled": [],
+   "problems": []
+  }
+ },
+ "agreement": {
+  "Class (yes / doubtful / no)": [
+   {
+    "pairs": 59,
+    "alike": 0.712,
+    "kappa": 0.417
+   },
+   {
+    "pairs": 59,
+    "alike": 0.695,
+    "kappa": 0.327
+   },
+   {
+    "pairs": 59,
+    "alike": 0.627,
+    "kappa": 0.307
+   }
+  ],
+  "How it came (four answers)": [
+   {
+    "pairs": 57,
+    "alike": 0.947,
+    "kappa": 0.914
+   },
+   {
+    "pairs": 52,
+    "alike": 0.885,
+    "kappa": 0.818
+   },
+   {
+    "pairs": 51,
+    "alike": 0.824,
+    "kappa": 0.718
+   }
+  ],
+  "A teller named or not": [
+   {
+    "pairs": 57,
+    "alike": 0.982,
+    "kappa": 0.923
+   },
+   {
+    "pairs": 52,
+    "alike": 0.904,
+    "kappa": 0.613
+   },
+   {
+    "pairs": 51,
+    "alike": 0.882,
+    "kappa": 0.51
+   }
+  ],
+  "The caliph himself or not": [
+   {
+    "pairs": 57,
+    "alike": 0.947,
+    "kappa": 0.895
+   },
+   {
+    "pairs": 52,
+    "alike": 0.923,
+    "kappa": 0.846
+   },
+   {
+    "pairs": 51,
+    "alike": 0.863,
+    "kappa": 0.725
+   }
+  ],
+  "Response (list D)": [
+   {
+    "pairs": 57,
+    "alike": 0.807,
+    "kappa": 0.748
+   },
+   {
+    "pairs": 52,
+    "alike": 0.769,
+    "kappa": 0.68
+   },
+   {
+    "pairs": 51,
+    "alike": 0.784,
+    "kappa": 0.704
+   }
+  ],
+  "Side of the response": [
+   {
+    "pairs": 57,
+    "alike": 0.877,
+    "kappa": 0.62
+   },
+   {
+    "pairs": 52,
+    "alike": 0.885,
+    "kappa": 0.453
+   },
+   {
+    "pairs": 51,
+    "alike": 0.902,
+    "kappa": 0.506
+   }
+  ]
+ },
+ "placing": {
+  "Author 1": {
+   "clear -> clear": [
+    22,
+    2
+   ],
+   "clear -> clear, teller named": [
+    0,
+    0
+   ],
+   "clear -> doubtful": [
+    8,
+    1
+   ],
+   "clear -> doubtful, teller named": [
+    0,
+    0
+   ],
+   "clear -> not a case": [
+    0,
+    0
+   ],
+   "clear -> not filled": [
+    0,
+    0
+   ],
+   "clear, teller named -> clear": [
+    0,
+    0
+   ],
+   "clear, teller named -> clear, teller named": [
+    4,
+    1
+   ],
+   "clear, teller named -> doubtful": [
+    0,
+    1
+   ],
+   "clear, teller named -> doubtful, teller named": [
+    2,
+    0
+   ],
+   "clear, teller named -> not a case": [
+    0,
+    0
+   ],
+   "clear, teller named -> not filled": [
+    0,
+    0
+   ],
+   "doubtful -> clear": [
+    3,
+    0
+   ],
+   "doubtful -> clear, teller named": [
+    0,
+    0
+   ],
+   "doubtful -> doubtful": [
+    10,
+    3
+   ],
+   "doubtful -> doubtful, teller named": [
+    0,
+    0
+   ],
+   "doubtful -> not a case": [
+    1,
+    1
+   ],
+   "doubtful -> not filled": [
+    0,
+    0
+   ]
+  },
+  "Author 2": {
+   "clear -> clear": [
+    24,
+    3
+   ],
+   "clear -> clear, teller named": [
+    3,
+    0
+   ],
+   "clear -> doubtful": [
+    3,
+    0
+   ],
+   "clear -> doubtful, teller named": [
+    0,
+    0
+   ],
+   "clear -> not a case": [
+    0,
+    0
+   ],
+   "clear -> not filled": [
+    0,
+    0
+   ],
+   "clear, teller named -> clear": [
+    1,
+    0
+   ],
+   "clear, teller named -> clear, teller named": [
+    2,
+    2
+   ],
+   "clear, teller named -> doubtful": [
+    0,
+    0
+   ],
+   "clear, teller named -> doubtful, teller named": [
+    1,
+    0
+   ],
+   "clear, teller named -> not a case": [
+    2,
+    0
+   ],
+   "clear, teller named -> not filled": [
+    0,
+    0
+   ],
+   "doubtful -> clear": [
+    4,
+    2
+   ],
+   "doubtful -> clear, teller named": [
+    1,
+    0
+   ],
+   "doubtful -> doubtful": [
+    4,
+    2
+   ],
+   "doubtful -> doubtful, teller named": [
+    0,
+    0
+   ],
+   "doubtful -> not a case": [
+    5,
+    0
+   ],
+   "doubtful -> not filled": [
+    0,
+    0
+   ]
+  }
+ },
+ "lines": {
+  "No complainant named": {
+   "The readings": {
+    "cases, clear cases only": {
+     "umar": 30,
+     "uthman": 3,
+     "p": 0.009429149056227444
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 44,
+     "uthman": 7,
+     "p": 0.015582354015594229
+    },
+    "cases, least favourable": {
+     "umar": 30,
+     "uthman": 7,
+     "p": 0.1612780464011367
+    },
+    "reports, clear cases only": {
+     "umar": 28,
+     "uthman": 3,
+     "p": 0.015067863751924256
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 42,
+     "uthman": 7,
+     "p": 0.02256573198264701
+    },
+    "reports, least favourable": {
+     "umar": 28,
+     "uthman": 7,
+     "p": 0.21245163337532716
+    },
+    "stories, clear cases only": {
+     "umar": 27,
+     "uthman": 3,
+     "p": 0.0189731932807692
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 40,
+     "uthman": 7,
+     "p": 0.032332334628097155
+    },
+    "stories, least favourable": {
+     "umar": 27,
+     "uthman": 7,
+     "p": 0.24219169630943876
+    },
+    "officials, clear cases only": {
+     "umar": 21,
+     "uthman": 3,
+     "p": 0.07080141768116073
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 28,
+     "uthman": 6,
+     "p": 0.13417841876516928
+    },
+    "officials, least favourable": {
+     "umar": 21,
+     "uthman": 6,
+     "p": 0.35448224310164894
+    }
+   },
+   "Author 1": {
+    "cases, clear cases only": {
+     "umar": 25,
+     "uthman": 2,
+     "p": 0.010365156009322137
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 43,
+     "uthman": 7,
+     "p": 0.018775837574587277
+    },
+    "cases, least favourable": {
+     "umar": 25,
+     "uthman": 7,
+     "p": 0.3102156751734334
+    },
+    "reports, clear cases only": {
+     "umar": 23,
+     "uthman": 2,
+     "p": 0.017149296106686147
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 41,
+     "uthman": 7,
+     "p": 0.0270484796644148
+    },
+    "reports, least favourable": {
+     "umar": 23,
+     "uthman": 7,
+     "p": 0.3892275023918075
+    },
+    "stories, clear cases only": {
+     "umar": 21,
+     "uthman": 2,
+     "p": 0.028077672190849202
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 39,
+     "uthman": 7,
+     "p": 0.038537837711801644
+    },
+    "stories, least favourable": {
+     "umar": 21,
+     "uthman": 7,
+     "p": 0.4776047219682501
+    },
+    "officials, clear cases only": {
+     "umar": 19,
+     "uthman": 2,
+     "p": 0.04541480590326613
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 28,
+     "uthman": 6,
+     "p": 0.13417841876516928
+    },
+    "officials, least favourable": {
+     "umar": 19,
+     "uthman": 6,
+     "p": 0.4452892290531536
+    }
+   },
+   "Author 2": {
+    "cases, clear cases only": {
+     "umar": 29,
+     "uthman": 5,
+     "p": 0.06310807106029058
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 36,
+     "uthman": 7,
+     "p": 0.06407565103393575
+    },
+    "cases, least favourable": {
+     "umar": 29,
+     "uthman": 7,
+     "p": 0.18551223317511512
+    },
+    "reports, clear cases only": {
+     "umar": 27,
+     "uthman": 5,
+     "p": 0.09033472428386002
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 34,
+     "uthman": 7,
+     "p": 0.08846073302759319
+    },
+    "reports, least favourable": {
+     "umar": 27,
+     "uthman": 7,
+     "p": 0.24219169630943876
+    },
+    "stories, clear cases only": {
+     "umar": 25,
+     "uthman": 5,
+     "p": 0.12722170107331376
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 32,
+     "uthman": 7,
+     "p": 0.12037881717674145
+    },
+    "stories, least favourable": {
+     "umar": 25,
+     "uthman": 7,
+     "p": 0.3102156751734334
+    },
+    "officials, clear cases only": {
+     "umar": 21,
+     "uthman": 4,
+     "p": 0.14138201157946573
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 26,
+     "uthman": 6,
+     "p": 0.1815243277431134
+    },
+    "officials, least favourable": {
+     "umar": 21,
+     "uthman": 6,
+     "p": 0.35448224310164894
+    }
+   },
+   "Both": {
+    "cases, clear cases only": {
+     "umar": 21,
+     "uthman": 2,
+     "p": 0.028077672190849202
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 35,
+     "uthman": 6,
+     "p": 0.041089811545431544
+    },
+    "cases, least favourable": {
+     "umar": 21,
+     "uthman": 6,
+     "p": 0.35448224310164894
+    },
+    "reports, clear cases only": {
+     "umar": 19,
+     "uthman": 2,
+     "p": 0.04541480590326613
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 33,
+     "uthman": 6,
+     "p": 0.058664093304362425
+    },
+    "reports, least favourable": {
+     "umar": 19,
+     "uthman": 6,
+     "p": 0.4452892290531536
+    },
+    "stories, clear cases only": {
+     "umar": 17,
+     "uthman": 2,
+     "p": 0.07241852105832218
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 31,
+     "uthman": 6,
+     "p": 0.08261328910142224
+    },
+    "stories, least favourable": {
+     "umar": 17,
+     "uthman": 6,
+     "p": 0.5450800319076701
+    },
+    "officials, clear cases only": {
+     "umar": 16,
+     "uthman": 2,
+     "p": 0.09088831540939138
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 25,
+     "uthman": 5,
+     "p": 0.12722170107331376
+    },
+    "officials, least favourable": {
+     "umar": 16,
+     "uthman": 5,
+     "p": 0.46011192860801065
+    }
+   },
+   "Either": {
+    "cases, clear cases only": {
+     "umar": 33,
+     "uthman": 5,
+     "p": 0.02951040473144209
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 44,
+     "uthman": 8,
+     "p": 0.030335372940855403
+    },
+    "cases, least favourable": {
+     "umar": 33,
+     "uthman": 8,
+     "p": 0.1649551036862879
+    },
+    "reports, clear cases only": {
+     "umar": 31,
+     "uthman": 5,
+     "p": 0.04344380873639641
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 42,
+     "uthman": 8,
+     "p": 0.04246267762496062
+    },
+    "reports, least favourable": {
+     "umar": 31,
+     "uthman": 8,
+     "p": 0.2141733434941867
+    },
+    "stories, clear cases only": {
+     "umar": 29,
+     "uthman": 5,
+     "p": 0.06310807106029058
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 40,
+     "uthman": 8,
+     "p": 0.05875160944650891
+    },
+    "stories, least favourable": {
+     "umar": 29,
+     "uthman": 8,
+     "p": 0.27336116023078694
+    },
+    "officials, clear cases only": {
+     "umar": 22,
+     "uthman": 4,
+     "p": 0.11824694460540505
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 28,
+     "uthman": 7,
+     "p": 0.21245163337532716
+    },
+    "officials, least favourable": {
+     "umar": 22,
+     "uthman": 7,
+     "p": 0.432404473093343
+    }
+   }
+  },
+  "Seen or asked by the caliph himself": {
+   "The readings": {
+    "cases, clear cases only": {
+     "umar": 19,
+     "uthman": 2,
+     "p": 0.04541480590326613
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 28,
+     "uthman": 3,
+     "p": 0.015067863751924256
+    },
+    "cases, least favourable": {
+     "umar": 19,
+     "uthman": 3,
+     "p": 0.10651327765691153
+    },
+    "reports, clear cases only": {
+     "umar": 17,
+     "uthman": 2,
+     "p": 0.07241852105832218
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 26,
+     "uthman": 3,
+     "p": 0.023823443777847873
+    },
+    "reports, least favourable": {
+     "umar": 17,
+     "uthman": 3,
+     "p": 0.1571862273637803
+    },
+    "stories, clear cases only": {
+     "umar": 16,
+     "uthman": 2,
+     "p": 0.09088831540939138
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 25,
+     "uthman": 3,
+     "p": 0.02982416558130816
+    },
+    "stories, least favourable": {
+     "umar": 16,
+     "uthman": 3,
+     "p": 0.1893938852817605
+    },
+    "officials, clear cases only": {
+     "umar": 12,
+     "uthman": 2,
+     "p": 0.21427277900423697
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 18,
+     "uthman": 3,
+     "p": 0.12972776302309252
+    },
+    "officials, least favourable": {
+     "umar": 12,
+     "uthman": 3,
+     "p": 0.37361391516190845
+    }
+   },
+   "Author 1": {
+    "cases, clear cases only": {
+     "umar": 15,
+     "uthman": 1,
+     "p": 0.0409413858424699
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 25,
+     "uthman": 4,
+     "p": 0.067328676852935
+    },
+    "cases, least favourable": {
+     "umar": 15,
+     "uthman": 4,
+     "p": 0.3671739706441529
+    },
+    "reports, clear cases only": {
+     "umar": 13,
+     "uthman": 1,
+     "p": 0.0695945515056245
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 23,
+     "uthman": 4,
+     "p": 0.0984336154692507
+    },
+    "reports, least favourable": {
+     "umar": 13,
+     "uthman": 4,
+     "p": 0.47773721856754736
+    },
+    "stories, clear cases only": {
+     "umar": 12,
+     "uthman": 1,
+     "p": 0.09026286971971198
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 22,
+     "uthman": 4,
+     "p": 0.11824694460540505
+    },
+    "stories, least favourable": {
+     "umar": 12,
+     "uthman": 4,
+     "p": 0.5381358907836017
+    },
+    "officials, clear cases only": {
+     "umar": 11,
+     "uthman": 1,
+     "p": 0.11659021125125904
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 17,
+     "uthman": 4,
+     "p": 0.27388470081170324
+    },
+    "officials, least favourable": {
+     "umar": 11,
+     "uthman": 4,
+     "p": 0.6006463413049293
+    }
+   },
+   "Author 2": {
+    "cases, clear cases only": {
+     "umar": 19,
+     "uthman": 2,
+     "p": 0.04541480590326613
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 23,
+     "uthman": 3,
+     "p": 0.04628668602085718
+    },
+    "cases, least favourable": {
+     "umar": 19,
+     "uthman": 3,
+     "p": 0.10651327765691153
+    },
+    "reports, clear cases only": {
+     "umar": 17,
+     "uthman": 2,
+     "p": 0.07241852105832218
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 21,
+     "uthman": 3,
+     "p": 0.07080141768116073
+    },
+    "reports, least favourable": {
+     "umar": 17,
+     "uthman": 3,
+     "p": 0.1571862273637803
+    },
+    "stories, clear cases only": {
+     "umar": 16,
+     "uthman": 2,
+     "p": 0.09088831540939138
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 20,
+     "uthman": 3,
+     "p": 0.08703438940707142
+    },
+    "stories, least favourable": {
+     "umar": 16,
+     "uthman": 3,
+     "p": 0.1893938852817605
+    },
+    "officials, clear cases only": {
+     "umar": 14,
+     "uthman": 2,
+     "p": 0.1411292422748518
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 16,
+     "uthman": 3,
+     "p": 0.1893938852817605
+    },
+    "officials, least favourable": {
+     "umar": 14,
+     "uthman": 3,
+     "p": 0.26986126833020463
+    }
+   },
+   "Both": {
+    "cases, clear cases only": {
+     "umar": 13,
+     "uthman": 1,
+     "p": 0.0695945515056245
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 20,
+     "uthman": 3,
+     "p": 0.08703438940707142
+    },
+    "cases, least favourable": {
+     "umar": 13,
+     "uthman": 3,
+     "p": 0.31877325662134404
+    },
+    "reports, clear cases only": {
+     "umar": 11,
+     "uthman": 1,
+     "p": 0.11659021125125904
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 18,
+     "uthman": 3,
+     "p": 0.12972776302309252
+    },
+    "reports, least favourable": {
+     "umar": 11,
+     "uthman": 3,
+     "p": 0.43415589546671407
+    },
+    "stories, clear cases only": {
+     "umar": 10,
+     "uthman": 1,
+     "p": 0.14989313942209204
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 17,
+     "uthman": 3,
+     "p": 0.1571862273637803
+    },
+    "stories, least favourable": {
+     "umar": 10,
+     "uthman": 3,
+     "p": 0.49979841561455446
+    },
+    "officials, clear cases only": {
+     "umar": 11,
+     "uthman": 1,
+     "p": 0.11659021125125904
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 15,
+     "uthman": 3,
+     "p": 0.22682127167384308
+    },
+    "officials, least favourable": {
+     "umar": 11,
+     "uthman": 3,
+     "p": 0.43415589546671407
+    }
+   },
+   "Either": {
+    "cases, clear cases only": {
+     "umar": 21,
+     "uthman": 2,
+     "p": 0.028077672190849202
+    },
+    "cases, with the borderline and the doubtful": {
+     "umar": 28,
+     "uthman": 4,
+     "p": 0.03700073117762302
+    },
+    "cases, least favourable": {
+     "umar": 21,
+     "uthman": 4,
+     "p": 0.14138201157946573
+    },
+    "reports, clear cases only": {
+     "umar": 19,
+     "uthman": 2,
+     "p": 0.04541480590326613
+    },
+    "reports, with the borderline and the doubtful": {
+     "umar": 26,
+     "uthman": 4,
+     "p": 0.05535007200885925
+    },
+    "reports, least favourable": {
+     "umar": 19,
+     "uthman": 4,
+     "p": 0.19903799684365203
+    },
+    "stories, clear cases only": {
+     "umar": 18,
+     "uthman": 2,
+     "p": 0.05745951406324133
+    },
+    "stories, with the borderline and the doubtful": {
+     "umar": 25,
+     "uthman": 4,
+     "p": 0.067328676852935
+    },
+    "stories, least favourable": {
+     "umar": 18,
+     "uthman": 4,
+     "p": 0.234192947170907
+    },
+    "officials, clear cases only": {
+     "umar": 14,
+     "uthman": 2,
+     "p": 0.1411292422748518
+    },
+    "officials, with the borderline and the doubtful": {
+     "umar": 18,
+     "uthman": 4,
+     "p": 0.234192947170907
+    },
+    "officials, least favourable": {
+     "umar": 14,
+     "uthman": 4,
+     "p": 0.42050125662746995
+    }
+   }
+  }
+ },
+ "differences": [
+  {
+   "case": "V01",
+   "id": "DUW5",
+   "caliph": "Umar",
+   "official": "Abu Ubaydah ibn al-Jarrah and the army of Syria",
+   "readings": "doubtful; himself; rebukes",
+   "author_1": "yes; himself; rebukes",
+   "author_2": "yes; himself; rebukes",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "Abu Ubaydah's own letter reports the withdrawal from Hims to Damascus; Umar writes that he disliked their return. Mild: words of disapproval only, addressed to the commander and army together (plural). Close to doubtful.",
+   "note_2": ""
+  },
+  {
+   "case": "V03",
+   "id": "DUW2",
+   "caliph": "Umar",
+   "official": "Amr ibn al-As",
+   "readings": "doubtful; himself; explains or persuades",
+   "author_1": "doubtful; himself; explains or persuades",
+   "author_2": "no",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Two matters in Amr's own letters: (1) asks leave to raid the rest of Ifriqiya; Umar refuses with a reason (no fault). (2) Muslims laid out al-Jiza across the Nile; Umar undoes it with a reason ('do not put water between me and you'). Coded (2): an act undone with no word of fault.",
+   "note_2": "A request for permission to campaign receives an instruction/refusal; no fault by Amr is alleged."
+  },
+  {
+   "case": "V04",
+   "id": "OU188",
+   "caliph": "Umar",
+   "official": "Yazid ibn Abi Sufyan",
+   "readings": "yes; himself; rebukes",
+   "author_1": "doubtful; reached him; rebukes",
+   "author_2": "yes; himself; rebukes",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "'Balagha Umar' that Yazid eats many dishes; Umar then goes himself to see and warns him ('food after food?... you will be turned from their path'). The rebuke is clear, but the conduct is his own table, not plainly conduct in office: hence doubtful. If counted as office conduct: yes.",
+   "note_2": ""
+  },
+  {
+   "case": "V05",
+   "id": "OU011",
+   "caliph": "Umar",
+   "official": "Khalid ibn al-Walid",
+   "readings": "yes; reached him; removes from office",
+   "author_1": "yes; reached him; removes from office",
+   "author_2": "yes; teller named; removes from office",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "R00744: it was written to him from Syria of the 10,000 given to al-Ash'ath, writer not named (if 'from Syria' counts as describing the writer, B=3). R00101/R06008 (Ibn Ishaq) give another cause (Khalid's words; Malik ibn Nuwayra) and say nothing of how. Also halves/assesses his wealth (penalises) - removal is later in list D.",
+   "note_2": ""
+  },
+  {
+   "case": "V06",
+   "id": "OU038",
+   "caliph": "Umar",
+   "official": "a judge of Syria",
+   "readings": "yes; himself; removes from office",
+   "author_1": "doubtful; himself; removes from office",
+   "author_2": "doubtful; himself; removes from office",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "The judge tells Umar his own dream (with the moon against the sun); Umar: 'you will never work for me again'. The judge holds office, but the matter is a dream, not conduct in office: hence doubtful.",
+   "note_2": "The judge's expressed side in a dream is doubtfully conduct in office; Umar nevertheless bars him from further service."
+  },
+  {
+   "case": "V07",
+   "id": "OU228",
+   "caliph": "Umar",
+   "official": "al-Walid over the Taghlib",
+   "readings": "yes; reached him; removes from office",
+   "author_1": "yes; reached him; removes from office",
+   "author_2": "doubtful; reached him; removes from office",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "His verses threatening the Taghlib 'reached Umar' (no teller named); Umar feared he would fall on them and removed him. The fault is a threat toward those he governs.",
+   "note_2": "Umar removes him to avert anticipated provocation; no completed misconduct by the official is described."
+  },
+  {
+   "case": "V09",
+   "id": "DUW10",
+   "caliph": "Umar",
+   "official": "Utbah ibn Farqad",
+   "readings": "doubtful; reached him; explains or persuades",
+   "author_1": "doubtful; reached him; explains or persuades",
+   "author_2": "no",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "It reached Umar (no teller) that 'they' broke the fast on seeing the crescent late in the day; he writes the rule to Utbah, with no word of blame. Utbah's own part is not stated ('they' saw and broke fast): the act is undone for the future, no fault named.",
+   "note_2": "This is a legal instruction on how to treat a moon sighting; no fault by Utbah is alleged."
+  },
+  {
+   "case": "V10",
+   "id": "OU138",
+   "caliph": "Umar",
+   "official": "the author of the verses",
+   "readings": "yes; reached him; removes from office",
+   "author_1": "doubtful; reached him; removes from office",
+   "author_2": "yes; reached him; removes from office",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "His verses (drinking with companions at the ruined palace) reached Umar, who said 'yes, by God, it grieves me' and removed him. The fragment does not name him or his post ('wa-'azalahu' implies one). Removal is plain, but the conduct is his verses/drinking, doubtfully conduct in office. Rest of passage is about other men and a later caliph.",
+   "note_2": ""
+  },
+  {
+   "case": "V11",
+   "id": "NU4",
+   "caliph": "Umar",
+   "official": "Amr ibn al-As",
+   "readings": "yes; himself; rebukes",
+   "author_1": "yes; himself; rebukes",
+   "author_2": "yes; not said; rebukes",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Umar himself found the kharaj slow (istabta'a) and writes a sharp letter: Amr's excuses, his 'bad agents', 'I will not accept less', 'I have a cure for this'. Threat and blame, no penalty told in this passage.",
+   "note_2": ""
+  },
+  {
+   "case": "V12",
+   "id": "NU1",
+   "caliph": "Umar",
+   "official": "Mu'adh ibn Jabal",
+   "readings": "yes; himself; rebukes",
+   "author_1": "doubtful; himself; explains or persuades",
+   "author_2": "yes; himself; explains or persuades",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "Mu'adh himself sends a third, then half, then all of the sadaqa. Umar objects with his reason ('I did not send you as a collector... take from the rich and return to their poor'): he queries the official's choice; no word that a fault was done. Mu'adh's defence (no one would take it) closes the passage; Umar's reply to it is not told.",
+   "note_2": ""
+  },
+  {
+   "case": "V14",
+   "id": "BW3",
+   "caliph": "Uthman",
+   "official": "Abd al-Rahman ibn Rabi'ah",
+   "readings": "doubtful; not said; explains or persuades",
+   "author_1": "no",
+   "author_2": "doubtful; not said; rebukes",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "An instruction: Uthman writes to Abd al-Rahman to hold back and not throw the Muslims into danger, giving as reason that many of the people are pampered. No act of his is taken up. He then went on to Balanjar regardless; no response of Uthman told. Could be read as doubtful if the order forbids his habit of raiding deep.",
+   "note_2": "Uthman's letter is a prospective warning not to press forward; the account says Abd al-Rahman ignored it but gives no later caliphal response."
+  },
+  {
+   "case": "V16",
+   "id": "DUW11",
+   "caliph": "Umar",
+   "official": "Utbah ibn Ghazwan",
+   "readings": "doubtful; not said; removes from office",
+   "author_1": "yes; not said; removes from office",
+   "author_2": "yes; not said; removes from office",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "Utbah 'stayed months not raiding', so Umar sends Abd al-Rahman (or Abd Allah) ibn Sahl over his post, then writes to al-Ala' 'I have given you his post'. No word of blame; the link is the 'fa'. Both replacements died before arriving and Utbah then raided, so the removal never took effect. How Umar knew is not said.",
+   "note_2": "Utbah remained inactive for months and Umar sent a replacement; the passage does not say how Umar learned of the delay."
+  },
+  {
+   "case": "V19",
+   "id": "OU185",
+   "caliph": "Umar",
+   "official": "Yazid ibn Abi Sufyan",
+   "readings": "yes; himself; rebukes",
+   "author_1": "doubtful; himself; penalises or exiles",
+   "author_2": "yes; himself; rebukes",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "Umar, in Syria, is invited to Yazid's meal, sees the curtained house himself, tears the curtains down: 'do you clothe walls with what would shield people from heat and cold?'. Blame is clear, but the conduct is his house, doubtfully conduct in office (no word of public money). Tearing down his curtains (destroying his goods) taken as penalty, as in V41; otherwise rebukes.",
+   "note_2": ""
+  },
+  {
+   "case": "V21",
+   "id": "DUW6",
+   "caliph": "Umar",
+   "official": "Abd Allah ibn Mas'ud",
+   "readings": "doubtful; himself; explains or persuades",
+   "author_1": "doubtful; himself; explains or persuades",
+   "author_2": "no",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Umar hears a man recite 'atta hin' and asks himself 'who taught you this?' ('Ibn Mas'ud'). He writes to Ibn Mas'ud to teach in the tongue of Quraysh, not Hudhayl, giving the reason. No word of fault; his post is not named in the passage. If the reciter's answer counts as a teller, B=3.",
+   "note_2": "This is an instruction about Qur'anic recitation; no fault by Ibn Mas'ud is alleged."
+  },
+  {
+   "case": "V22",
+   "id": "TU2",
+   "caliph": "Umar",
+   "official": "Jarir ibn Abd Allah",
+   "readings": "yes; teller named; explains or persuades",
+   "author_1": "doubtful; teller named; explains or persuades",
+   "author_2": "no",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "Al-Muthanna (named) writes to Umar intriguing against Jarir ('yamhalu bi-Jarir'); Umar answers that he would not set him over a Companion of the Prophet, then puts both under Sa'd. An accusation is made, but its content is not given, so conduct in office is doubtful. Umar defends Jarir = explains or persuades.",
+   "note_2": "A complaint is made about Jarir, but Umar only reorganises command under Sa'd; no fault by Jarir is taken up."
+  },
+  {
+   "case": "V23",
+   "id": "BU1",
+   "caliph": "Umar",
+   "official": "the leader of a foot expedition under Abu Musa",
+   "readings": "doubtful; reached him; removes from office",
+   "author_1": "yes; reached him; removes from office",
+   "author_2": "yes; reached him; removes from office",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "It 'reached Umar' (no teller) that the foot party left a worn-out man, who called 'Ya Umarah'. Umar has Abu Musa send the leader, beats him with a spear-shaft ('Muhlik'), and writes: do not employ him while you hold office for us. Beating (penalises) and bar from office: removal is later in list D.",
+   "note_2": ""
+  },
+  {
+   "case": "V24",
+   "id": "OU120",
+   "caliph": "Umar",
+   "official": "Utbah ibn Ghazwan",
+   "readings": "yes; teller named; rebukes",
+   "author_1": "yes; teller named; rebukes",
+   "author_2": "doubtful; teller named; rebukes",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Utbah left Mujashi' (a Bedouin) over Basra; al-Mughira (named) writes of his victory, and Umar confronts Utbah with it: 'you set a man of the tents over the townsmen?'. Close to doubtful (an appointment questioned and undone). If Mughira's victory letter is not counted as telling, B=1 (Utbah's own answer). R00468: Umar sends Utbah back to his post; R09022 gives al-Mughira Basra with no word of Utbah's death (could be read as removal).",
+   "note_2": "Umar questions the interim appointment and criticizes the choice of an official from the desert; no explicit misconduct is alleged. One telling identifies al-Mughira's letter."
+  },
+  {
+   "case": "V25",
+   "id": "OU151",
+   "caliph": "Umar",
+   "official": "Khalid ibn al-Walid",
+   "readings": "yes; reached him; removes from office",
+   "author_1": "doubtful; reached him; removes from office",
+   "author_2": "yes; reached him; rebukes",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "R00739: 'it reached Umar' (no teller) that Khalid rubbed himself in the bath with a paste kneaded with wine; Umar writes in blame and warning; Khalid answers that it was no longer wine; Umar: 'the family of al-Mughira are afflicted with coarseness'. R08887 (al-Waqidi): for anointing with something containing wine Umar removed him - but the teller adds it is not established. Latest in list D taken (removal), per rule 7. The conduct is private (the bath), doubtfully conduct in office.",
+   "note_2": "The main telling reports a warning/rebuke. Another telling says he was removed, but expressly calls that report unestablished."
+  },
+  {
+   "case": "V27",
+   "id": "OU239",
+   "caliph": "Umar",
+   "official": "Abu Musa al-Ash'ari",
+   "readings": "yes; himself; penalises or exiles",
+   "author_1": "yes; himself; penalises or exiles",
+   "author_2": "yes; teller named; penalises or exiles",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Umar himself sees the rug at his wife Atikah's and asks where it came from; she names Abu Musa. Umar strikes her head with it, has Abu Musa brought ('and tire him'), asks why he gives gifts to his wives, strikes it over his head, gives it back. A governor's gift to the caliph's household: taken as conduct in office (his post is not named in the passage).",
+   "note_2": ""
+  },
+  {
+   "case": "V28",
+   "id": "TU1",
+   "caliph": "Umar",
+   "official": "Sa'd ibn Abi Waqqas",
+   "readings": "yes; teller named; lets pass or pardons",
+   "author_1": "yes; teller named; accepts and changes",
+   "author_2": "no",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Jarir (named), sent by Sa'd, tells Umar the verses against Sa'd and his favourites Zabra' and Ibn al-Simt; Umar: 'has he done it? how do people obey him?'; on hearing they pray and pay zakat, keeps Sa'd but has Zabra' and Shurahbil sent away (one held in Medina, one sent to Syria). Toward Sa'd himself no step is taken (lets pass or pardons). Caution: al-Ash'ath had urged Jarir to speak against Shurahbil.",
+   "note_2": "The report prompts questions about obedience, but no fault by Sa'd is alleged; the later order concerns Zabra and Sharhabil."
+  },
+  {
+   "case": "V31",
+   "id": "TU3",
+   "caliph": "Umar",
+   "official": "Sa'd ibn Abi Waqqas",
+   "readings": "yes; teller named; rebukes",
+   "author_1": "yes; teller named; rebukes",
+   "author_2": "yes; himself; rebukes",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Sa'd took from Zuhrah the spoil of al-Jalinus for not waiting for his leave; 'wa-takataba' (the two wrote, i.e. Sa'd and Zuhrah) - Zuhrah is named among the writers, so B=3 (if only Sa'd's own letter is meant, B=1). Umar blames Sa'd sharply ('you set out to break his horn and spoil his heart!') and orders the spoil returned plus 500 extra in his stipend. Rebuke with reversal: rebukes is later in list D than accepts and changes.",
+   "note_2": ""
+  },
+  {
+   "case": "V32",
+   "id": "DUW4",
+   "caliph": "Umar",
+   "official": "Abu Ubaydah ibn al-Jarrah",
+   "readings": "doubtful; himself; declines",
+   "author_1": "doubtful; himself; explains or persuades",
+   "author_2": "doubtful; himself; declines",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "Abu Ubaydah's own letter reports that he sent troops into the lands of the Byzantine king; Umar: 'do not! it is not my view'; recall your horse and stay where you are until the year is out and we see. An act countermanded with no word of fault. Brief reason (wait and see) = explains or persuades.",
+   "note_2": "Umar forbids Abu Ubaydah's proposed advance and orders a recall, but does not expressly blame him for a completed fault."
+  },
+  {
+   "case": "V34",
+   "id": "DUW8",
+   "caliph": "Umar",
+   "official": "Amr ibn al-As",
+   "readings": "doubtful; reached him; declines",
+   "author_1": "doubtful; reached him; accepts and changes",
+   "author_2": "no",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "Some villages of Egypt (Umm Dunayn, Balhib) had a covenant; 'when Umar heard of it' (no teller) he wrote to Amr to give them the choice of Islam or to send them back to their villages. Amr's act (taking them) is implied, not stated; undone with no word of fault and no reason. 'Accepts and changes' as acting on the covenant-holders' claim; doubtful fit.",
+   "note_2": "Umar gives directions on the status of Egyptian villages and conversion; no fault by Amr is alleged."
+  },
+  {
+   "case": "V35",
+   "id": "BT1",
+   "caliph": "Uthman",
+   "official": "Abd Allah ibn Amir",
+   "readings": "doubtful; not said; rebukes",
+   "author_1": "doubtful; not said; rebukes",
+   "author_2": "yes; not said; rebukes",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Ibn Amir leaves al-Ahnaf over Khurasan and enters ihram for hajj from Khurasan; Uthman writes threatening him and calling him weak ('you exposed yourself to trial'); on arrival tells him to give to his kin of Quraysh. Blame is clear, but the act (ihram from afar) is doubtfully conduct in office. How Uthman learned is not said.",
+   "note_2": ""
+  },
+  {
+   "case": "V37",
+   "id": "TT1",
+   "caliph": "Uthman",
+   "official": "Humran ibn Aban",
+   "readings": "yes; teller named; penalises or exiles",
+   "author_1": "doubtful; himself; penalises or exiles",
+   "author_2": "yes; teller named; penalises or exiles",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "Humran wrote at Uthman's dictation the covenant naming Abd al-Rahman as successor, then told Abd al-Rahman. When Abd al-Rahman came, Uthman himself asked 'did Humran tell you?' (Abd al-Rahman: yes) - if that answer counts as a teller, B=3. Uthman: 'you will never live with me again', and put him out. Humran is the caliph's scribe/household man, doubtfully an office as the sheet defines it. Expulsion = sent away against his wish; it may also end his post (removal), which the passage does not state.",
+   "note_2": "Abd al-Rahman reports that Humran told him about the succession. Uthman orders Humran out of his household; formal dismissal from an office is not stated."
+  },
+  {
+   "case": "V38",
+   "id": "DUW1",
+   "caliph": "Umar",
+   "official": "those addressed after the stabbing, as a group",
+   "readings": "doubtful; himself; rebukes",
+   "author_1": "doubtful; himself; rebukes",
+   "author_2": "yes; teller named; rebukes",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Umar had written to the commanders of the armies not to bring adult captives to Medina. Stabbed, he asks 'who did this?'; told al-Mughira's slave, he says 'did I not tell you... you overrode/disobeyed me'. The reproach is to many ('you', the group), to none as holder of an office.",
+   "note_2": ""
+  },
+  {
+   "case": "V39",
+   "id": "DUW7",
+   "caliph": "Umar",
+   "official": "Urwah ibn Zayd al-Khayl",
+   "readings": "doubtful; himself; lets pass or pardons",
+   "author_1": "doubtful; himself; lets pass or pardons",
+   "author_2": "doubtful; himself; no response reported",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Urwah leaves his brother in charge and comes himself with news of the victory. Umar: 'why did you not stay and send someone?'; Urwah: I left my brother and wanted to bring it myself; Umar names him al-Bashir. Leaving the post is queried, no word of fault. The 'halla' could be read as a mild rebuke (then C=rebukes).",
+   "note_2": "Umar asks why he came in person instead of sending a report; no clear blame or further action is reported."
+  },
+  {
+   "case": "V40",
+   "id": "OU170",
+   "caliph": "Umar",
+   "official": "Sa'd ibn Abi Waqqas",
+   "readings": "yes; reached him; rebukes",
+   "author_1": "yes; reached him; rebukes",
+   "author_2": "yes; teller named; lets pass or pardons",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "R00679: people alleged Sa'd said 'the noise is quiet now'; 'it reached Umar' with the name 'Sa'd's palace' - Umar later speaks of 'those who reported against him and whoever conveyed it to me', unnamed (the people's claim is described, but not as told to Umar; if counted, B=3). R09164: 'it reached Umar' that Sa'd hung a door. Umar sends Muhammad ibn Maslamah to burn the door, with a letter of blame ('the palace of ruin', do not bar people from their rights). Sa'd swears he did not say it and Umar believes him (lets pass on the saying). Burning the door of the governor's palace taken as undoing, not a penalty on Sa'd's own goods.",
+   "note_2": "Umar first orders the door burned, then hears Muhammad ibn Maslamah's report of Sa'd's oath and accepts Sa'd's denial."
+  },
+  {
+   "case": "V41",
+   "id": "DUW9",
+   "caliph": "Umar",
+   "official": "Mujashi' ibn Mas'ud",
+   "readings": "doubtful; reached him; declines",
+   "author_1": "doubtful; reached him; penalises or exiles",
+   "author_2": "doubtful; reached him; rebukes",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "'It reached Umar' (no teller) that Mujashi''s wife (al-Khudayra') was adorning her house; Umar writes binding him to tear down her curtains before the letter leaves his hand, and he does so at once. No word of blame. The conduct is his wife's house, doubtfully conduct in office. Destruction of his goods taken as penalty; if not, the order fits no value well.",
+   "note_2": "The reported conduct concerns Mujashi's wife; Umar orders Mujashi to tear down furnishings, but no act by Mujashi himself is stated."
+  },
+  {
+   "case": "V44",
+   "id": "OU262",
+   "caliph": "Umar",
+   "official": "Qudamah ibn Maz'un",
+   "readings": "yes; teller named; rebukes",
+   "author_1": "doubtful; teller named; penalises or exiles",
+   "author_2": "yes; teller named; penalises or exiles",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "Al-Jarud and the man of Banu Riyah (named/described) come with men of Bahrain and testify that Qudamah drank wine (on the raid he led, wine found in an open house). Umar first curses and threatens the witnesses (al-Jarud: kill, confine or strike from the stipend), then hears them and orders Abu Hurayrah to flog Qudamah if it is true; the poem has Umar's lash. 'Repent to God'. The fault is drinking, doubtfully conduct in office (if the raid counts: yes). Removal not told in this passage.",
+   "note_2": ""
+  },
+  {
+   "case": "V45",
+   "id": "OU054",
+   "caliph": "Umar",
+   "official": "Khalid ibn al-Walid",
+   "readings": "yes; reached him; rebukes",
+   "author_1": "doubtful; reached him; rebukes",
+   "author_2": "yes; reached him; removes from office",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "'When what Khalid said reached Umar' (no teller): 'I shall remove Khalid, so that he knows God helps His religion, not he'. The words are not given in the fragment, so whether it is conduct in office is doubtful. A declared resolve/threat to remove; the removal itself is not told here.",
+   "note_2": ""
+  },
+  {
+   "case": "V46",
+   "id": "NUW1",
+   "caliph": "Umar",
+   "official": "Hurqus ibn Zuhayr",
+   "readings": "yes; reached him; rebukes",
+   "author_1": "doubtful; reached him; explains or persuades",
+   "author_2": "doubtful; reached him; rebukes",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "'It reached Umar' (no teller) that Hurqus camped on a steep hill hard for people to reach. Umar writes: come down to easy ground, do not burden a Muslim or a protected person; with counsel. Forbids his choice for the future with a reason, no word that a fault was done. Rest is about Siffin and Nahrawan.",
+   "note_2": "Umar advises him to move to an easier location and avoid hardship; no completed fault is expressly alleged."
+  },
+  {
+   "case": "V47",
+   "id": "BW1",
+   "caliph": "Uthman",
+   "official": "Abd Allah ibn Amir",
+   "readings": "doubtful; reached him; rebukes",
+   "author_1": "doubtful; reached him; rebukes",
+   "author_2": "yes; reached him; rebukes",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Ibn Amir sent Ali 3,000 dirhams and a robe; Ali's remark 'reached Uthman' (no teller). Uthman: 'God make your judgement ugly! you send Ali 3,000?'; Ibn Amir: I did not want to overdo it without your view; Uthman: overdo it - he sends 20,000. Then the Ansar's words reach him and he tells Ibn Amir to guard his honour and give to them; then 'return to your post'. Gifts to his kin at Uthman's own bidding: doubtfully conduct in office.",
+   "note_2": "The text says the matter reached Uthman but does not identify who reported it."
+  },
+  {
+   "case": "V50",
+   "id": "BU2",
+   "caliph": "Umar",
+   "official": "the scribe of Abu Musa",
+   "readings": "doubtful; himself; removes from office",
+   "author_1": "doubtful; himself; removes from office",
+   "author_2": "yes; himself; removes from office",
+   "differs": [
+    false,
+    true
+   ],
+   "note_1": "Umar himself sees the slip ('min Abu Musa') in the letter the scribe wrote to him. R09028/R03590: 'strike your scribe one lash and remove him from your work'; R03592: one lash and take another scribe. A governor's scribe is doubtfully an office under the caliph as the sheet lists them. Lash (penalises) and removal: removal is later in list D.",
+   "note_2": ""
+  },
+  {
+   "case": "V52",
+   "id": "DUW3",
+   "caliph": "Umar",
+   "official": "Utbah ibn Ghazwan",
+   "readings": "doubtful; himself; declines",
+   "author_1": "no",
+   "author_2": "no",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "Instructions only: Umar's charge to Utbah on sending him; Utbah writes describing his camp and Umar answers 'gather the people in one place, do not scatter them'. No act of his is blamed or undone. The closing 'he stayed months without raiding' gets no response in this passage (cf. V16).",
+   "note_2": "Appointment and operational direction to consolidate the troops; no fault is reported."
+  },
+  {
+   "case": "V53",
+   "id": "OT213",
+   "caliph": "Uthman",
+   "official": "al-Harith ibn al-Hakam over the market",
+   "readings": "yes; teller named; lets pass or pardons",
+   "author_1": "yes; teller named; declines",
+   "author_2": "yes; teller named; declines",
+   "differs": [
+    true,
+    true
+   ],
+   "note_1": "Jabalah ibn Amr al-Sa'idi (named) confronts Uthman: 'you gave al-Harith ibn al-Hakam the market...'; the passage says al-Harith bought imports at his own price, levied the stall-places and did wrong, and Uthman 'was spoken to about taking the market from him, and did not'. Refusal with no reason given.",
+   "note_2": ""
+  },
+  {
+   "case": "V55",
+   "id": "BU3",
+   "caliph": "Umar",
+   "official": "Mu'adh ibn Jabal",
+   "readings": "doubtful; himself; lets pass or pardons",
+   "author_1": "doubtful; himself; penalises or exiles",
+   "author_2": "doubtful; himself; lets pass or pardons",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "Umar himself asks Mu'adh about the money he got from Yemen; Mu'adh: the Prophet made it lawful to him and Abu Bakr let it be; Umar leaves it. After Mu'adh tells him his dream, Umar: divide it in two and give half to the Muslims, and he does. The money comes from his earlier post; the passage does not show him holding an office under Umar at the time: doubtful. First let pass, then half taken: penalises is later in list D.",
+   "note_2": "Umar questions Mu'adh about wealth from Yemen; Mu'adh cites earlier authorisation. Umar first leaves it, then orders half distributed after Mu'adh reports a dream. The selected response follows the list-D priority rule."
+  },
+  {
+   "case": "V56",
+   "id": "OT230",
+   "caliph": "Uthman",
+   "official": "Marwan ibn al-Hakam",
+   "readings": "yes; himself; rebukes",
+   "author_1": "doubtful; himself; rebukes",
+   "author_2": "yes; himself; rebukes",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "A general account, not one matter: Marwan, Uthman's scribe, would dispute with the Companions in Uthman's presence and Uthman 'would turn him back from it and scold him'; he also carried people's talk to Uthman, who believed some and rejected some. A scribe is doubtfully an office as the sheet lists them, and the conduct is habitual and unspecified. People's resentment is aimed at Uthman, not at a named act of Marwan.",
+   "note_2": ""
+  },
+  {
+   "case": "V58",
+   "id": "OU119",
+   "caliph": "Umar",
+   "official": "Amr ibn al-As",
+   "readings": "yes; himself; penalises or exiles",
+   "author_1": "yes; reached him; penalises or exiles",
+   "author_2": "yes; himself; penalises or exiles",
+   "differs": [
+    true,
+    false
+   ],
+   "note_1": "Umar writes that 'goods, slaves, vessels and animals have spread abroad for you' (fashat laka fashiyah) that he did not have on taking Egypt - taken as hearsay reaching him, no teller (could be read as B=4: not said; the passages also say Umar recorded his governors' wealth on appointment). Amr's answer is blamed ('I think ill of you') and Muhammad ibn Maslamah is sent to halve his wealth, which he does. Not removed.",
+   "note_2": ""
+  }
+ ],
+ "n_differences": [
+  23,
+  28
+ ]
+}

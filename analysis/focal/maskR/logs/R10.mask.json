@@ -1,0 +1,44 @@
+{
+ "batch": "R10",
+ "stage": "mask",
+ "reading": "mask",
+ "date": "2026-11-29",
+ "seconds": 274,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 64859,
+ "cache_read_input_tokens": 92344,
+ "output_tokens": 40483,
+ "context": 64867,
+ "cost_usd_at_list_price": 0.6738360000000001,
+ "models": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 40483,
+   "cacheReadInputTokens": 92344,
+   "cacheCreationInputTokens": 64859,
+   "contextWindow": 1000000
+  },
+  "claude-haiku-5-5": {
+   "inputTokens": 1856,
+   "outputTokens": 268,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 18,
+ "parts": 2,
+ "characters": 45035,
+ "parts_written": [
+  "R10.part1.jsonl",
+  "R10.part2.jsonl"
+ ],
+ "reply": "Part 1 has 9 lines with 17 encounters. Part 2 has 9 lines with 13 encounters. That makes 18 lines and 30 encounters. I ran no check.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R10-01:** The dagger plot is told two ways. R02392 and R03363 have him imprisoned, and R02398 has him left alive. I wrote one encounter for each telling.\n- **R10-02:** Sa'd's complaint is told two ways. R05116 has the caliph allow retaliation. R09461 has him say he had no part and then write a reproof. I wrote an encounter for each telling. I did not log the caliph's words \"do what you wish, I have no part in it\" to Sa'd as a separate encounter.\n- **R10-03:** The writer of the letter about Ka'b is unclear (Walid or Ka'b). Who ordered the discipline and the exile is not stated. I coded the first encounter as no response reported.\n- **R10-04:** The poem's content is not in the passage, so I coded the matter from the caliph's reaction. I used \"a measure of the caliph\" and \"accepts and changes\".\n- **R10-05:** Jarir is told to give back the quarter, but he puts nothing to the caliph. I did not log that part. I logged only the Jalula claim (R08963) and Umm Kurz.\n- **R10-06:** The complainers against Ammar are not named. I put them as a critic from the provinces. The Mughira encounter is a doubtful placement. The names س and ص also run together there.\n- **R10-07:** No encounter, because the caliph asked for the advice.\n- **R10-09:** The passage does not say Sa'd held an office, so I coded him as a Companion with the matter \"other\". The response (an order to return the goods) could also be read as a penalty or a rebuke.\n- **R10-10:** I set fixed_penalty to \"yes\" for Qudama, though the coded response is removal. Abu Hurayra's refusal of a new post is a doubtful placement.\n- **R10-11:** I logged no encounter, because the caliph asked the question and the passage is cut off.\n- **R10-12:** The prayer against Bilal could also be read as \"explains or persuades\".\n- **R10-13:** I coded the response as \"explains or persuades\". It could also be \"declines\".\n- **R10-14:** The Kufan request to be relieved of Sa'id is not shown reaching the caliph, so I did not log it.\n- **R10-15:** I coded \"rebukes\" for the order to call himself a liar from the pulpit. The sheet's list has no better fit.\n- **R10-17:** One go-between is named «الخليفة (س)» inside an event where ص is the caliph. I read him as another man and logged him as an encounter. The wife's encounter and the herding episode are also doubtful placements."
+}

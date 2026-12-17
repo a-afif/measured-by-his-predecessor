@@ -1,0 +1,44 @@
+{
+ "batch": "R22",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 351,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 86285,
+ "cache_read_input_tokens": 121196,
+ "output_tokens": 52124,
+ "context": 86293,
+ "cost_usd_at_list_price": 0.8786982999999999,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1732,
+   "outputTokens": 19,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 52124,
+   "cacheReadInputTokens": 121196,
+   "cacheCreationInputTokens": 86285,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 15,
+ "parts": 2,
+ "characters": 70973,
+ "parts_written": [
+  "R22.part1.jsonl",
+  "R22.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 9 and part 2 has 6.\n\nEncounters: 17 in part 1 (R22-01 has none) and 19 in part 2, so 36 in all.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R22-01:** I logged no encounter. The passage reports the reserved pasture and objections to it, but doesn't show anyone putting them to Uthman.\n- **R22-02:** The passage says both that al-Muthanna wrote to Umar and that Umar had informants in every army. Who told him is unclear. I coded his response as `lets pass or pardons`, because he questioned the two men, believed them and sent them back.\n- **R22-03 and R22-08:**\n  - R05558 breaks off at the sons of Mahdooj, so that exchange is logged only from R05562 in R22-08.\n  - The siege is split into two encounters. One is the group plea. The other is Sa'sa'a, coded `rebukes`.\n  - R05562 appears under both events.\n- **R22-04:** I treated Aisha and the mourning women as one group, with the response `penalises or exiles` because Umm Farwa was struck. The \"Companion\" kind is a judgement for Aisha.\n- **R22-05:**\n  - Jabala's matter could be `a criticism of the caliph himself` or `a measure of the caliph`; I chose the first.\n  - I added a second encounter for al-Harith, because people spoke to Uthman about the market and he did not act. Who spoke is not said.\n- **R22-06:**\n  - Tellings differ. Some say Uthman ordered Abu Dharr to al-Rabadha. Others say Abu Dharr asked leave and was allowed. I logged these as separate encounters with the same `occasion_key`.\n  - I coded Abu Dharr's report to Uthman under `a criticism of the caliph himself`, including the Syrians' complaint in R01282. That is a close call.\n  - R01284 is not logged, because Abu Dharr leaves of himself and nothing reaches Uthman.\n  - Ali has two encounters, one from R09342 and one from R09450. In R09450, Uthman asked for Ali's advice, but Ali then objected on his own, so I logged the objection. The response there is a close call.\n  - Marwan is coded `other`, because the passage doesn't say he held office.\n- **R22-07:** Uthman speaks of what the Muhajirun and Ansar resent, but the passage doesn't show them putting it to him. I logged it as one group encounter, which is a close call.\n- **R22-09:** Yazid's office and who reported him to Umar are not stated in the passage.\n- **R22-10:**\n  - R01377 and R06180 don't make clear who sent Amir ibn Abd Qays to Syria, so they are left out of the Uthman encounter.\n  - In R05147, Uthman's remark to Ibn Amir about the Tulaqa is not logged as an encounter.\n  - R06181 and R05147 are joined for Amir's exile, though R05147 gives no reason.\n- **R22-11:** Uthman ordered the Kufans to shackle themselves and then to untie themselves. I took the later step in the list, `penalises or exiles`, although the end is a pardon.\n- **R22-12:**\n  - The passage opens mid-sentence, so the first speaker is unnamed.\n  - I logged Hurr's recitation as an unasked measure that Umar accepted.\n  - Umar's \"I stand by my oath\" to Uyayna is coded `declines`, a close call.\n  - Malik's intercession for Uyayna is a separate `a request` encounter.\n- **R22-13:** R09626 and R09627 differ from the other rows on Abu Musa (`rebukes` against `lets pass or pardons`), so I logged two tellings. Dabba and Ziyad each have their own encounters. Umar's taking of the slave girl Aqila is not coded.\n- **R22-14:**\n  - R08461 begins mid-passage.\n  - Ali's encounter, where Uthman suspects him over the letter, is a close call.\n  - The first group's matter mixes measures and officials, and I coded it `a measure of the caliph`.\n  - Only the Kufa and Egypt governors are logged as complained of. Basra and Syria asked to keep theirs.\n- **R22-15:** Umar both explained and granted the allowance, so I took the later value in the list, `explains or persuades`."
+}

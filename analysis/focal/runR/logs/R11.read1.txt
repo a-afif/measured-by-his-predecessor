@@ -1,0 +1,24 @@
+R11 read1 | context 36469 | output 19107 | cache read 61487 | turns 6 | seconds 130 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 lines and part 2 has 1 line.
+
+Encounters: 20 in all. Part 1 has 19 (R11-01: 1, R11-02: 4, R11-03: 2, R11-04: 1, R11-05: 3, R11-06: 4, R11-07: 1, R11-08: 1, R11-09: 1). Part 2 has 1 (R11-10). No event came out with none.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R11-01:** The passage opens mid-account. The speaker is not named, so `brought_by` is empty. I coded al-Walid as `an official`, which the passage does not state.
+- **R11-02:**
+  - Marwan's office is not stated. I coded him as `an official` so the demand for him counts as a complaint about an official.
+  - The first meeting at Dhu Khushub, where Ali was sent to promise justice, is not logged because no matter is stated.
+  - I logged Muhammad ibn Abi Bakr seizing the beard as a separate encounter.
+- **R11-03:** Muhammad ibn Abi Bakr seizing the beard is coded `no response reported`, because Uthman's only words are a plea to let go.
+- **R11-04:** The matter could be `a criticism of the caliph himself` or `a measure of the caliph`. I chose criticism, because Zubayr called Uthman astray.
+- **R11-05:** Muhammad ibn Abi Hudhayfa was refused work but given leave and help. I coded the later response in list D, `explains or persuades`. The passage does not say how the Ammar and Abbas quarrel reached Uthman.
+- **R11-06:**
+  - The passage opens mid-account, and the first encounter's actors are not fully named.
+  - The wording about Said ibn al-As ordering something is unclear, so I coded Uthman's words to al-Walid as `explains or persuades`.
+  - Jundab's companions get two encounters: one as the people who complained about al-Walid, and one as the people Uthman rebuked.
+- **R11-07:** R05979 says only that Uthman refused. R05873 gives his reason. I merged them into one encounter. I coded Abdullah ibn Sad as the person and Amr as `brought_by`, although no fault is named.
+- **R11-10:** The passage does not name the offence. I coded the hundred lashes as `fixed_penalty: no` and the man who brought the verses as `brought_by`.
+--- the check:
+ ~ R11-10, encounter 1: the summary has 47 words (the sheet allows 45)
+R11 read1: OK | events 10 | with an encounter 10 | encounters 19 | quotations exact 19, near 0, not found 0 | warnings 1

@@ -1,0 +1,18 @@
+{
+ "batch": "O07.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 107,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 59610,
+ "cache_read_input_tokens": 74057,
+ "output_tokens": 17154,
+ "context": 59618,
+ "cost_usd_at_list_price": 0.417554,
+ "sheet_sha256": "ec850fce35c9089e70275bcfd1186c8a34df2d9e6609fb48fd92dd0d0ee75286",
+ "passages": 58,
+ "written": true,
+ "reply": "I coded all 58 passages (O0349 to O0406) and wrote them to `out.jsonl`. I coded 9 as `report`: O0351, O0362, O0380, O0381, O0386, O0392, O0394, O0399 and O0406. One more, O0385, is `poetry_list`, and the other 48 are `not_omission`.\n\nSome of the quotes keep inline markers such as \"(4)\" or \"«2»\". Those sit inside the passage's own text, so I left them in to keep the quotes exact.\n\nO0380 was a close call between `report` and `poetry_list`. I chose `report` with reason `other`, because the omitted text is theological argument, not verses or a list. O0368 was also borderline: it describes another man's silence, not the author's, so I coded it `not_omission`."
+}

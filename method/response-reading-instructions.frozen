@@ -1,0 +1,3 @@
+f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54  method/response-reading-instructions.md, version 1.0, frozen 29 Nov 2026
+The first word of this file is the SHA-256 of the instruction sheet of module R as it was frozen. run_response_reader.py runs no reader if the sheet no longer has it.
+The sheet as it was tried before the freeze (version 0.95) is analysis/focal/runR/sheet-v0.95.md; the first draft (version 0.9) is analysis/focal/pilotR/sheet-v0.9.md.

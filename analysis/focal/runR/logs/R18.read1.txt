@@ -1,0 +1,29 @@
+R18 read1 | context 60515 | output 34051 | cache read 90687 | turns 6 | seconds 229 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote 9 lines in part 1 and 9 lines in part 2. Part 1 holds 17 encounters and part 2 holds 11. I ran no checks.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R18-01:** The governor is unnamed, and Jarir and his companions are the ones who complain of him. I added a second encounter for Ammar, who calls Jarir a liar and is rebuked by Umar. It is a weak fit for "puts something to the caliph".
+- **R18-02:** Uthman's only words to Muhammad ibn Abi Bakr are a plea to let go of his beard. I coded that as no response reported. R01509 starts mid-passage and breaks off at a man of Banu Layth.
+- **R18-03:**
+  - I logged the besiegers' claim of a letter as a criticism of the caliph. I did not log Ibn Umar or Sulayt as encounters.
+  - Marwan's person_kind is `other`, because the passage does not state his role. I coded al-Hasan as a Companion.
+  - Uthman's order to Abu Hurayra and the others to stand down is coded as `declines`.
+- **R18-04:** The passages do not name al-Walid's office. I coded his drinking as matter `other` and the witnesses as `other`. R02273 has Uthman striking him, while the other passages have Ali carry out the flogging at Uthman's order.
+- **R18-05:** The two tellings differ on the response, so I wrote two encounters with the same occasion_key (`explains or persuades` and `rebukes`).
+- **R18-06:** I logged no encounter. The passage names no caliph and no speaker.
+- **R18-08:**
+  - The tellings differ on Ammar: R03264 has him struck and told to go, while R06154 and R09456 have an exile intended or ordered and then dropped. I wrote two encounters.
+  - The Muhajirun's words are not said to be spoken to Uthman. I logged them as `accepts and changes` anyway.
+  - R09456 does not state what Ammar said, so the matter for his second encounter is inferred from the other passages.
+- **R18-11:** The passage opens mid-account and names no fault. I coded it as an alleged fault of an official on the strength of Umar's reply to Abu Bakra. This is uncertain.
+- **R18-13:** The uncle is never named. I took him to be Uthman from the reference to Abu Bakr and Umar before him, and set while_caliph to `unclear`. The caliph is a doubt.
+- **R18-14:** I logged Marwan's refusal to lay down his arms as an objection to an order. The passage does not say Uthman answered.
+- **R18-15:** Umar both explains and strikes Ubayy with the whip. I took the later response in the list, `penalises or exiles`.
+- **R18-16:** Marwan's remark is logged as 
+--- the check:
+ ~ R18-03, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R18-05, encounter 2: the summary has 46 words (the sheet allows 45)
+ ~ R18-13, encounter 1: the summary has 51 words (the sheet allows 45)
+ ~ R18-15, encounter 1: the summary has 52 words (the sheet allows 45)
+R18 read1: OK | events 18 | with an encounter 16 | encounters 30 | quotations exact 30, near 0, not found 0 | warnings 4

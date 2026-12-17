@@ -1,0 +1,27 @@
+R06 read1 | context 60520 | output 36808 | cache read 184394 | turns 8 | seconds 231 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I've written both output files, and each has 9 lines.
+
+**Lines and encounters**
+- Part 1 has 9 lines and 5 encounters. R06-01 has 1, R06-02 has 1, R06-04 has 2, R06-06 has 1, R06-07 has 1 and R06-08 has 3, which makes 9, not 5. The corrected part 1 total is **9** encounters. R06-03, R06-05 and R06-09 have none.
+- Part 2 has 9 lines and 11 encounters. R06-10, R06-11, R06-13, R06-15, R06-17 and R06-18 have 1 each, R06-12, R06-16 and R06-14 have 2, 2 and 3.
+
+**Overwritten files:** I wrote each file twice, because the first versions had a wrong row id (`R06091` in part 1, `R06144` in part 2). The second write replaced the first in both files, so there is one Write call too many for each part.
+
+**Cases the sheet did not foresee or that I could not place with confidence**
+- **R06-02:** The passage doesn't say what Khalid said. Umar only states an intent to remove him. I logged it as `rebukes`.
+- **R06-04:** Umar's answer to Jabala mixes an explanation with a conditional retaliation order. I coded it as `explains or persuades`. The Ansar's offer to pay is logged as a second encounter.
+- **R06-08:** The passage names whose ears the whip is set between only as "his". I read it as Yazid. The Amr part breaks off, so it is `no response reported`.
+- **R06-11:** Bilal pressed Umar in a consultation he had opened, which could be read as asked-for advice. I logged an encounter, because Umar's own view was already known.
+- **R06-12:** Uthman's reply to the plotters is a prayer. I coded it as `lets pass or pardons`. The two envoys, who are `brought_by`, are not named, so their kind is a reading.
+- **R06-13:** The passage doesn't say who ordered the later exile of Ka'b.
+- **R06-14:** I logged three encounters (Amir, Walid, Humran). Humran's and Marwan's kinds are my reading.
+- **R06-15:** The passage opens mid-speech and the speakers are unnamed. The offence is not stated, so I marked the lashes `fixed_penalty: no`.
+- **R06-17:** The passage doesn't say what office Ibn Masud held. I read him as `an official`.
+- **R06-18:** The passage doesn't name the caliph (I read Uthman from Ibn Amir's place). It doesn't say who ordered Amir sent to Muawiya, so I coded `no response reported`.
+--- the check:
+ ~ R06-01, encounter 1: the summary has 50 words (the sheet allows 45)
+ ~ R06-04, encounter 1: the summary has 57 words (the sheet allows 45)
+ ~ R06-08, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R06-11, encounter 1: the summary has 52 words (the sheet allows 45)
+R06 read1: OK | events 18 | with an encounter 15 | encounters 22 | quotations exact 22, near 0, not found 0 | warnings 4

@@ -1,0 +1,534 @@
+{
+ "batches": [
+  {
+   "batch": "C01",
+   "module": "C",
+   "events": 18,
+   "chars": 29997
+  },
+  {
+   "batch": "C02",
+   "module": "C",
+   "events": 18,
+   "chars": 31582
+  },
+  {
+   "batch": "C03",
+   "module": "C",
+   "events": 18,
+   "chars": 27377
+  },
+  {
+   "batch": "C04",
+   "module": "C",
+   "events": 17,
+   "chars": 39422
+  },
+  {
+   "batch": "C05",
+   "module": "C",
+   "events": 18,
+   "chars": 17544
+  },
+  {
+   "batch": "C06",
+   "module": "C",
+   "events": 18,
+   "chars": 20362
+  },
+  {
+   "batch": "C07",
+   "module": "C",
+   "events": 18,
+   "chars": 21595
+  },
+  {
+   "batch": "C08",
+   "module": "C",
+   "events": 18,
+   "chars": 14372
+  },
+  {
+   "batch": "C09",
+   "module": "C",
+   "events": 9,
+   "chars": 36163
+  },
+  {
+   "batch": "C10",
+   "module": "C",
+   "events": 8,
+   "chars": 33033
+  },
+  {
+   "batch": "C11",
+   "module": "C",
+   "events": 18,
+   "chars": 31492
+  },
+  {
+   "batch": "C12",
+   "module": "C",
+   "events": 18,
+   "chars": 34717
+  },
+  {
+   "batch": "C13",
+   "module": "C",
+   "events": 18,
+   "chars": 32224
+  },
+  {
+   "batch": "C14",
+   "module": "C",
+   "events": 16,
+   "chars": 31135
+  },
+  {
+   "batch": "C15",
+   "module": "C",
+   "events": 4,
+   "chars": 32221
+  },
+  {
+   "batch": "C16",
+   "module": "C",
+   "events": 9,
+   "chars": 29662
+  },
+  {
+   "batch": "X01",
+   "module": "X",
+   "events": 24,
+   "chars": 15840
+  },
+  {
+   "batch": "X02",
+   "module": "X",
+   "events": 24,
+   "chars": 29306
+  },
+  {
+   "batch": "X03",
+   "module": "X",
+   "events": 24,
+   "chars": 17849
+  },
+  {
+   "batch": "X04",
+   "module": "X",
+   "events": 24,
+   "chars": 20224
+  },
+  {
+   "batch": "X05",
+   "module": "X",
+   "events": 24,
+   "chars": 35952
+  },
+  {
+   "batch": "X06",
+   "module": "X",
+   "events": 14,
+   "chars": 34846
+  },
+  {
+   "batch": "X07",
+   "module": "X",
+   "events": 4,
+   "chars": 7182
+  },
+  {
+   "batch": "G01",
+   "module": "G",
+   "events": 20,
+   "chars": 31691
+  },
+  {
+   "batch": "G02",
+   "module": "G",
+   "events": 20,
+   "chars": 29707
+  },
+  {
+   "batch": "G03",
+   "module": "G",
+   "events": 14,
+   "chars": 25835
+  },
+  {
+   "batch": "G04",
+   "module": "G",
+   "events": 17,
+   "chars": 34252
+  },
+  {
+   "batch": "S01",
+   "module": "S",
+   "events": 20,
+   "chars": 19589
+  },
+  {
+   "batch": "S02",
+   "module": "S",
+   "events": 20,
+   "chars": 24187
+  },
+  {
+   "batch": "S03",
+   "module": "S",
+   "events": 20,
+   "chars": 16061
+  },
+  {
+   "batch": "S04",
+   "module": "S",
+   "events": 16,
+   "chars": 17564
+  },
+  {
+   "batch": "P01",
+   "module": "P",
+   "events": 24,
+   "chars": 32243
+  },
+  {
+   "batch": "P02",
+   "module": "P",
+   "events": 24,
+   "chars": 22824
+  },
+  {
+   "batch": "P03",
+   "module": "P",
+   "events": 24,
+   "chars": 29433
+  },
+  {
+   "batch": "P04",
+   "module": "P",
+   "events": 24,
+   "chars": 16161
+  },
+  {
+   "batch": "P05",
+   "module": "P",
+   "events": 24,
+   "chars": 23754
+  },
+  {
+   "batch": "P06",
+   "module": "P",
+   "events": 22,
+   "chars": 34675
+  },
+  {
+   "batch": "P07",
+   "module": "P",
+   "events": 19,
+   "chars": 38928
+  },
+  {
+   "batch": "P08",
+   "module": "P",
+   "events": 24,
+   "chars": 35036
+  },
+  {
+   "batch": "P09",
+   "module": "P",
+   "events": 16,
+   "chars": 36517
+  },
+  {
+   "batch": "P10",
+   "module": "P",
+   "events": 24,
+   "chars": 35655
+  },
+  {
+   "batch": "P11",
+   "module": "P",
+   "events": 24,
+   "chars": 24567
+  },
+  {
+   "batch": "P12",
+   "module": "P",
+   "events": 16,
+   "chars": 31215
+  },
+  {
+   "batch": "P13",
+   "module": "P",
+   "events": 7,
+   "chars": 38509
+  },
+  {
+   "batch": "P14",
+   "module": "P",
+   "events": 12,
+   "chars": 38438
+  },
+  {
+   "batch": "P15",
+   "module": "P",
+   "events": 8,
+   "chars": 11115
+  },
+  {
+   "batch": "D01",
+   "module": "D",
+   "events": 50,
+   "chars": 52367
+  },
+  {
+   "batch": "D02",
+   "module": "D",
+   "events": 50,
+   "chars": 57374
+  },
+  {
+   "batch": "D03",
+   "module": "D",
+   "events": 50,
+   "chars": 55777
+  },
+  {
+   "batch": "D04",
+   "module": "D",
+   "events": 49,
+   "chars": 59816
+  },
+  {
+   "batch": "D05",
+   "module": "D",
+   "events": 50,
+   "chars": 45916
+  },
+  {
+   "batch": "D06",
+   "module": "D",
+   "events": 50,
+   "chars": 47703
+  },
+  {
+   "batch": "D07",
+   "module": "D",
+   "events": 50,
+   "chars": 45779
+  },
+  {
+   "batch": "D08",
+   "module": "D",
+   "events": 47,
+   "chars": 59144
+  },
+  {
+   "batch": "D09",
+   "module": "D",
+   "events": 50,
+   "chars": 59563
+  },
+  {
+   "batch": "D10",
+   "module": "D",
+   "events": 50,
+   "chars": 43745
+  },
+  {
+   "batch": "D11",
+   "module": "D",
+   "events": 49,
+   "chars": 59296
+  },
+  {
+   "batch": "D12",
+   "module": "D",
+   "events": 50,
+   "chars": 56735
+  },
+  {
+   "batch": "D13",
+   "module": "D",
+   "events": 50,
+   "chars": 47572
+  },
+  {
+   "batch": "D14",
+   "module": "D",
+   "events": 50,
+   "chars": 52907
+  },
+  {
+   "batch": "D15",
+   "module": "D",
+   "events": 50,
+   "chars": 50511
+  },
+  {
+   "batch": "D16",
+   "module": "D",
+   "events": 50,
+   "chars": 58633
+  },
+  {
+   "batch": "D17",
+   "module": "D",
+   "events": 50,
+   "chars": 47498
+  },
+  {
+   "batch": "D18",
+   "module": "D",
+   "events": 43,
+   "chars": 55013
+  },
+  {
+   "batch": "D19",
+   "module": "D",
+   "events": 39,
+   "chars": 58985
+  },
+  {
+   "batch": "D20",
+   "module": "D",
+   "events": 50,
+   "chars": 57063
+  },
+  {
+   "batch": "D21",
+   "module": "D",
+   "events": 50,
+   "chars": 46842
+  },
+  {
+   "batch": "D22",
+   "module": "D",
+   "events": 32,
+   "chars": 38845
+  }
+ ],
+ "calibration_events": [
+  "EV-BOT-ALL-01-E77",
+  "EV-UMA-DIS-Persia-01-E01",
+  "EV-UMA-FIS-02-E30",
+  "EV-UMA-FIS-02-E39",
+  "EV-UMA-FIS-04-E55",
+  "EV-UMA-FIS-05-E02",
+  "EV-UMA-FIS-05-E34",
+  "EV-UMA-FIS-05-E40",
+  "EV-UMA-FIS-05-E84",
+  "EV-UMA-FIS-06-E66",
+  "EV-UMA-FIS-06-E79",
+  "EV-UMA-FIS-06-E81",
+  "EV-UMA-FIS-06-E83",
+  "EV-UMA-FIS-06-E84",
+  "EV-UMA-LEAD-01-E04",
+  "EV-UMA-LEAD-01-E07",
+  "EV-UMA-LEAD-01-E08",
+  "EV-UMA-LEAD-02-E39",
+  "EV-UMA-LEAD-02-E41",
+  "EV-UMA-LEAD-02-E43",
+  "EV-UMA-LEAD-02-E51",
+  "EV-UMA-LEAD-02-E83",
+  "EV-UMA-LEAD-04-E17",
+  "EV-UMA-LEAD-04-E60",
+  "EV-UMA-LEAD-04-E62",
+  "EV-UMA-LEAD-04-E66",
+  "EV-UMA-LEAD-04-E77",
+  "EV-UMA-LEAD-04-E79",
+  "EV-UMA-LEAD-04-E80",
+  "EV-UMA-LEAD-05-E27",
+  "EV-UMA-LEAD-05-E31",
+  "EV-UMA-LEAD-05-E35",
+  "EV-UMA-LEAD-05-E47",
+  "EV-UMA-LEAD-05-E92",
+  "EV-UMA-LEAD-06-E28",
+  "EV-UMA-LEAD-06-E31",
+  "EV-UMA-LEAD-06-E32",
+  "EV-UMA-LEAD-06-E33",
+  "EV-UMA-LEAD-06-E35",
+  "EV-UMA-OFF-Arabia-01-E10",
+  "EV-UMA-OFF-Basra-01-E10",
+  "EV-UMA-OFF-Basra-01-E20",
+  "EV-UMA-OFF-Basra-01-E21",
+  "EV-UMA-OFF-Basra-01-E24",
+  "EV-UMA-OFF-Basra-01-E26",
+  "EV-UMA-OFF-Egypt-01-E24",
+  "EV-UMA-OFF-Kufa-01-E12",
+  "EV-UMA-OFF-Kufa-01-E17",
+  "EV-UMA-OFF-Madina-01-E25",
+  "EV-UMA-OFF-Madina-01-E60",
+  "EV-UMA-OFF-Syria-01-E62",
+  "EV-UMA-OFF-genera-01-E12",
+  "EV-UMA-OFF-genera-01-E58",
+  "EV-UMA-OFF-genera-01-E81",
+  "EV-UMA-OFF-genera-02-E15",
+  "EV-UMA-OFF-genera-02-E20",
+  "EV-UMA-OFF-genera-02-E23",
+  "EV-UMA-OFF-genera-02-E27",
+  "EV-UMA-OFF-genera-02-E48",
+  "EV-UMA-OFF-genera-02-E50",
+  "EV-UMA-OFF-genera-02-E55",
+  "EV-UTH-DIS-Basra-01-E01",
+  "EV-UTH-DIS-Kufa-01-E09",
+  "EV-UTH-DIS-Kufa-01-E18",
+  "EV-UTH-DIS-Kufa-01-E26",
+  "EV-UTH-DIS-Madina-01-E05",
+  "EV-UTH-DIS-Madina-01-E63",
+  "EV-UTH-DIS-Madina-01-E77",
+  "EV-UTH-DIS-Madina-02-E28",
+  "EV-UTH-DIS-Madina-02-E35",
+  "EV-UTH-DIS-Madina-04-E05",
+  "EV-UTH-DIS-Madina-04-E31",
+  "EV-UTH-DIS-Madina-04-E33",
+  "EV-UTH-DIS-Madina-04-E41",
+  "EV-UTH-DIS-Madina-05-E17",
+  "EV-UTH-DIS-Madina-05-E20",
+  "EV-UTH-DIS-Madina-05-E54",
+  "EV-UTH-DIS-Madina-05-E55",
+  "EV-UTH-DIS-Syria-01-E01",
+  "EV-UTH-DIS-Syria-01-E04",
+  "EV-UTH-DIS-Syria-01-E05",
+  "EV-UTH-DIS-Syria-01-E06",
+  "EV-UTH-DIS-Syria-01-E12",
+  "EV-UTH-DIS-genera-01-E13",
+  "EV-UTH-DIS-genera-01-E16",
+  "EV-UTH-DIS-genera-01-E17",
+  "EV-UTH-FIS-01-E01",
+  "EV-UTH-FIS-01-E15",
+  "EV-UTH-FIS-01-E28",
+  "EV-UTH-FIS-01-E43",
+  "EV-UTH-FIS-01-E47",
+  "EV-UTH-FIS-02-E16",
+  "EV-UTH-FIS-02-E22",
+  "EV-UTH-FIS-02-E37",
+  "EV-UTH-FIS-02-E39",
+  "EV-UTH-FIS-02-E40",
+  "EV-UTH-LEAD-01-E58",
+  "EV-UTH-LEAD-01-E62",
+  "EV-UTH-LEAD-01-E71",
+  "EV-UTH-LEAD-01-E73",
+  "EV-UTH-LEAD-01-E75",
+  "EV-UTH-LEAD-01-E76",
+  "EV-UTH-LEAD-02-E06",
+  "EV-UTH-LEAD-02-E12",
+  "EV-UTH-LEAD-02-E25",
+  "EV-UTH-OFF-Basra-01-E08",
+  "EV-UTH-OFF-Egypt-01-E16",
+  "EV-UTH-OFF-Egypt-01-E26",
+  "EV-UTH-OFF-Kufa-01-E19",
+  "EV-UTH-OFF-Madina-01-E24",
+  "EV-UTH-OFF-Madina-01-E27",
+  "EV-UTH-OFF-Madina-01-E52",
+  "EV-UTH-OFF-Persia-01-E08",
+  "EV-UTH-OFF-Persia-01-E10",
+  "EV-UTH-OFF-Persia-01-E11",
+  "EV-UTH-OFF-Persia-01-E20",
+  "EV-UTH-OFF-genera-01-E03",
+  "EV-UTH-OFF-genera-01-E04",
+  "EV-UTH-OFF-genera-01-E16",
+  "EV-UTH-OFF-genera-01-E29"
+ ]
+}

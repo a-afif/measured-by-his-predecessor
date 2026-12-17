@@ -1,0 +1,44 @@
+{
+ "batch": "R30",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 173,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 53124,
+ "cache_read_input_tokens": 83914,
+ "output_tokens": 25559,
+ "context": 53132,
+ "cost_usd_at_list_price": 0.4766751,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1732,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 25559,
+   "cacheReadInputTokens": 83914,
+   "cacheCreationInputTokens": 53124,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 18,
+ "parts": 2,
+ "characters": 53330,
+ "parts_written": [
+  "R30.part1.jsonl",
+  "R30.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 9 and part 2 has 9. Encounters: part 1 has 12 and part 2 has 12.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R30-03:** I did not log Umar's questioning of Hudhayfa and Uthman ibn Hunayf about the land tax, because no fault is named. I also did not log Ibn Umar's remark about the raised voices of the electors, or the Ibn Abbas exchange. The \"man suggests Abdullah ibn Umar\" telling is split in two. R03991 and R01136 end in a rebuke, but R06095 has only the explanation. Both carry the same `occasion_key`.\n- **R30-04:** It is unclear whether Ibn Masud still held office when he was reported. Aisha's objection gets no answer in the passage, so I logged \"no response reported\".\n- **R30-06:** I logged Talha's apology as \"a request\" and Uthman's answer as \"rebukes\".\n- **R30-07:** The text has gaps, so Sad's offer and Uthman's answer are partly guesswork.\n- **R30-08:** This could be a field matter of war, or Abu Musa could be the person. I logged Jarir and the Kufans as the person, with \"no response reported\" because Umar only had the matter looked into.\n- **R30-09:** I am not sure a routine judgement counts as an encounter, and the ruling is not told. R02366 has one man disputing, R01524 two water-carriers.\n- **R30-10:** The passage does not name the caliph or the speaker, so I took Uthman from the event grouping and set `while_caliph` to \"unclear\".\n- **R30-11:** The Banu Adi request is inferred from Umar's reply. Muhammad ibn Abdullah ibn Jahsh is typed \"other\" because the passage does not show he was a Companion.\n- **R30-12:** I logged no encounter. Amr's request for leave to march on Alexandria is a field matter of war.\n- **R30-13:** R06119 and R03203 are merged into one encounter, because both end in a fixed penalty. They differ on who testified and who flogged, and only R06119 tells the removal.\n- **R30-14:** The passage does not say whether Uthman or someone else speaks, nor what the news was.\n- **R30-16:** I logged no encounter for the people whose grievances Uthman satisfied, because the passages do not describe them.\n- **R30-18:** The kind of person for the Makkan neighbours is a judgement call."
+}

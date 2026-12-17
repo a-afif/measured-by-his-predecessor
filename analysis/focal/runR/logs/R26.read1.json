@@ -1,0 +1,44 @@
+{
+ "batch": "R26",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 283,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 73616,
+ "cache_read_input_tokens": 105707,
+ "output_tokens": 42705,
+ "context": 73624,
+ "cost_usd_at_list_price": 0.7322834,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1742,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 42705,
+   "cacheReadInputTokens": 105707,
+   "cacheCreationInputTokens": 73616,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 18,
+ "parts": 2,
+ "characters": 62477,
+ "parts_written": [
+  "R26.part1.jsonl",
+  "R26.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 9 and part 2 has 9.\n\nEncounters: part 1 has 22 and part 2 has 25, so 47 in all.\n\nCases the sheet did not foresee or that I could not place with confidence:\n- **R26-01:** I could not place the kind of al-Nu'man or Zur'a ibn al-Nu'man, so I used `other`.\n- **R26-02:** I was unsure of Sa'id ibn al-As's kind, because the passage does not say he held office then. I used `other`.\n- **R26-03:** The matter could be read as a complaint about officials or as a criticism of the caliph. I chose the criticism.\n- **R26-04:** Uthman's remark about Abd al-Rahman is not addressed to anyone, and no one is named as carrying the report. I logged it as `rebukes`.\n- **R26-05:** The Copt's request in R05841 reaches Umar only through Amr's letter, whose contents are not given. I logged it as a request, with Amr as the person.\n- **R26-06:**\n  - The passage R09026 holds the whole Mughira case.\n  - The speaker of \"if you make it testimony, stone your companion\" is written \"ala\". I read it as Ali, so that encounter is `unclear` on `while_caliph` and has no response reported.\n  - The outcome for al-Mughira is not told, so I logged `lets pass or pardons`.\n  - R00787 also holds the removal of al-Ala' and Utba's requests. I logged those here, and again in R26-14 from R00784.\n- **R26-06 and R26-11:** The tellings of Abu Bakra's second charge differ. In R26-06 Umar orders him punished with no outcome. In R26-11 Umar leaves him unflogged. I gave both the same `occasion_key` and said so in `cautions`.\n- **R26-07:** Abu Hurayra's dismissal gives no fault, so I logged no encounter for it.\n- **R26-08:** The passage opens mid-speech with no named speaker. I read it as Umar, and what Banu Adi asked is inferred from his reply.\n- **R26-10:** I logged no encounter. Delegations answer Umar's questions and he rules on the captives. His words that they \"do not see\" could be read as a rebuke to them.\n- **R26-12:** It is not clear whom \"flog him\" refers to, Sabra or Jundab. I logged only that Umar looked into the case.\n- **R26-15:** I logged no encounter. Mu'awiya speaks to the Companions at Uthman's request and nothing is put to Uthman.\n- **R26-16:** The contents of the Kufan letter are not given. Uthman ordered al-Anzi stripped, but the passage does not say he was flogged.\n- **R26-17:** The passage does not say who reported Abu Dharr to Uthman.\n- **R26-18:**\n  - The unnamed objectors, Hisham and Umm Salama are separate encounters.\n  - Aisha's has no response.\n  - Amr's earlier exchange about Egypt is joined to his later encounter."
+}

@@ -1,0 +1,18 @@
+{
+ "batch": "O09.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 78,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 55334,
+ "cache_read_input_tokens": 74433,
+ "output_tokens": 12706,
+ "context": 55342,
+ "cost_usd_at_list_price": 0.3560073,
+ "sheet_sha256": "ec850fce35c9089e70275bcfd1186c8a34df2d9e6609fb48fd92dd0d0ee75286",
+ "passages": 58,
+ "written": true,
+ "reply": "I wrote 58 passages (O0465–O0522) to `out.jsonl`, and I coded 2 of them `report`: O0473 and O0491.\n\nI also coded O0503 and O0520 as `poetry_list`, since they leave out verses and a list of teachers. The other 54 are `not_omission`.\n\nTwo calls were judgement calls. I coded O0500 `not_omission`, because the speaker is the father in a quoted letter, not the author talking about his own book. I coded O0520 `poetry_list` even though the one leaving out the list is the quoted Ibn Manda, not Dhahabi himself.\n\nIn the quotes I removed the line-break markers (`~~`) and the found-phrase mark (`⟦`). I kept the original spacing where a prefix stands apart from the word, such as \"ب الكف عن\"."
+}

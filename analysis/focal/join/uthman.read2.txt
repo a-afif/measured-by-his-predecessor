@@ -1,0 +1,4 @@
+uthman read2 | context 119634 | output 19336 | turns 9 | seconds 171 | error False
+--- the reader's report:
+I wrote 94 groups holding 249 entries, and recorded 22 doubts.
+uthman read2: OK | entries 497 | groups 94 | entries in groups 247 | doubts 22

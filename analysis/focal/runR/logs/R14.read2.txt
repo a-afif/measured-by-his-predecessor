@@ -1,0 +1,26 @@
+R14 read2 | context 51818 | output 24621 | cache read 83452 | turns 6 | seconds 165 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9.
+
+Encounters: 14 in part 1 and 9 in part 2, so 23 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R14-01:** Said ibn al-As holds no office and is not named as a Companion, so I put him under `other`.
+- **R14-04:** This event is the least certain.
+  - I logged five encounters: the Egyptians, Ali, Ibn Umar and others, al-Mughira, and a man of Makhzum.
+  - Al-Mughira's reply from Uthman is only implied by his going to the Egyptians, so I used `accepts and changes`. `no response reported` is the other possible reading.
+  - Rows R02597 and R02582 are placed under the Egyptians' encounter, though they only partly show the demands reaching Uthman.
+  - R01445 and R02596 are not logged, because no demand reaches Uthman in them.
+  - Where Uthman asks Ibn Umar for advice (R02601, R02604), I logged no encounter.
+- **R14-05:**
+  - The man is unnamed. I logged his request and, separately, his complaint about Sad.
+  - Umar's two acts, a reasoned answer and then a small gift, followed later by a large gift, I placed under `explains or persuades`.
+- **R14-08:** Al-Ahnaf objects to Umar's remark, not to a decision, and he is not named as a Companion. I used `a measure of the caliph` and `other`.
+- **R14-09:** Kab's advice on the prayer-place was asked for. I logged only Umar taking up Kab's conduct, as two encounters.
+- **R14-10:** The prod with a staff could be read as a blow. I took it with Umar's words as `rebukes`.
+- **R14-14:** R08895 says Uthman dismissed Umayr with no request, which differs from R01296 and R01297. I did not log it as an encounter.
+- **R14-15:** The passage does not say who "they" are who complain, so I took them as the people of Syria who owed the tax.
+- **R14-16:** Uthman himself raises the matter with al-Abbas and asks for his help. I treated it as no encounter.
+- **R14-17:** R08704 does not say whether Umar asked al-Firuzan for advice, so I logged it as unasked.
+--- the check:
+R14 read2: OK | events 18 | with an encounter 12 | encounters 22 | quotations exact 22, near 0, not found 0 | warnings 0

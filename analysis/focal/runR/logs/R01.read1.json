@@ -1,0 +1,44 @@
+{
+ "batch": "R01",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 274,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 76488,
+ "cache_read_input_tokens": 113530,
+ "output_tokens": 40179,
+ "context": 76496,
+ "cost_usd_at_list_price": 0.7192942,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1742,
+   "outputTokens": 18,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 40179,
+   "cacheReadInputTokens": 113530,
+   "cacheCreationInputTokens": 76488,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 13,
+ "parts": 2,
+ "characters": 74262,
+ "parts_written": [
+  "R01.part1.jsonl",
+  "R01.part2.jsonl"
+ ],
+ "reply": "Part 1 has 6 lines and 12 encounters. Part 2 has 7 lines and 16 encounters. That makes 13 lines and 28 encounters in all.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R01-01:** I coded Umar's answer to the Muhajirun as `accepts and changes`. He approves their idea and adds his own plan. R06845 also has a later clause I could not place.\n- **R01-03:** The reading is uncertain. Malik ibn Aws asking to be excused from the task is logged as a request, and Umar's answer as `declines`. The Abbas and Ali dispute is `no response reported`, because the passages are cut before any ruling.\n- **R01-04:**\n  - Al-Mughira's request is coded `rebukes`, since Umar calls him a sinner and then appoints him, and the later value in list D applies.\n  - I logged a second encounter with the Kufans, whom Umar questions about a strong or a weak governor (R00972).\n  - I did not log Umar asking al-Mughira whether he would return to what he was accused of.\n- **R01-05:** The man beaten a hundred lashes appears in only three tellings. Umar's order to retaliate was settled with money, so I coded it `penalises or exiles`. This is a doubtful call.\n- **R01-07:** I joined the tellings that give different reasons for Khalid's removal (a gift to al-Ash'ath, or a statement of his) into one encounter. Khalid's later dealings over his wealth are three more encounters, one of them with an unnamed man.\n- **R01-08:** R09477 differs from the other tellings. In it Uthman sends Said back to Kufa, while elsewhere he gives way to the Kufans. I logged it as a separate encounter. Placing the Kufans who turned Said back as \"reported by Said\" is also doubtful.\n- **R01-09:** The Marwan entry is doubtful. He refuses Uthman's order, and no reply is told. I took the unnamed senders as the besiegers.\n- **R01-10:** In both tellings Umar sends for the husband and has Ka'b judge. I coded the response to the woman as `accepts and changes`, though a case could be made for `no response reported`.\n- **R01-12:** The passage names no caliph and no speaker, so I logged no encounter.\n- **R01-13:** I did not log al-Mughira going to Umar, because he is not said to ask for anything. Ammar's case is logged as two encounters: the Kufans' complaint with `no response reported`, and Ammar's request to be relieved with `accepts and changes`."
+}

@@ -1,0 +1,528 @@
+Caliph: Umar ibn al-Khattab. Part 1 of 4 of the list. Entries in this part: 102.
+
+[JU280] Abu Abdullah (Abbad says he heard it was Nafi ibn al-Harith ibn Kalada)
+  key: abu-abdullah-asks-umar-for-tigris-land
+  told: Abu Abdullah asks Umar for land on the bank of the Tigris. Umar writes to Abu Musa to give it to him, provided it is not land bearing the tribute or watered by tribute water.
+  words quoted: «فإن لم تكن أرض جزية ولا أرضا يجري إليها ماء جزية فأعطها إياه»
+
+[JU160] Abu Abd Allah al-Jadali
+  key: abu-abd-allah-al-jadali-lineage-before-umar
+  told: A dispute over the claim of Abu Abd Allah to belong to the Adwan was brought to Umar. He asked the man and then the Adwan, who said he was one of the middle of them, and Umar left him among them.
+  words quoted: «فسألهم فقالوا: من أوسطنا، فأقره عمر رضي الله عنه منهم»
+
+[JU248] Abdullah ibn Umar
+  key: umar-and-ibn-umar-on-his-thin-daughter
+  told: Seeing a thin girl, Umar learns she is his son Abdullah's daughter. Abdullah says Umar has held back what he has; Umar answers that Abdullah has only his share among the Muslims.
+  words quoted: «لا والله ما لك عندي إلا سهمك في المسلمين»
+
+[JU158] Abd Allah ibn Umar
+  key: umar-diwan-ibn-umar-objects-to-usama-rank
+  told: Abd Allah ibn Umar objected that Usama was given four thousand and himself three thousand, though he had been present where Usama was not. Umar said he added to Usama because he and his father were dearer to the Prophet.
+  words quoted: «زدته لأنه كان أحب إلى رسول الله صلى الله عليه وسلم منك، وكان أبوه أحب إلى رسول الله صلى الله عليه وسلم من أبيك»
+
+[JU269] Abdullah ibn Umar
+  key: umar-diwan-ibn-umar-objects-to-usama-share
+  told: Abdullah ibn Umar objected that he had three thousand while Usama had four thousand, though he had been present where Usama was not. Umar said he added to Usama because Usama and his father were dearer to the Messenger.
+  words quoted: «زدته لأنه كان أحب إلى رسول الله صلى الله عليه وسلم منك»
+
+[JU293] Abd Allah ibn Umar
+  key: umar-ibn-umar-asks-why-not-appoint
+  told: Ibn Umar asks Umar what keeps him from appointing a successor, meaning one of the men named. Umar answers that he dislikes bearing it both alive and dead.
+  words quoted: «قال أكره أن أتحملها حيا وميتا»
+
+[JU306] Abd Allah ibn Umar
+  key: umar-ibn-umar-urges-appointing-successor
+  told: After Umar was stabbed, Ibn Umar says it would cost him nothing to strive and appoint a man. Umar answers sharply, asks how he could answer his Lord for appointing one whose faults he knew, and says he will return it to the One who gave it.
+  words quoted: «كلا والذي نفسي بيده لأردنها إلى الذي دفعها إلي»
+
+[JU141] Abdullah ibn Umar
+  brought to the caliph by: those who told Umar who had passed the dead woman
+  key: umar-questions-ibn-umar-on-dead-woman
+  told: Umar asks who passed a dead Muslim woman lying on the road and is told Abdullah ibn Umar was among them. He calls him and blames him; Abdullah says no one told him, and Umar says he feared there was no good in him.
+  words quoted: «لقد خشيت أن لا يكون فيك خير»
+
+[JU323] Abdullah ibn Umar
+  key: umar-register-abdullah-ibn-umar-objection
+  told: Abdullah ibn Umar says that Umar gave him three thousand and Usama four thousand though he had seen what Usama had not. Umar answers that Usama and his father were dearer to the Messenger of God than he and his father.
+  words quoted: «زدته لأنه كان أحب إلى رسول الله صلى الله عليه وسلم منك، وكان أبوه أحب إلى رسول الله صلى الله عليه وسلم من أبيك»
+
+[JU047] Abd Allah ibn Umar
+  key: umar-register-ibn-umar-objects-usama-stipend
+  told: Ibn Umar tells his father that he gave Usama a larger stipend than him although he had been present where Usama was not. Umar answers that Usama, and his father before him, were dearer to the Messenger of God.
+  words quoted: «زدته لأنه كان أحب إلى رسول الله صلى الله عليه وسلم منك»
+
+[JU143] Abdullah ibn Umar
+  key: umar-urged-to-name-successor
+  told: Abdullah ibn Umar, with Umar dying, urges him to name a successor over the community of Muhammad. Umar answers that if he names one, Abu Bakr did, and if he leaves them, the Messenger of God left them.
+  words quoted: «إن أستخلف عليهم فقد استخلف عليهم أبو بكر، وإن أتركهم فقد تركهم رسول الله صلى الله عليه وسلم»
+
+[JU092] Abdullah ibn Umar, son of Umar
+  key: umar-stipend-abdullah-ibn-umar-usama
+  told: Abdullah asks his father why he gave Usama a thousand more than himself. Umar answers that Usama's father was dearer to the Prophet than Abdullah's father, and Usama dearer than Abdullah.
+  words quoted: «إن أبا أسامة كان أحب إلى رسول الله صلى الله عليه وسلم من أبيك»
+
+[JU066] Abd Allah ibn Masud
+  brought to the caliph by: A group of men who went to Umar for redress
+  key: ibn-masud-flogs-qurashi-man
+  told: Ibn Masud flogged a Qurashi man forty found with a woman in her wrap without proof of more, and showed him to the people. Some went to Umar to complain; Umar asked Ibn Masud, who told what he had done, and Umar approved his judgement.
+  words quoted: «وعرفته للناس قال: أرأيت ذلك ؟ قال: نعم قال: نعم ما رأيت»
+
+[JU099] Abdullah ibn Mas'ud
+  brought to the caliph by: a group who sought redress for the flogged pair; the families of the man and the woman
+  key: umar-and-ibn-masud-forty-lashes-complaint
+  told: Ibn Mas'ud flogged a man and a woman found in one garment, forty each. Their people went to Umar to seek redress; Umar met him, asked if that was his judgement, and heard yes. The people saw he was asking his opinion.
+  told also: The families of the flogged pair complained to Umar about Ibn Mas'ud's flogging of forty each. Umar asked Ibn Mas'ud, who said he had done it as he saw fit, and Umar said it was well judged.
+  words quoted: «فأخبره بالقصة فقال لعبد الله: «كذلك رأيت»، قال: نعم» | «قال: «أو رأيت ذلك؟» قال: نعم قال: «نعما ما رأيت»»
+
+[JU340] Abdullah ibn Abi Rabia and those who spoke to Umar for him
+  key: ibn-abi-rabia-horses-in-madinah
+  told: Abdullah ibn Abi Rabia keeps horses in Madinah and Umar forbids it. People speak to Umar to allow him. Umar refuses unless he brings their fodder from outside Madinah, and Abdullah then brings it from his land in Yemen.
+  words quoted: «لا آذن له إلا أن يجيء بعلفها من غير المدينة»
+
+[JU324] a bedouin
+  key: bedouin-asks-umar-for-a-mount
+  told: A bedouin asks Umar to mount him because his camel is sore. Umar first says it has no sore, the man leaves in verse, and Umar prays for forgiveness, calls him back and mounts him.
+  words quoted: «فقال: اللهم اغفر لي! ثم دعا الأعرابي فحمله»
+
+[JU348] a Bedouin
+  key: bedouin-objects-to-umars-hima
+  told: A Bedouin objects that their land was fought for and accepted Islam, and asks why Umar closes it off. After a silence Umar says the wealth and the servants are God's, and he closes land only for the horses and camels carried in God's cause.
+  words quoted: «المال مال الله، والعباد عباد الله، والله لولا ما أحمل عليه في سبيل الله ما حميت من الأرض شبرا في شبر»
+
+[JU120] a bedouin, and a man of Banu Tha'laba
+  key: umar-hima-bedouin-asks-why-protect-land
+  told: A bedouin asks why Umar closes to others land for which they fought and which they accepted Islam on. Umar bows his head, then says the wealth and the land are God's and the land is kept for the animals used in God's way.
+  words quoted: «المال مال الله، والعباد عباد الله، والله لولا ما أحمل عليه في سبيل الله ما حميت من الأرض شبرا في شبر»
+
+[JU030] Ubada ibn al-Nu'man
+  key: banu-taghlib-terms-umar
+  told: Ubada tells Umar that Banu Taghlib are strong and face the enemy, and advises giving them something. Umar makes peace with them: they will not baptise their children and will pay double alms.
+  words quoted: «فصالحهم على أن لا يغمسوا أحدا من أولادهم في النصرانية ويضاعف عليهم الصدقة»
+
+[JU172] a Bedouin woman with sons
+  key: bedouin-woman-complains-of-collector-muhammad-ibn-maslama
+  told: The woman asks Umar to speak for her to the collector. Umar gives her a camel with flour and oil, then two more camels at Khaybar, and says he has ordered her dues paid.
+  words quoted: «ثم دعا لها بجمل فأعطاها دقيقا وزيتا، وقال: خذي هذا حتى تلحقينا بخيبر»
+
+[JU079] A man of the delegation of Abd al-Qays
+  key: abd-al-qays-delegation-man-praises-umar
+  told: While Umar dozed during the hearing of the delegation, one of them said he had never seen a better man. Umar woke, asked whether the man had seen Abu Bakr, and on hearing no, told him he would have been bereaved of him had he seen him.
+  words quoted: «أكنت رأيت أبا بكر الصديق رضي الله عنه قال لا فقال أما والله لو كنت رأيته لثكلت بك»
+
+[JU164] Abd al-Rahman ibn Hatib
+  key: abd-al-rahman-ibn-hatib-reports-slave-to-umar
+  told: When Abd al-Rahman ibn Hatib came and told Umar of the woman, Umar said to him that he was a man who brings no good. He then took up the case.
+  words quoted: «فأتيت عمر رضي الله عنه فأخبرته، فقال: مثلك الرجل لا يأتي بخير»
+
+[JU343] Abd al-Rahman, Umar's son
+  brought to the caliph by: an umm walad of Abd al-Rahman
+  key: umar-and-son-abu-isa-complaint
+  told: A woman, an umm walad of Abd al-Rahman, complains to Umar that he does not feed or clothe her, calling him Abu Isa. Umar sends for his son, then asks him whether Isa has a father.
+  words quoted: «يكتنى أبا عيسى هل لعيسى من أب»
+
+[JU095] Abd al-Rahman ibn Awf
+  key: abd-al-rahman-advises-umar-speak-in-madinah
+  told: At the pilgrimage Umar wished to speak at Mina about what people were saying. Abd al-Rahman advises him to go back to Madinah and speak there; Umar hurries to Madinah and addresses the people.
+  words quoted: «فارجع إلى دار الهجرة والإيمان، فتكلم فيستمع كلامك، فأسرع فقدم المدينة فخطب الناس»
+
+[JU370] Abd al-Rahman ibn Awf
+  key: umar-and-the-division-of-conquered-lands
+  told: After Umar said sharing the lands was not a good view, Abd al-Rahman asked what then was the view, since the land and its people were what God had given them. Umar said it was as he said but he did not hold it, and gave his reasons.
+  words quoted: «ما هو إلا كما تقول ولست أرى ذلك والله لا يفتح بعدي بلد»
+
+[JU215] Abd al-Rahman ibn Awf
+  key: umar-keeps-quraysh-from-jihad
+  told: Abd al-Rahman asked why Umar kept them from jihad. Umar said that his keeping silent and not answering was better for him than answering, and then spoke of the pledge to Abu Bakr.
+  words quoted: «لأن أسكت عنك فلا أجيبك خير لك من أن أجيبك»
+
+[JU144] Abd al-Rahman ibn Awf
+  key: umar-offers-abd-al-rahman-succession
+  told: Umar says he wishes to entrust the matter to Abd al-Rahman, who says he will accept only if consulted and, hearing he is not, says he will never enter it. Umar asks for his silence and turns to name the group of six.
+  words quoted: «فهب لي صمتا حتى اعهد الى النفر الذين توفى رسول الله ص وهو عنهم راض»
+
+[JU036] Abd al-Rahman ibn Awf and the men of opinion among the Companions
+  key: umar-sirar-persia-advice
+  told: Umar camps at Sirar meaning to lead the army to Persia. The men of opinion, and in one telling Abd al-Rahman, advise him to stay and send another man. Umar tells the people he has decided to stay and send a man.
+  words quoted: «يا ايها الناس إني إنما كنت كرجل منكم حتى صرفني ذوو الرأي منكم عن الخروج فقد رأيت أن أقيم وأبعث رجلا»
+
+[JU373] Bajila, with Jarir as their spokesman
+  key: bajila-ask-relief-from-arfaja
+  told: When Bajila asked to be relieved of Arfaja, Umar said he would not relieve them of the one earliest in migration and Islam. He then asked them to consider what they said and, when they asked for a man of their own, sent for Arfaja.
+  words quoted: «لا أعفيكم من أقدمكم هجرة وإسلاما، وأعظمكم بلاء وإحسانا»
+
+[JU150] a man of the People of the Book, called a Jew or a Christian in the rows
+  brought to the caliph by: Awf ibn Malik
+  key: awf-ibn-malik-and-dhimmi-who-pushed-woman
+  told: Awf reports that the man had pushed a Muslim woman off her mount and assaulted her. After Umar questions the woman and her kin, Umar has the man crucified, saying this was not what they had agreed in the treaty.
+  words quoted: «فأمر عمر باليهودي فصلب، وقال: ما على هذا صالحناكم»
+
+[JU263] Abu Bakra
+  key: mughira-accused-of-adultery-at-basra
+  told: After his flogging Abu Bakra declared that al-Mughira was an adulterer. Umar said to apply the punishment to him; the passage does not say it was carried out.
+  words quoted: «فقال عمر، حدوه، فقال على أن جعلتها شهادة فارجم صاحبك»
+
+[JU273] Abu Bakra
+  key: mughira-accused-of-adultery-at-basra
+  told: After his flogging Abu Bakra said again that al-Mughira was an adulterer. Umar thought to repeat the punishment on him, but after Ali spoke he left him, and he was not flogged.
+  words quoted: «فهم عمر أن يعيد عليه الحد، فقال علي: «إن جلدته فارجم صاحبك، فتركه فلم يجلد»
+
+[JU213] Abu Bakra
+  key: umar-shares-wealth-of-officials
+  told: Abu Bakra declined to share his wealth with Umar, saying that if the wealth was God's it was not lawful to take part and leave part. Umar said he must be a believer who does not defraud or a lying hypocrite; Abu Bakra said he was a believer.
+  words quoted: «فقال له عمر إما أن تكون مؤمنا لا تغل أو منافقا أفك»
+
+[JU188] Abu Bakra and the other officials named, such as al-Hajjaj ibn Atik and Juz ibn Muawiya
+  key: umar-shares-wealth-of-officials
+  told: Umar takes half of the wealth of these men. Abu Bakra says he fell short in nothing; Umar answers that his brother is over the treasury and gives him money to trade with. One telling says he took ten thousand from Abu Bakra.
+  words quoted: «فقاسم عمر هؤلاء الذين ذكرهم أبو المختار شطر أموالهم حتى أخذ نعلا وترك نعلا»
+
+[JU233] Abu Bakra, Nafi ibn al-Harith and Shibl ibn Mabad, who testified against al-Mughira
+  key: mughira-accused-by-witnesses-basra
+  told: After the witnesses give their testimony against al-Mughira, Umar has the three who testified fully flogged. Ziyad, whose testimony fell short, is not flogged; Umar then sends them back to their town.
+  words quoted: «فتنح، وأمر بالثلاثة فجلدوا الحد، وقرأ: فإذ لم يأتوا بالشهداء فأولئك عند الله هم الكاذبون»
+
+[JU262] Abu Bakra, Shibl ibn Ma'bad and Nafi', who testified against al-Mughira
+  key: mughira-accused-of-adultery-at-basra
+  told: Having testified against al-Mughira, the three were flogged on Umar's order when Ziyad did not testify to the act.
+  words quoted: «ويقال لم يشهد بشيء فأمر عمر بالثلاثة فجلدوا، فقال شبل أتجلد شهود الحق وتبطل الحد»
+
+[JU272] Abu Bakra, Shibl ibn Ma'bad and Nafi', who testified against al-Mughira
+  key: mughira-accused-of-adultery-at-basra
+  told: When Ziyad would not testify to the act, Umar said the three should be punished, and they were flogged.
+  words quoted: «فقال عمر: «الله أكبر، حدوهم، فجلدوهم»»
+
+[JU250] Bilal
+  key: bilal-admonishes-umar-in-syria
+  told: In Syria, with the commanders present, Bilal tells Umar that he answers to God and that the people around him eat only the flesh of birds. Umar says he spoke truly and will not rise until a measure of grain, vinegar and oil for each Muslim is guaranteed.
+  words quoted: «لا أقوم من مجلسي هذا حتى تكلفوا لي لكل رجل من المسلمين بمدي بر وحظهما من الخل والزيت»
+
+[JU163] the black slave woman freed by Hatib's will
+  brought to the caliph by: Abd al-Rahman ibn Hatib
+  key: hatib-slave-woman-pregnant-before-umar
+  told: Hatib's son told Umar that the woman was with child by fornication. Umar questioned her and asked Ali, Abd al-Rahman and Uthman. On Uthman's view that she did not know it was forbidden, he flogged her and sent her away.
+  words quoted: «فضربها أدنى الحد من مائة جلدة وغربها عاما»
+
+[JU110] Bilal and his companions
+  key: bilal-asks-division-of-conquered-villages
+  told: Bilal and his companions urged Umar to divide the villages taken by force and take his fifth. Umar refused, saying it was the principal wealth and he would keep it for the Muslims, then asked God to spare him Bilal and his people.
+  words quoted: «هذا عين المال، ولكني أحبسه فيما يجري عليهم وعلى المسلمين»
+
+[JU284] Bilal ibn al-Harith al-Muzani
+  key: umar-takes-back-bilal-muzani-land-grant
+  told: Umar tells Bilal that the large land grant the Prophet gave him is more than he can work, and asks him to give back the part he cannot. Bilal refuses; Umar swears he will, and takes from him what he could not tend and divides it among the Muslims.
+  words quoted: «فقال عمر والله لتفعلن فأخذ منه ما عجز عن عمارته فقسمه بين المسلمين»
+
+[JU065] Bilal ibn Rabah and those who wished to divide the Sawad, among them Abd al-Rahman ibn Awf
+  key: umar-sawad-not-divided-bilal
+  told: When Umar consulted the people on the Sawad, most, with Bilal the most urgent, wanted it divided, while Umar meant to leave it. After he prayed to be spared Bilal and his companions, he found a verse and argued from it that later Muslims must share, and all agreed to leave it.
+  words quoted: «فقد وجدت حجة في تركه وأن لا أقسمه قول الله»
+
+[JU156] the Banu Adi
+  key: umar-diwan-banu-adi-ask-higher-place
+  told: The Banu Adi asked Umar to place himself higher in the register. He refused, giving his reason: the order follows nearness to the Prophet, and works count before lineage.
+  words quoted: «بخ بخ بني عدي أردتم الأكل على ظهري وأن أهب حسناتي لكم: لا والله حتى تأتيكم الدعوة»
+
+[JU266] Banu Adi, the clan of Umar
+  key: umar-diwan-banu-adi-precedence
+  told: The speaker rejects Banu Adi's wish to eat from his back and to have his good deeds given them. He says they will be called in their turn by the register, and gives his reason: merit comes only through Muhammad.
+  words quoted: «أردتم الأكل على ظهري وأن أهب حسناتي لكم: لا والله حتى تأتيكم الدعوة»
+
+[JU049] the Banu Adi, Umar's clan
+  key: umar-register-banu-adi-ask-precedence
+  told: The passage opens with Umar's reply to the Banu Adi, who wanted to be placed early in the register. He refuses to give them his merit, says they will be called in their turn, and speaks of the two companions whose path he follows.
+  words quoted: «بخ بخ بني عدي أردتم الأكل على ظهري وأن أهب حسناتي لكم»
+
+[JU320] Banu Adi, his own clan
+  key: umar-register-banu-adi-place
+  told: Umar tells Banu Adi they wished to eat on his back and have him give them his good deeds. He says they will be called in their turn and gives his reason: rank comes through Muhammad and deeds, not descent.
+  words quoted: «لا والله حتى تأتيكم الدعوة، وأن يطبق عليكم الدفتر»
+
+[JU106] Banu Shababa, a clan of Fahm
+  brought to the caliph by: Sufyan ibn Abdallah al-Thaqafi
+  key: banu-shababa-honey-levy
+  told: Banu Shababa refused to pay Sufyan, Umar's appointee, the honey levy they had paid the Prophet, and Sufyan wrote to Umar. Umar answered that honey is a gift of rain from God and told him to protect their valleys if they paid as before, or else leave them.
+  words quoted: «فإن أدوا إليك ما كانوا يؤدون إلى رسول الله صلى الله عليه وسلم فاحم لهم وادييهم»
+
+[JU253] the delegation of Banu Taghlib
+  key: taghlib-jizya-doubled-sadaqa
+  told: Umar told the Taghlib delegation to pay the jizya. They refused the name and threatened to go to Roman land. He answered sharply and threatened them, then agreed that they might call the payment what they liked.
+  words quoted: «فقال: أما نحن فنسميه جزاء، وسموه أنتم ما شئتم»
+
+[JU202] men of Banu Thalaba
+  key: banu-thalaba-object-to-protected-pasture
+  told: Men come to Umar saying their land, fought for in the Jahiliyya and held in Islam, has been made a protected pasture. Umar says the lands are God's, protected for the animals of God's wealth, and that he will not change it; he twists his moustache.
+  words quoted: «البلاد بلاد الله تحمى لنعم مال الله وما أنا بفاعل»
+
+[JU148] a man of Banu Tamim flogged by Abu Musa for drinking wine
+  key: tamimi-complains-of-abu-musa-shaming-punishment
+  told: The man tells Umar he thought of striking Abu Musa, joining the unbelievers, or asking Umar to send him to Syria. Umar weeps, says wine is not like adultery, and gives him a robe, a mount and two hundred dirhams.
+  words quoted: «وكساه عمر رضي الله عنه حلة وحمله وأعطاه مائتي درهم»
+
+[JU282] Ibn Abbas
+  key: umar-money-heap-ibn-abbas-uthman
+  told: Umar gives Uthman and Ibn Abbas a heap of money to divide. Ibn Abbas asks whether a shortfall would be made good to them, and says the Prophet would have acted differently. Umar answers by recalling the days of hardship, then weeps and says he wishes to leave office quits.
+  words quoted: «أين كان هذا ومحمد صلى الله عليه وسلم وأصحابه يأكلون القد»
+
+[JU362] al-Abbas ibn Abd al-Muttalib
+  key: umar-demolishes-abbas-house-for-mosque
+  told: When Umar pulled down houses to widen the Sacred Mosque, al-Abbas asked why he was demolishing his house. Umar said it was to widen the mosque, and asked who would witness al-Abbas's report of the Prophet's saying; men did, and al-Abbas gave up the house for God.
+  words quoted: «فقال له تهدم داري قال لأوسع بها في المسجد الحرام»
+
+[JU069] Ibn Abbas and the kin of the Prophet ("us")
+  key: kin-of-prophet-ask-umar-for-whole-near-kin-share
+  told: Ibn Abbas writes that Umar called the kin to take part of the share of the near kin for marrying their unmarried, paying debts and serving their dependants. They refused and asked that he hand all of it to them; he refused.
+  words quoted: «فأبينا عليه إلا أن يسلمه لنا كله، وأبى ذلك علينا»
+
+[JU003] Al-Abbas and Ali, with Uthman, Abd al-Rahman, al-Zubayr and Sa'd urging judgement
+  key: umar-malik-ibn-aws-grant-and-abbas-ali-dispute
+  told: Al-Abbas asks Umar to judge between him and Ali, and the group present urges the same. Umar puts them on oath about the Prophet's words and what he did with the fay. The passages as given tell no ruling.
+  words quoted: «فقال عمر: اتئدوا، أنشدكم بالله الذي بإذنه تقوم السماء والأرض، هل تعلمون أن رسول الله صلى الله عليه وسلم قال»
+
+[JU230] The delegation of Basra, led by Abu Musa al-Ash'ari
+  key: basra-delegation-asks-umar-for-allowance
+  told: At Abu Musa's urging the delegates asked Umar to fix allowances for them from the treasury. Umar asked whether they were not content with what he was content with; they answered, and he then fixed two sheep and two jaribs a day for Abu Musa, with instructions.
+  words quoted: «فنكث على الأرض ساعة، ثم رفع رأسه فقال لأبي موسى: نعم فإني قد فرضت لك كل يوم من بيت المال شاتين وجريبين»
+
+[JU133] Abu Ubayda ibn al-Jarrah
+  key: umar-calls-abu-ubayda-out-of-the-plague
+  told: In the plague year Umar writes to Abu Ubayda to come to him. Abu Ubayda declines to leave his troops and asks to be released. Umar weeps, then writes telling him to move the people to higher ground, and Abu Ubayda does.
+  words quoted: «فارفعهم إلى أرض مرتفعة نزهة فلما أتاه كتابه دعاني فقال»
+
+[JU371] Abu Ubayda ibn al-Jarrah, commander in Syria
+  key: umar-and-the-division-of-conquered-lands
+  told: Abu Ubayda wrote that the Muslims asked the cities and lands be divided among them and that he had refused until he heard from Umar. Umar replied from the Quran that the land stays with its people, who pay the jizya.
+  words quoted: «فأقر ما أفاء الله عليك في أيدي أهله واجعل الجزية عليهم بقدر طاقتهم»
+
+[JU339] Ubayy ibn Kab
+  key: umar-tests-reciters-of-inheritance-verse
+  told: Umar has a group recite the verse of inheritance and tells each he is lying. Ubayy answers that Umar is the one lying. Umar weeps and says he only wished to see whether anyone was left who denies a wrong.
+  words quoted: «إنما نظرت هل بقي أحد ينكر منكرا»
+
+[JU190] Ubayy ibn Kab
+  key: umar-whips-ubayy-crowd-following
+  told: Umar sees a crowd around Ubayy ibn Kab, who is speaking to them or walking with them, and strikes him with the whip. Ubayy asks him to consider what he does; Umar says he does it on purpose, as it is a trial for the followed and a humbling for the follower.
+  words quoted: «فإني على عمد أصنع، أما تعلم أن هذا الذي تصنع فتنة للمتبوع مذلة للتابع»
+
+[JU081] The chiefs of the Sawad, among them Ibn al-Rufayl
+  key: sawad-chiefs-fear-enslavement
+  told: The chiefs of the Sawad told Umar of their suffering under the Persians and their gladness at the Muslims, and said they had heard he meant to enslave them. Umar offered them Islam or the jizya; they chose the jizya.
+  words quoted: «فقال عمر فالآن إن شئتم فالإسلام وإن شئتم فالجزية فاختاروا الجزية»
+
+[JU043] the commander of an army sent towards the Jabal
+  key: army-commander-forces-man-into-river-dismissed-by-umar
+  told: The commander forced a man into a cold river to find a ford, and the man died. When Umar learned of it in the market of Madinah, he sent for the commander, dismissed him, said he would have exacted retaliation but for it becoming a rule, and that he would never work for him.
+  words quoted: «وبعث إلى أمير ذلك الجيش فنزعه»
+
+[JU082] The commanders of the armies of Syria
+  brought to the caliph by: Bilal
+  key: bilal-complains-of-syrian-commanders-food
+  told: Bilal told Umar that the Syrian commanders ate only bird meat and fine bread, which ordinary people could not have. Umar said he spoke truly and would not leave his seat until they guaranteed each Muslim a daily ration; they undertook it.
+  words quoted: «فقال عمر صدق لا أقوم من مجلسي هذا حتى تكفلوا لي لكل رجل من المسلمين بمدي بر وحظهما من الزيت والخل»
+
+[JU245] a companion of Qabisa ibn Jabir on the pilgrimage
+  key: umar-whips-over-remark-on-ihram-gazelle-ruling
+  told: A companion of Qabisa said that Umar could not give the ruling until he asked the man beside him. Umar heard him and struck him with the whip.
+  words quoted: «إن أمير المؤمنين لم يحسن أن يفتيك حتى سأل الرجل فسمع عمر كلامه»
+
+[JU051] a man of his companions carrying a shield of grapes
+  brought to the caliph by: a man of the protected non-Muslim people (ahl al-dhimma)
+  key: umar-jabiya-grapes-dhimmi-complaint
+  told: A dhimmi tells Umar that the people have hurried to take his grapes. Umar goes out, meets a companion carrying grapes and says 'You too?'. The man says hunger has struck them. Umar turns away and orders the vineyard owner paid the grapes' value.
+  words quoted: «فانصرف عمر فأمر لصاحب الكرم بقيمة عنبه»
+
+[JU285] a company of men who gather and pray for the Muslims and for the governor, with their leader
+  brought to the caliph by: a governor of Umar, not named
+  key: umar-whips-leader-of-praying-company
+  told: A governor writes to Umar that some men gather and pray for the Muslims and the governor. Umar summons them, has a whip made ready, and when they enter strikes their leader with it. The man says they are not the people meant.
+  words quoted: «فلما دخلوا على عمر أقبل على أميرهم ضربا بالسوط»
+
+[JU249] a man who came to Umar in the mosque
+  key: man-tells-umar-people-dislike-him
+  told: A man, called back by Umar, tells him that the people dislike him for his tongue and his stick. Umar raises his hands and prays that God make the people dear to him and him dear to them.
+  words quoted: «فرفع عمر يديه فقال اللهم حببهم إلي وحببني إليهم»
+
+[JU201] Dabba ibn Mihsan
+  key: dabba-complains-of-abu-musa-forty-captives
+  told: Abu Musa wrote to Umar that Dabba had left him angry and without leave. Umar first says to Dabba at the door 'no welcome, no family', then after three exchanges lets him in and hears his complaint of Abu Musa.
+  words quoted: «لا مرحبا ولا أهلا قال فقلت أما المرحب فمن الله وأما الأهل فلا أهل ولا مال»
+
+[JU228] Dabba ibn Mihsan al-Anzi, a man of Basra
+  brought to the caliph by: Abu Musa al-Ash'ari, who wrote to Umar
+  key: dabba-al-anzi-reported-by-abu-musa
+  told: Abu Musa did not enrol Dabba in the delegation, and Dabba left in anger; Abu Musa wrote to Umar about him. Umar summoned him and questioned him, then said he had told the truth and lied, that his lie spoilt his truth, and warned him not to repeat it.
+  told also: Dabba spoke sharply to Abu Musa, who wrote to Umar. Umar had Dabba brought, greeted him coldly, questioned him and had him write his charges. No ruling on Dabba himself is told.
+  words quoted: «فصدق عليه وكذب، فأفسد كذبه صدقه، فإياكم والكذب، فإن الكذب يهدي إلى النار» | «فكتب عمر إلى أبي موسى أن يشخص هذا العنزي إليه فشخص»
+
+[JU058] a dihqan who came from afar about a wrong done to him
+  key: umar-writes-for-dihqan-wronged
+  told: A dihqan travels to Umar about a wrong and tells him his case. Umar writes on a piece of leather that the man must be dealt with justly or he will send someone to do it; the official then gives him justice.
+  words quoted: «لينصفن هذا الدهقان، أو لأبعثن من ينصفه»
+
+[JU062] Abu al-Darda
+  key: abu-darda-asks-leave-for-syria
+  told: Abu al-Darda asked Umar for leave to go to Syria. Umar said he would give leave only if he took up work; Abu al-Darda said he would not, and Umar said he would not give leave. Abu al-Darda said he would go to teach the people.
+  words quoted: «لا آذن لك إلا أن تعمل»
+
+[JU304] Abu al-Darda
+  key: umar-night-visit-to-governors-luxury
+  told: Umar finds Abu al-Darda with no lamp, door or bedding. Abu al-Darda says he had waited long for him and recalls the Prophet's saying that one's share of the world should be like a rider's provision. Umar agrees and they weep together.
+  words quoted: «قال نعم قال فماذا فعلنا بعده يا عمر قال فما زالا يتجاوبان بالبكاء حتى أضحيا»
+
+[JU347] a man of the desert people
+  key: bedouin-objects-to-umars-hima
+  told: A man from the desert people says that they fought for their land in the Jahiliyya and became Muslims on it, and asks why it is now closed off. Umar blows and twists his moustache; no answer is told in this telling.
+  words quoted: «ثم تحمى علينا فجعل عمر ينفخ ويفتل شاربه»
+
+[JU313] the officials who took wine and pigs in the tax and jizya
+  brought to the caliph by: Bilal
+  key: bilal-reports-jizya-taken-in-pigs
+  told: It reaches Umar that people take pigs, and in R06433 wine, in jizya and tax; Bilal says they do so. Umar orders them not to take them, but to have the dhimmis sell them and take the price.
+  words quoted: «لا تأخذوا منهم، ولكن ولوهم بيعها، وخذوا أنتم من الثمن»
+
+[JU247] the man flogged and shaved by Abu Musa
+  key: umar-orders-abu-musa-to-submit-to-retaliation
+  told: The man struck Umar's chest with his shaved hair and spoke sharply; Umar said he spoke truly. Umar added that he would rather all people had this man's firmness than all the spoils.
+  words quoted: «لأن يكون الناس كلهم على مثل صرامة هذا أحب إلي من جميع ما أفاء علينا»
+
+[JU358] the first holders of the grant, men of Juhayna or Muzayna
+  key: idle-granted-land-revived-by-others
+  told: Men who had been given land by the Prophet left it idle, and others revived it. The first holders took the dispute to Umar. He said he would not have taken back a grant of his own or Abu Bakr's, but this one was from the Prophet, and cited the Prophet's saying that whoever revives idle land has the better right.
+  words quoted: «لو كانت قطيعة مني أو من أبي بكر لم أرددها»
+
+[JU132] al-Firuzan
+  key: umar-sets-up-the-diwan
+  told: Al-Firuzan tells Umar that men sent out on an expedition have been paid, and one who stays behind would go unnoticed, and advises a register and explains it. Umar sets up the register.
+  words quoted: «فوضع عمر الديوان»
+
+[JU161] the governor of Homs after Iyad ibn Ghanm (not named in the passage)
+  key: homs-governor-fainting-fits-reported-to-umar
+  told: It was told to Umar that the governor of Homs was seized by fits among his companions. Umar asked him; he said he had been present at the killing of Khubayb and fainted whenever he recalled his prayer. Umar thought the better of him.
+  words quoted: «وسمعت دعوته فو الله ما خطرت على قلبي وأنا في مجلس إلا غشي علي. قال: فزاده عند عمر خيرا»
+
+[JU231] a governor of Umar, named only as 'so-and-so'
+  brought to the caliph by: a man who stood up at the Hajj gathering
+  key: governor-flogged-man-complaint-at-hajj
+  told: At the Hajj gathering a man says Umar's governor flogged him a hundred lashes. Umar asks why he struck him; no proof is given, so Umar tells the man to take retaliation, and the man ransoms himself for two hundred dinars.
+  words quoted: «فلم يأت بحجة فقال: قم فاقتص منه فافتدي منه بمائتي دينار كل سوط دينارين»
+
+[JU152] a man who had become Muslim
+  key: convert-asks-umar-to-lift-kharaj
+  told: A man who has accepted Islam asks Umar to lift the land tax from his land. Umar refuses and gives his reason: the land was taken by force.
+  words quoted: «فضع عن أرضي الخراج، قال: " لا، إن أرضك أخذت عنوة "»
+
+[JU056] a man who had become Muslim and asked to be relieved of kharaj
+  key: umar-kharaj-convert-and-treaty-land
+  told: A man who has accepted Islam asks Umar to lift the kharaj from his land. Umar refuses, saying his land was taken by force.
+  words quoted: «قال: " لا، إن أرضك أخذت عنوة "»
+
+[JU020] Hudhah ibn al-Hamama, a man of Banu Sulaym
+  key: ibn-al-hamama-verses-on-stipend-order
+  told: A man of Sulaym, waiting for his stipend, speaks verses against the order in which men of his people were called. The verses reach Umar, who summons him and asks of his state. Told of a debt, Umar helps him pay it from his own wealth.
+  words quoted: «فأخبره أن عليه دينا فأعانه على دينه من ماله»
+
+[JU297] Abu Hudayr, a man of Lakhm, for Lakhm and Judham
+  key: jabiya-fay-lakhm-judham-objection
+  told: At al-Jabiya Umar says he will give Lakhm and Judham no extra share of the fay. Abu Hudayr objects in the name of justice and equality. Umar gives his reason, then swears he will divide it for them and does so.
+  words quoted: «والله لأقسمن لكم ثم قسم بين الناس فأصاب كل رجل منهم نصف دينار»
+
+[JU325] Hafsa, his daughter and Mother of the Believers
+  key: hafsa-asks-for-share-for-kin
+  told: When much wealth came to Umar, Hafsa asked for her kin's share, citing God's command about relatives. Umar replied that their right is in his own wealth, that this is the Muslims' fay, and told her to rise.
+  words quoted: «أي بنية، إنما حق أقربائي في مالي، فأما هذا ففيء المسلمين، غششت أباك ونصحت لأقربتك، قومي»
+
+[JU078] Hafsa, his daughter, wife of the Prophet
+  key: hafsa-asks-share-of-fay-for-relatives
+  told: When money was brought to Umar, Hafsa came and asked for a share in it for his relatives. He answered that this was the Muslims' common wealth, not his own property, told her she had misled her father, and bade her rise.
+  words quoted: «يا بنية إنما حق أقربائي في مالي فأما هذا ففيء المسلمين غششت أباك ونصحت أقرباءك قومي»
+
+[JU077] Hafsa, for the Muslims and Companions who sent her
+  key: hafsa-carries-request-to-ease-umars-living
+  told: The Muslims, or some Companions, ask Hafsa to tell Umar to ease his living or raise his allowance. Umar tells her she advised her people and deceived her father, and in R03837 gives the Prophet's way as his reason.
+  words quoted: «فقال لها عمر: يا حفصة بنت عمر نصحت قومك وغششت أباك»
+
+[JU145] Hafsa, wife of the Prophet
+  key: hafsa-asks-to-enter-wounded-umar
+  told: Hafsa asks leave to enter; Umar says no, then, when she says she will enter anyway, tells Ibn Abbas to rise, for she is coming in. Seeing him down, she begins to weep and he tells her not to, for only the unbeliever weeps.
+  words quoted: «فلما رأته صريعا ذهبت لتبكي، فقال: لا تبك إنما يبكي الكافر»
+
+[JU187] the men who held the Prophet's grant of land
+  key: umar-land-grant-dispute-developers
+  told: When the grantees turn to Umar against those who revived the land, he says they let them work and eat, then came to raid them. He then offers them a choice: pay for the work and take the land, or pay the value of the soil.
+  words quoted: «تركتموهم يعملون ويأكلون ثم جئتم تغيرون عليهم»
+
+[JU034] al-Ahnaf ibn Qays, speaking for the delegation of Basra
+  key: basra-delegation-ahnaf-umar
+  told: Al-Ahnaf tells Umar that Basra is poor and cramped and asks for more land and provision. Umar grants them land and puts their children on the stipend roll; in one telling he also writes to Abu Musa to dig a canal.
+  words quoted: «فنظر إلى منازلهم التي كانوا بها إلى أن صاروا إلى الحجر فنفلهموه وأقطعهموه»
+
+[JU123] al-Ahnaf, speaking for Banu Tamim
+  key: umar-blames-tamim-ahnaf-answers
+  told: Umar speaks of Banu Tamim and blames them. Al-Ahnaf asks leave and says he has made the blame general, though Tamim include good and bad. Umar says he is right and lets it pass because of the good speech.
+  words quoted: «فعفا بقول حسن فقام الحتات وكان يناوئه»
+
+[JU223] Al-Hurr, who recited a verse to Umar
+  key: hurr-recites-verse-to-umar
+  told: While Umar was angry with the speaker, al-Hurr reminded him of the verse telling the Prophet to take pardon and turn from the ignorant. Umar did not go past the verse.
+  words quoted: «فوالله ما جاوزها عمر رضي الله عنه حتى تلاها عليه، وكان وقافا عند كتاب الله»
+
+[JU137] al-Hurmuzan, who surrendered at Tustar to Umar's judgment
+  key: umar-and-hurmuzan-after-tustar
+  told: Al-Hurmuzan is brought before Umar and asked his excuse for breaking the treaty again and again. He says he fears being killed; Umar says he will kill him, then holds back when he accepts Islam, and sets him an allowance of two thousand.
+  words quoted: «فأمسك عنه عمر وأسلم وفرض له»
+
+[JU039] al-Hurr ibn Qays
+  key: uyayna-ibn-hisn-criticises-umar-hurr-recites-verse
+  told: When Umar was angry enough to strike Uyayna, al-Hurr ibn Qays reminded him of the verse Take pardon and enjoin kindness. Umar did not pass beyond it and held back.
+  words quoted: «فوالله ما جاوزها عمر رضي الله عنه حتى تلاها عليه»
+
+[JU334] Abu Hurayra
+  brought to the caliph by: Qudama ibn Madhun
+  key: qudama-bahrain-wine-umar
+  told: After the flogging Qudama complains of Abu Hurayra to Umar. Umar has them argue before him; Abu Hurayra says he flogged for what he saw. Umar takes no step against Abu Hurayra.
+  words quoted: «قال عمر رضي الله عنه: فقوموا، فقاموا جميعا حتى جلسنا في المسجد، واجتمع عليهم الناس»
+
+[JU336] Abu Hurayra
+  key: qudama-bahrain-wine-umar
+  told: Abu Hurayra, seeing Umar doubt their witness, tells him to send to Hind daughter of al-Walid, Qudama's wife. Umar sends to her and she gives witness against her husband.
+  words quoted: «فأرسل عمر إلى هند بنت الوليد يناشدها، فأقامت الشهادة على زوجها»
+
+[JU169] Abu Hurayra
+  key: umar-abu-hurayra-bahrain-wealth
+  told: Umar, on Abu Hurayra's return from Bahrain, asks how he came by so much money. Abu Hurayra answers that it came from horses, shares and stipends. Umar takes the money from him; one telling adds lashes and a half share.
+  words quoted: «قال: فغرمه اثني عشر ألف درهم»
+
+[JU170] Abu Hurayra
+  key: umar-asks-abu-hurayra-to-work-again
+  told: Umar asks Abu Hurayra to take office again. He refuses and gives his fears. Umar answers that Yusuf asked for office and was better than he.
+  words quoted: «أوليس يوسف خيرا منك وقد سأل العمل»
+
+[JU350] Abu Hurayra
+  key: umar-forbids-hadith-telling-abu-hurayra-kab
+  told: Umar tells Abu Hurayra that he must give up relating hadith from the Messenger of God, or Umar will send him to the land of his people.
+  words quoted: «لتتركن الحديث عن رسول الله صلى الله عليه وسلم أو لألحقنك بأرض الطفيح»
+
+[JU109] Abu Hurayra, governor of Bahrain
+  key: umar-removes-abu-hurayra-bahrain
+  told: Umar charged Abu Hurayra with taking God's money from Bahrain, took twelve thousand from him, removed him and shared his property with him. Abu Hurayra denied being an enemy of God and spoke of horses and their offspring.
+  words quoted: «وولى أبا هريرة الصلاة والأحداث، ثم عزله وقاسمه ماله»
+
+[JU025] Hisham ibn Ikrima, keeper of the Dar al-Nadwa
+  key: umar-whips-hisham-for-satire
+  told: Hisham satirised a man of the Muhajirun. Umar struck him with the whip, saying that he had satirised a man of the Muhajirun.
+  words quoted: «فجعل عمر بن الخطاب رضي الله عنه يعلوه بالدرة»
+
+[JU124] al-Hutat
+  key: umar-blames-tamim-ahnaf-answers
+  told: Al-Hutat asks leave to speak in turn. Umar tells him to sit down, saying their chief al-Ahnaf has spoken enough for them.
+  words quoted: «فعفا بقول حسن فقام الحتات وكان يناوئه»
+
+[JU179] Al-Hutay'a
+  brought to the caliph by: Al-Zibriqan ibn Badr
+  key: umar-hutaya-zibriqan-satire
+  told: Al-Zibriqan brings Al-Hutay'a, saying he lampooned him. Umar asks Hassan, then has him put in a pit. Later he lets him out, warns him and hands him to Al-Zibriqan, who then gives him to the tribe of Ghatafan. R01906 tells only the imprisonment.
+  words quoted: «فأمر به عمر رضي الله عنه فجعل في نقير في بئر»
+
+[JU180] Al-Hutay'a
+  key: umar-hutaya-zibriqan-satire
+  told: From the pit Al-Hutay'a addresses Umar in verse, asking pardon for his small children. Umar has him brought out and tells him to avoid lampooning people and coarse speech.
+  words quoted: «قال: فأخرجه، وقال: «إياك وهجاء الناس» قال: إذن تموت عيالي جوعا»

@@ -1,0 +1,33 @@
+R12 read1 | context 54330 | output 21789 | cache read 90091 | turns 6 | seconds 157 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 1 line, and part 2 has 9 lines.
+
+Encounters: 18 in all. Part 1 has 6, and part 2 has 12.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R12-01:**
+  - R09531 has Uthman call Muhammad a liar, so it is logged as a separate `rebukes` encounter. It shares an `occasion_key` with the main telling, which is logged as `explains or persuades`.
+  - R03002 breaks off and R02968 has short unnamed entrants. I did not log either.
+  - I coded the Marwan demand in R09353 as `a request`.
+  - I put Muhammad ibn Abi Bakr and the intruders under `a critic from the provinces`.
+  - I put Naila under `other` for her offer to remove her veil, which I coded as `a measure of the caliph`.
+- **R12-02:** R06950 names only "a man of Thaqif". I merged it with the Sufyan passages.
+- **R12-03:**
+  - The striking of Ammar has no named subject, so I read it as Uthman.
+  - Aisha's encounter has no response reported.
+  - I merged Amr's two tellings and coded the response as `rebukes`.
+- **R12-04:** The kind of the group is uncertain. I took it from the spokesman and from R01682.
+- **R12-05:**
+  - Ammar's response is coded as `no response reported`, because Uthman only summons him.
+  - I logged a second encounter with Ibn Abi Sarh, for his request to punish Ammar. I coded Uthman's answer as `rebukes`, and that code is uncertain.
+- **R12-06:** I logged only R02334. The other three rows do not show his words reaching Uthman.
+- **R12-07:**
+  - The matter is uncertain. Ali questions Uthman about the letter, and the Companions ask for Marwan. I coded one encounter as `a request` with the response `declines`.
+  - Marwan's office is not stated.
+- **R12-08:** I merged R06908 with R06586, though it may tell a second man. I put the bedouin under `other`.
+- **R12-09:** The speaker is unnamed.
+- **R12-10:**
+  - I took Zumayl as the person, with the men of Abd as `brought_by`.
+  - I did not log a separate encounter for Manzur ibn Sayyar, whom Ibn Darra first names.
+--- the check:
+R12 read1: OK | events 10 | with an encounter 10 | encounters 18 | quotations exact 18, near 0, not found 0 | warnings 0

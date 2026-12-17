@@ -1,0 +1,372 @@
+{
+ "cases": 98,
+ "by_author": {
+  "Umar 1": {
+   "refuses": 8,
+   "firmer": 4,
+   "gentler": 5,
+   "none": 11,
+   "blank": 1,
+   "fixed": 1
+  },
+  "Umar 2": {
+   "refuses": 7,
+   "none": 13,
+   "gentler": 7,
+   "firmer": 3
+  },
+  "Uthman 1": {
+   "none": 32,
+   "gentler": 19,
+   "refuses": 11,
+   "firmer": 4,
+   "blank": 2
+  },
+  "Uthman 2": {
+   "none": 33,
+   "refuses": 15,
+   "gentler": 15,
+   "blank": 3,
+   "firmer": 2
+  }
+ },
+ "agreement": {
+  "response": [
+   0.653,
+   0.522
+  ],
+  "side (gentler / firmer / neither)": [
+   0.735,
+   0.424
+  ]
+ },
+ "shares": {
+  "All situations": [
+   {
+    "label": "as in paper-C (the 98 left out)",
+    "umar": [
+     100,
+     248
+    ],
+    "uthman": [
+     94,
+     245
+    ],
+    "diff": 2.0,
+    "ci": [
+     -6.6,
+     10.5
+    ],
+    "p": 0.712
+   },
+   {
+    "label": "the 98 resolved by author 1",
+    "umar": [
+     104,
+     257
+    ],
+    "uthman": [
+     98,
+     268
+    ],
+    "diff": 3.9,
+    "ci": [
+     -4.4,
+     12.1
+    ],
+    "p": 0.371
+   },
+   {
+    "label": "the 98 resolved by author 2",
+    "umar": [
+     103,
+     258
+    ],
+    "uthman": [
+     96,
+     262
+    ],
+    "diff": 3.3,
+    "ci": [
+     -5.0,
+     11.5
+    ],
+    "p": 0.471
+   },
+   {
+    "label": "the 98 resolved where both authors agree",
+    "umar": [
+     101,
+     252
+    ],
+    "uthman": [
+     96,
+     257
+    ],
+    "diff": 2.7,
+    "ci": [
+     -5.7,
+     11.1
+    ],
+    "p": 0.585
+   },
+   {
+    "label": "bound: all 98 gentler",
+    "umar": [
+     100,
+     278
+    ],
+    "uthman": [
+     94,
+     313
+    ],
+    "diff": 5.9,
+    "ci": [
+     -1.6,
+     13.5
+    ],
+    "p": 0.136
+   },
+   {
+    "label": "bound: all 98 firmer",
+    "umar": [
+     130,
+     278
+    ],
+    "uthman": [
+     162,
+     313
+    ],
+    "diff": -5.0,
+    "ci": [
+     -13.0,
+     3.1
+    ],
+    "p": 0.249
+   }
+  ],
+  "An official accused of a fault": [
+   {
+    "label": "as in paper-C (the 98 left out)",
+    "umar": [
+     44,
+     54
+    ],
+    "uthman": [
+     13,
+     24
+    ],
+    "diff": 27.3,
+    "ci": [
+     5.6,
+     48.1
+    ],
+    "p": 0.025
+   },
+   {
+    "label": "the 98 resolved by author 1",
+    "umar": [
+     44,
+     54
+    ],
+    "uthman": [
+     13,
+     25
+    ],
+    "diff": 29.5,
+    "ci": [
+     7.7,
+     49.7
+    ],
+    "p": 0.014
+   },
+   {
+    "label": "the 98 resolved by author 2",
+    "umar": [
+     45,
+     55
+    ],
+    "uthman": [
+     13,
+     25
+    ],
+    "diff": 29.8,
+    "ci": [
+     8.1,
+     50.0
+    ],
+    "p": 0.013
+   },
+   {
+    "label": "the 98 resolved where both authors agree",
+    "umar": [
+     44,
+     54
+    ],
+    "uthman": [
+     13,
+     25
+    ],
+    "diff": 29.5,
+    "ci": [
+     7.7,
+     49.7
+    ],
+    "p": 0.014
+   },
+   {
+    "label": "bound: all 98 gentler",
+    "umar": [
+     44,
+     57
+    ],
+    "uthman": [
+     13,
+     32
+    ],
+    "diff": 36.6,
+    "ci": [
+     15.4,
+     54.1
+    ],
+    "p": 0.001
+   },
+   {
+    "label": "bound: all 98 firmer",
+    "umar": [
+     47,
+     57
+    ],
+    "uthman": [
+     21,
+     32
+    ],
+    "diff": 16.8,
+    "ci": [
+     -1.5,
+     35.8
+    ],
+    "p": 0.117
+   }
+  ],
+  "A criticism of the caliph himself": [
+   {
+    "label": "as in paper-C (the 98 left out)",
+    "umar": [
+     0,
+     7
+    ],
+    "uthman": [
+     34,
+     68
+    ],
+    "diff": -50.0,
+    "ci": [
+     -61.6,
+     -12.7
+    ],
+    "p": 0.014
+   },
+   {
+    "label": "the 98 resolved by author 1",
+    "umar": [
+     1,
+     8
+    ],
+    "uthman": [
+     35,
+     71
+    ],
+    "diff": -36.8,
+    "ci": [
+     -52.1,
+     -0.4
+    ],
+    "p": 0.065
+   },
+   {
+    "label": "the 98 resolved by author 2",
+    "umar": [
+     0,
+     8
+    ],
+    "uthman": [
+     35,
+     69
+    ],
+    "diff": -50.7,
+    "ci": [
+     -62.2,
+     -16.3
+    ],
+    "p": 0.007
+   },
+   {
+    "label": "the 98 resolved where both authors agree",
+    "umar": [
+     0,
+     7
+    ],
+    "uthman": [
+     35,
+     69
+    ],
+    "diff": -50.7,
+    "ci": [
+     -62.2,
+     -13.5
+    ],
+    "p": 0.013
+   },
+   {
+    "label": "bound: all 98 gentler",
+    "umar": [
+     0,
+     8
+    ],
+    "uthman": [
+     34,
+     82
+    ],
+    "diff": -41.5,
+    "ci": [
+     -52.3,
+     -7.5
+    ],
+    "p": 0.022
+   },
+   {
+    "label": "bound: all 98 firmer",
+    "umar": [
+     1,
+     8
+    ],
+    "uthman": [
+     48,
+     82
+    ],
+    "diff": -46.0,
+    "ci": [
+     -60.4,
+     -9.8
+    ],
+    "p": 0.021
+   }
+  ]
+ },
+ "moved": {
+  "author 1": 32,
+  "author 2": 27,
+  "both same side": 16,
+  "both by caliph": {
+   "Umar": {
+    "gentler": 3,
+    "firmer": 1
+   },
+   "Uthman": {
+    "gentler": 10,
+    "firmer": 2
+   }
+  }
+ }
+}

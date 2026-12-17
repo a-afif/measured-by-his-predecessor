@@ -1,0 +1,461 @@
+{
+ "rules": "response_common.py, 29 Nov 2026",
+ "events": 555,
+ "batches": [
+  {
+   "batch": "R01",
+   "parts": [
+    6,
+    7
+   ],
+   "events": 13,
+   "characters": 38932,
+   "caliphs": {
+    "Umar": 8,
+    "Uthman": 5
+   }
+  },
+  {
+   "batch": "R02",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 20301,
+   "caliphs": {
+    "Umar": 10,
+    "Uthman": 8
+   }
+  },
+  {
+   "batch": "R03",
+   "parts": [
+    9,
+    7
+   ],
+   "events": 16,
+   "characters": 28052,
+   "caliphs": {
+    "Umar": 7,
+    "Uthman": 9
+   }
+  },
+  {
+   "batch": "R04",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 17376,
+   "caliphs": {
+    "Uthman": 8,
+    "Umar": 10
+   }
+  },
+  {
+   "batch": "R05",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 21436,
+   "caliphs": {
+    "Uthman": 11,
+    "Umar": 7
+   }
+  },
+  {
+   "batch": "R06",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 21327,
+   "caliphs": {
+    "Uthman": 11,
+    "Umar": 7
+   }
+  },
+  {
+   "batch": "R07",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 26064,
+   "caliphs": {
+    "Uthman": 11,
+    "Umar": 7
+   }
+  },
+  {
+   "batch": "R08",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 24032,
+   "caliphs": {
+    "Umar": 11,
+    "Uthman": 7
+   }
+  },
+  {
+   "batch": "R09",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 28006,
+   "caliphs": {
+    "Umar": 8,
+    "Uthman": 10
+   }
+  },
+  {
+   "batch": "R10",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 21710,
+   "caliphs": {
+    "Uthman": 7,
+    "Umar": 11
+   }
+  },
+  {
+   "batch": "R11",
+   "parts": [
+    9,
+    1
+   ],
+   "events": 10,
+   "characters": 13454,
+   "caliphs": {
+    "Uthman": 9,
+    "Umar": 1
+   }
+  },
+  {
+   "batch": "R12",
+   "parts": [
+    1,
+    9
+   ],
+   "events": 10,
+   "characters": 34215,
+   "caliphs": {
+    "Uthman": 6,
+    "Umar": 4
+   }
+  },
+  {
+   "batch": "R13",
+   "parts": [
+    1,
+    1
+   ],
+   "events": 2,
+   "characters": 29296,
+   "caliphs": {
+    "Uthman": 2
+   }
+  },
+  {
+   "batch": "R14",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 26122,
+   "caliphs": {
+    "Uthman": 6,
+    "Umar": 12
+   }
+  },
+  {
+   "batch": "R15",
+   "parts": [
+    8,
+    9
+   ],
+   "events": 17,
+   "characters": 36177,
+   "caliphs": {
+    "Umar": 11,
+    "Uthman": 6
+   }
+  },
+  {
+   "batch": "R16",
+   "parts": [
+    9,
+    6
+   ],
+   "events": 15,
+   "characters": 26778,
+   "caliphs": {
+    "Uthman": 8,
+    "Umar": 6,
+    "both": 1
+   }
+  },
+  {
+   "batch": "R17",
+   "parts": [
+    5,
+    9
+   ],
+   "events": 14,
+   "characters": 34508,
+   "caliphs": {
+    "Uthman": 6,
+    "Umar": 8
+   }
+  },
+  {
+   "batch": "R18",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 25548,
+   "caliphs": {
+    "Umar": 8,
+    "Uthman": 10
+   }
+  },
+  {
+   "batch": "R19",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 33930,
+   "caliphs": {
+    "Umar": 9,
+    "Uthman": 9
+   }
+  },
+  {
+   "batch": "R20",
+   "parts": [
+    9,
+    8
+   ],
+   "events": 17,
+   "characters": 35961,
+   "caliphs": {
+    "Umar": 5,
+    "Uthman": 12
+   }
+  },
+  {
+   "batch": "R21",
+   "parts": [
+    3,
+    9
+   ],
+   "events": 12,
+   "characters": 31221,
+   "caliphs": {
+    "Umar": 6,
+    "Uthman": 6
+   }
+  },
+  {
+   "batch": "R22",
+   "parts": [
+    9,
+    6
+   ],
+   "events": 15,
+   "characters": 37250,
+   "caliphs": {
+    "Uthman": 9,
+    "Umar": 6
+   }
+  },
+  {
+   "batch": "R23",
+   "parts": [
+    5,
+    9
+   ],
+   "events": 14,
+   "characters": 30180,
+   "caliphs": {
+    "Umar": 6,
+    "Uthman": 8
+   }
+  },
+  {
+   "batch": "R24",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 27926,
+   "caliphs": {
+    "Uthman": 9,
+    "Umar": 9
+   }
+  },
+  {
+   "batch": "R25",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 34084,
+   "caliphs": {
+    "Uthman": 9,
+    "Umar": 9
+   }
+  },
+  {
+   "batch": "R26",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 31873,
+   "caliphs": {
+    "Umar": 11,
+    "Uthman": 7
+   }
+  },
+  {
+   "batch": "R27",
+   "parts": [
+    9,
+    7
+   ],
+   "events": 16,
+   "characters": 26877,
+   "caliphs": {
+    "Uthman": 6,
+    "Umar": 10
+   }
+  },
+  {
+   "batch": "R28",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 25556,
+   "caliphs": {
+    "Uthman": 7,
+    "Umar": 11
+   }
+  },
+  {
+   "batch": "R29",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 28629,
+   "caliphs": {
+    "Umar": 6,
+    "Uthman": 11,
+    "both": 1
+   }
+  },
+  {
+   "batch": "R30",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 26865,
+   "caliphs": {
+    "Uthman": 11,
+    "Umar": 7
+   }
+  },
+  {
+   "batch": "R31",
+   "parts": [
+    8,
+    9
+   ],
+   "events": 17,
+   "characters": 36393,
+   "caliphs": {
+    "Umar": 9,
+    "Uthman": 8
+   }
+  },
+  {
+   "batch": "R32",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 20236,
+   "caliphs": {
+    "Uthman": 7,
+    "Umar": 11
+   }
+  },
+  {
+   "batch": "R33",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 23121,
+   "caliphs": {
+    "Uthman": 10,
+    "Umar": 8
+   }
+  },
+  {
+   "batch": "R34",
+   "parts": [
+    9,
+    9
+   ],
+   "events": 18,
+   "characters": 27240,
+   "caliphs": {
+    "Umar": 6,
+    "Uthman": 12
+   }
+  },
+  {
+   "batch": "R35",
+   "parts": [
+    7
+   ],
+   "events": 7,
+   "characters": 12002,
+   "caliphs": {
+    "Uthman": 5,
+    "Umar": 2
+   }
+  }
+ ]
+}

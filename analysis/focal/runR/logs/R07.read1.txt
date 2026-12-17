@@ -1,0 +1,27 @@
+R07 read1 | context 60121 | output 33301 | cache read 88565 | turns 6 | seconds 227 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Both files are written.
+
+- **Part 1:** 9 lines and 14 encounters (R07-01: 1, R07-03: 2, R07-04: 3, R07-05: 1, R07-06: 3, R07-09: 1). R07-02, R07-07 and R07-08 have none.
+- **Part 2:** 9 lines and 17 encounters (R07-10: 1, R07-11: 1, R07-12: 4, R07-13: 5, R07-15: 1, R07-16: 2, R07-17: 1, R07-18: 1). R07-14 has none.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R07-01:** The passage doesn't say who gave the slap. I read Uthman's "أقيد" as readiness to give retaliation (`accepts and changes`), though Kumayl forgave before it was carried out.
+- **R07-03:** Uthman was not yet caliph when he spoke to Umar, so I logged Umar as the answering caliph. The Muslims' objection to Uthman is logged as `no response reported`, but the passage doesn't say it was put to him in person.
+- **R07-04:** The people's demand that governors be dismissed has unnamed governors as the person. I set `person` to those governors and put the people in `brought_by`. This is a judgment call.
+- **R07-06:** The two tellings of Uthman's answer differ, so I wrote one encounter for each telling. Row R08875 has conditional leave (`accepts and changes`). Row R09403 has refusal with the condition if Mu'awiya insists (`explains or persuades`). Both share an `occasion_key`.
+- **R07-09:** In R02506 and R02508 Uthman both explains and tells Ali he is like a bad example. I took the later value, `rebukes`.
+- **R07-11:** The pronoun in "he went to Umar" is ambiguous, so the `brought_by` identity is uncertain. I chose `explains or persuades` over `lets pass or pardons`.
+- **R07-12:** I wasn't sure about Marwan's `no response reported`, because Uthman only tells him to go out and speak. Na'ila's encounter is also unsettled, because R01450 breaks off before Uthman's answer. Whether his sending for Ali answers Na'ila or Ali is unclear.
+- **R07-13:**
+  - Mughira: Umar calls him sinful and then appoints him. I took the later value, `rebukes`.
+  - Kufans: I logged a second encounter with them for Umar's reproach.
+  - Jarir: I logged the exchange in R00969 separately, and it may be the same complaint as the first encounter.
+  - Rows R05451 and R00966 give no cause for the removal, so I left them out of the rows.
+- **R07-15:** The passage doesn't say what the men did. I set `matter` to `other` and `response` to `penalises or exiles`.
+- **R07-16:** One letter is logged twice, once for Sa'id and once for the writers. No answer is told for either.
+- **R07-17:** The passage names onl
+--- the check:
+ ~ R07-12, encounter 2: the summary has 48 words (the sheet allows 45)
+ ~ R07-16, encounter 2: the summary has 47 words (the sheet allows 45)
+R07 read1: OK | events 18 | with an encounter 14 | encounters 27 | quotations exact 26, near 1, not found 0 | warnings 2

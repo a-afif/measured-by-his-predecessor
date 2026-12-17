@@ -1,0 +1,2130 @@
+{
+ "_about": "Hand-entered data for two figures. Every item is tied to a page read in Shamela (al-Tabari, Tarikh, ed. Ibrahim; al-Umari 2009) and logged in analysis/sunni-anchors.md, Parts 5, 7 and 8. Positions on the year axis: a change reported under year N is drawn at N + 0.5.",
+ "governors": {
+  "year_from": 17,
+  "year_to": 36,
+  "foot": "A change is drawn in the year under which it is reported. Hatched: the reports give different years.",
+  "rows": [
+   {
+    "province": "Kufa",
+    "marks": [
+     20.5,
+     21.5,
+     30.5,
+     34.5
+    ],
+    "tenures": [
+     {
+      "name": "Sa'd ibn Abi Waqqas",
+      "by": "Umar",
+      "from": 17.0,
+      "to": 20.5,
+      "src": "4/95 (list, 17); 4/112 (removed 20 on the Kufans' complaint, al-Waqidi); al-Bukhari no. 755"
+     },
+     {
+      "name": "Ammar",
+      "by": "differ",
+      "from": 20.5,
+      "to": 22.5,
+      "src": "al-Waqidi: Ammar appointed in 21, complained of, relieved; al-Mughirah from 21 (4/144). Sayf: two men before Ammar (4/138), Ammar a year (4/160, 4/164), Abu Musa a year (4/164-165)"
+     },
+     {
+      "name": "al-Mughirah",
+      "by": "Umar",
+      "from": 22.5,
+      "to": 24.5,
+      "label": "above",
+      "src": "4/144; 4/165; 4/241 (list, 23)",
+      "dx": 6
+     },
+     {
+      "name": "Sa'd",
+      "by": "differ",
+      "from": 24.5,
+      "to": 26.5,
+      "src": "4/244: Sayf, Sa'd appointed in 24 as Umar had charged; al-Waqidi, al-Mughirah kept a year, then Sa'd. 4/251: al-Walid from 25 (Sayf) or 26 (al-Waqidi)"
+     },
+     {
+      "name": "al-Walid ibn Uqbah",
+      "by": "Uthman",
+      "kin": true,
+      "from": 26.5,
+      "to": 30.5,
+      "src": "4/251-252; 4/271 (removed 30, in Sayf's view); al-Bukhari no. 3696"
+     },
+     {
+      "name": "Sa'id ibn al-As",
+      "by": "Uthman",
+      "kin": true,
+      "from": 30.5,
+      "to": 34.5,
+      "src": "4/271; 4/330, 4/335 (kept out by the Kufans, 34)"
+     },
+     {
+      "name": "Abu Musa",
+      "by": "Uthman",
+      "from": 34.5,
+      "to": 36.0,
+      "label": "above",
+      "anchor": "end",
+      "dx": 18,
+      "src": "4/336 (34); 4/422 (Sayf's list, 35)"
+     }
+    ]
+   },
+   {
+    "province": "Basra",
+    "tenures": [
+     {
+      "name": "Abu Musa al-Ash'ari",
+      "by": "Umar",
+      "from": 17.5,
+      "to": 27.5,
+      "src": "4/69 (17); 4/241"
+     },
+     {
+      "name": "",
+      "by": "differ",
+      "from": 27.5,
+      "to": 29.5,
+      "src": "4/264: removed in 29 after six years under Uthman (annal; al-Mada'ini), or after three (Sayf)"
+     },
+     {
+      "name": "Abd Allah ibn Amir",
+      "by": "Uthman",
+      "kin": true,
+      "from": 29.5,
+      "to": 36.0,
+      "src": "4/264; 4/421"
+     }
+    ]
+   },
+   {
+    "province": "Egypt",
+    "tenures": [
+     {
+      "name": "Amr ibn al-As",
+      "by": "Umar",
+      "from": 20.5,
+      "to": 25.5,
+      "src": "4/104 (20; Sayf: 16); 4/241"
+     },
+     {
+      "name": "",
+      "by": "differ",
+      "from": 25.5,
+      "to": 27.5,
+      "src": "Sayf: Amr removed two years into Uthman's reign (4/252); al-Waqidi: 27 (4/256)"
+     },
+     {
+      "name": "Abd Allah ibn Sa'd ibn Abi Sarh",
+      "by": "Uthman",
+      "kin": true,
+      "from": 27.5,
+      "to": 36.0,
+      "src": "4/256; 4/421"
+     }
+    ]
+   },
+   {
+    "province": "Damascus",
+    "sub": "Syria",
+    "tenures": [
+     {
+      "name": "Yazid",
+      "by": "Umar",
+      "from": 17.0,
+      "to": 17.5,
+      "label": "above",
+      "dx": 4,
+      "src": "4/60, 4/62"
+     },
+     {
+      "name": "",
+      "by": "differ",
+      "from": 17.5,
+      "to": 18.5,
+      "src": "Ibn Ishaq: Yazid died in the plague of 18 (4/60, 4/62); Sayf: 17 (4/62)"
+     },
+     {
+      "name": "Mu'awiyah ibn Abi Sufyan (all Syria by 35 AH)",
+      "by": "Umar",
+      "kin": true,
+      "from": 18.5,
+      "to": 36.0,
+      "src": "4/62; 4/241; 4/421"
+     }
+    ]
+   },
+   {
+    "province": "Hims",
+    "sub": "Syria",
+    "tenures": [
+     {
+      "name": "Umayr ibn Sa'd",
+      "by": "Umar",
+      "from": 21.0,
+      "to": 25.5,
+      "src": "4/144 (Ibn Ishaq, named for 21); 4/241"
+     },
+     {
+      "name": "",
+      "by": "differ",
+      "from": 25.5,
+      "to": 26.5,
+      "src": "Sayf: relieved at his own request two years into Uthman's reign (4/289-290)"
+     },
+     {
+      "name": "joined to Mu'awiyah's command",
+      "by": "Uthman",
+      "from": 26.5,
+      "to": 36.0,
+      "src": "4/289-290 (Sayf); 4/421; al-Umari 2009, p. 134"
+     }
+    ]
+   }
+  ]
+ },
+ "map": {
+  "view": [
+   -2300,
+   2800,
+   -1420,
+   1800
+  ],
+  "ring_label_bearing": 128,
+  "legend_xy": [
+   8,
+   284
+  ],
+  "regions": [
+   {
+    "name": "SYRIA",
+    "sub": "by 16 AH",
+    "lon": 39.3,
+    "lat": 33.3,
+    "size": 9
+   },
+   {
+    "name": "IRAQ",
+    "sub": "by 17 AH",
+    "lon": 47.2,
+    "lat": 32.9,
+    "size": 9
+   },
+   {
+    "name": "EGYPT",
+    "sub": "18–21 AH",
+    "lon": 29.4,
+    "lat": 27.4,
+    "size": 9
+   },
+   {
+    "name": "YEMEN",
+    "lon": 46.8,
+    "lat": 16.4,
+    "size": 9
+   },
+   {
+    "name": "FARS",
+    "sub": "24–29 AH",
+    "lon": 53.4,
+    "lat": 29.6,
+    "size": 9
+   },
+   {
+    "name": "KHURASAN",
+    "sub": "reached 31 AH",
+    "lon": 58.6,
+    "lat": 33.6,
+    "size": 9
+   },
+   {
+    "name": "Cyprus",
+    "sub": "tribute",
+    "lon": 30.3,
+    "lat": 35.55,
+    "size": 8.5
+   },
+   {
+    "name": "Mediterranean Sea",
+    "lon": 24.6,
+    "lat": 33.6,
+    "size": 8.5
+   },
+   {
+    "name": "Red Sea",
+    "lon": 36.55,
+    "lat": 23.3,
+    "size": 8
+   },
+   {
+    "name": "Caspian Sea",
+    "lon": 50.9,
+    "lat": 41.0,
+    "size": 8.5
+   }
+  ],
+  "points": [
+   {
+    "town": "Madinah",
+    "kind": "centre",
+    "dx": 9,
+    "dy": 4
+   },
+   {
+    "town": "Makkah",
+    "kind": "seat",
+    "dx": -7,
+    "dy": 4,
+    "anchor": "end"
+   },
+   {
+    "town": "al-Ta'if",
+    "kind": "seat",
+    "dx": 7,
+    "dy": 6
+   },
+   {
+    "town": "San'a",
+    "kind": "seat",
+    "dx": 7,
+    "dy": 3,
+    "km": true
+   },
+   {
+    "town": "al-Janad",
+    "kind": "seat",
+    "dx": 7,
+    "dy": 6
+   },
+   {
+    "town": "Kufa",
+    "kind": "seat",
+    "dx": -7,
+    "dy": 10,
+    "anchor": "end",
+    "km": true
+   },
+   {
+    "town": "Basra",
+    "kind": "seat",
+    "dx": 7,
+    "dy": 9,
+    "km": true
+   },
+   {
+    "town": "al-Fustat",
+    "kind": "seat",
+    "dx": -7,
+    "dy": 3,
+    "anchor": "end",
+    "km": true
+   },
+   {
+    "town": "Damascus",
+    "kind": "seat",
+    "dx": -7,
+    "dy": 6,
+    "anchor": "end",
+    "km": true
+   },
+   {
+    "town": "Hims",
+    "kind": "both",
+    "dx": -9,
+    "dy": 0,
+    "anchor": "end"
+   },
+   {
+    "town": "Hajar (al-Bahrayn)",
+    "kind": "seat",
+    "label": "al-Bahrayn",
+    "dx": 7,
+    "dy": 4
+   },
+   {
+    "town": "Qinnasrin",
+    "kind": "district",
+    "dx": -6,
+    "dy": -3,
+    "anchor": "end"
+   },
+   {
+    "town": "Qarqisiya",
+    "kind": "district",
+    "dx": 0,
+    "dy": -7,
+    "anchor": "middle"
+   },
+   {
+    "town": "Hulwan",
+    "kind": "district",
+    "dx": -6,
+    "dy": 11,
+    "anchor": "end"
+   },
+   {
+    "town": "Hamadhan",
+    "kind": "district",
+    "dx": 6,
+    "dy": 10
+   },
+   {
+    "town": "al-Rayy",
+    "kind": "district",
+    "dx": 6,
+    "dy": -4
+   },
+   {
+    "town": "Isfahan",
+    "kind": "district",
+    "dx": 6,
+    "dy": 5
+   },
+   {
+    "town": "Nishapur",
+    "kind": "other",
+    "dx": -6,
+    "dy": 3.5,
+    "anchor": "end"
+   },
+   {
+    "town": "Marw",
+    "kind": "other",
+    "dx": -6,
+    "dy": 3.5,
+    "anchor": "end"
+   }
+  ]
+ },
+ "checks": {
+  "wealth": {
+   "Umar": 15,
+   "Uthman": 0
+  },
+  "query": {
+   "Umar": 26,
+   "Uthman": 5
+  },
+  "not_a_check": {
+   "Umar": 48,
+   "Uthman": 6
+  },
+  "general_rule": {
+   "Umar": 1,
+   "Uthman": 0
+  },
+  "re_read": {
+   "Umar": 90,
+   "Uthman": 11
+  }
+ },
+ "oversight": {
+  "events_reader": {
+   "Umar": {
+    "re_read": 267,
+    "official": 91
+   },
+   "Uthman": {
+    "re_read": 159,
+    "official": 47
+   }
+  },
+  "events": {
+   "Umar": {
+    "re_read": 267,
+    "official": 96
+   },
+   "Uthman": {
+    "re_read": 159,
+    "official": 50
+   }
+  },
+  "by_first_code": {
+   "complaint": {
+    "Umar": {
+     "first_coded": 98,
+     "confirmed": 36,
+     "events_with_act": 41
+    },
+    "Uthman": {
+     "first_coded": 67,
+     "confirmed": 21,
+     "events_with_act": 28
+    }
+   },
+   "envoy": {
+    "Umar": {
+     "first_coded": 32,
+     "confirmed": 5,
+     "events_with_act": 6
+    },
+    "Uthman": {
+     "first_coded": 30,
+     "confirmed": 3,
+     "events_with_act": 4
+    }
+   },
+   "summons": {
+    "Umar": {
+     "first_coded": 36,
+     "confirmed": 15,
+     "events_with_act": 21
+    },
+    "Uthman": {
+     "first_coded": 23,
+     "confirmed": 5,
+     "events_with_act": 8
+    }
+   },
+   "removed": {
+    "Umar": {
+     "first_coded": 54,
+     "confirmed": 39,
+     "events_with_act": 41
+    },
+    "Uthman": {
+     "first_coded": 27,
+     "confirmed": 21,
+     "events_with_act": 24
+    }
+   },
+   "punished": {
+    "Umar": {
+     "first_coded": 95,
+     "confirmed": 7,
+     "events_with_act": 9
+    },
+    "Uthman": {
+     "first_coded": 55,
+     "confirmed": 8,
+     "events_with_act": 10
+    }
+   }
+  },
+  "not_official": {
+   "Umar": {
+    "legal penalty on a subject": 57,
+    "other": 93,
+    "envoy or message not about an official": 13,
+    "complaint against the caliph himself": 8
+   },
+   "Uthman": {
+    "dealing with a critic or opponent of the caliph": 38,
+    "legal penalty on a subject": 24,
+    "other": 19,
+    "envoy or message not about an official": 18,
+    "complaint against the caliph himself": 10
+   }
+  },
+  "summary_wrong": 10,
+  "agreement": {
+   "n": 85,
+   "same_concerns": 76,
+   "kappa": 0.75,
+   "first_yes": 23,
+   "second_yes": 28,
+   "both_yes": 21,
+   "same_acts": 18,
+   "per_act": {
+    "complaint": {
+     "first": 12,
+     "second": 14,
+     "same": 81
+    },
+    "envoy": {
+     "first": 2,
+     "second": 3,
+     "same": 84
+    },
+    "summons": {
+     "first": 3,
+     "second": 1,
+     "same": 83
+    },
+    "removed": {
+     "first": 12,
+     "second": 11,
+     "same": 84
+    },
+    "punished": {
+     "first": 1,
+     "second": 2,
+     "same": 84
+    }
+   }
+  },
+  "overrides": 14,
+  "occasions": {
+   "Umar": {
+    "occasions": 60,
+    "officials": 35,
+    "complaint": 23,
+    "envoy": 5,
+    "summons": 14,
+    "removed": 22,
+    "punished": 6,
+    "any_act": 45,
+    "no_act": 15,
+    "officials_with_act": 29
+   },
+   "Uthman": {
+    "occasions": 19,
+    "officials": 14,
+    "complaint": 12,
+    "envoy": 2,
+    "summons": 2,
+    "removed": 13,
+    "punished": 1,
+    "any_act": 17,
+    "no_act": 2,
+    "officials_with_act": 14
+   }
+  },
+  "occasions_not_sayf_alone": {
+   "Umar": {
+    "occasions": 57,
+    "officials": 33,
+    "complaint": 23,
+    "envoy": 5,
+    "summons": 14,
+    "removed": 19,
+    "punished": 6,
+    "any_act": 42,
+    "no_act": 15
+   },
+   "Uthman": {
+    "occasions": 18,
+    "officials": 14,
+    "complaint": 11,
+    "envoy": 2,
+    "summons": 2,
+    "removed": 12,
+    "punished": 1,
+    "any_act": 16,
+    "no_act": 2
+   }
+  },
+  "occasions_two_works": {
+   "Umar": {
+    "occasions": 36,
+    "officials": 23,
+    "complaint": 16,
+    "envoy": 4,
+    "summons": 11,
+    "removed": 13,
+    "punished": 5,
+    "any_act": 28,
+    "no_act": 8
+   },
+   "Uthman": {
+    "occasions": 15,
+    "officials": 12,
+    "complaint": 9,
+    "envoy": 2,
+    "summons": 2,
+    "removed": 12,
+    "punished": 1,
+    "any_act": 14,
+    "no_act": 1
+   }
+  },
+  "collective": {
+   "Umar": {
+    "occasions": 3,
+    "officials": 2,
+    "complaint": 3,
+    "envoy": 0,
+    "summons": 2,
+    "removed": 0,
+    "punished": 0,
+    "any_act": 3,
+    "no_act": 0
+   },
+   "Uthman": {
+    "occasions": 2,
+    "officials": 1,
+    "complaint": 1,
+    "envoy": 1,
+    "summons": 1,
+    "removed": 0,
+    "punished": 0,
+    "any_act": 2,
+    "no_act": 0
+   }
+  },
+  "unnamed": {
+   "Umar": {
+    "occasions": 5,
+    "officials": 5,
+    "complaint": 2,
+    "envoy": 0,
+    "summons": 1,
+    "removed": 4,
+    "punished": 0,
+    "any_act": 5,
+    "no_act": 0
+   },
+   "Uthman": {
+    "occasions": 0,
+    "officials": 0,
+    "complaint": 0,
+    "envoy": 0,
+    "summons": 0,
+    "removed": 0,
+    "punished": 0,
+    "any_act": 0,
+    "no_act": 0
+   }
+  },
+  "by_period": {
+   "U1": {
+    "occasions": 11,
+    "complaint": 3,
+    "envoy": 1,
+    "summons": 4,
+    "removed": 10,
+    "punished": 2
+   },
+   "U2": {
+    "occasions": 13,
+    "complaint": 7,
+    "envoy": 3,
+    "summons": 4,
+    "removed": 7,
+    "punished": 1
+   },
+   "T1": {
+    "occasions": 8,
+    "complaint": 6,
+    "envoy": 1,
+    "summons": 1,
+    "removed": 7,
+    "punished": 1
+   },
+   "T2": {
+    "occasions": 6,
+    "complaint": 5,
+    "envoy": 1,
+    "summons": 1,
+    "removed": 4,
+    "punished": 0
+   },
+   "not placed": {
+    "occasions": 24,
+    "complaint": 14,
+    "envoy": 1,
+    "summons": 6,
+    "removed": 7,
+    "punished": 3
+   }
+  },
+  "removal_ground": {
+   "Umar": {
+    "not stated": 5,
+    "no fault stated: policy, transfer or another man preferred": 5,
+    "complaint or fault alleged": 11,
+    "he asked to be relieved": 1
+   },
+   "Uthman": {
+    "complaint or fault alleged": 7,
+    "not stated": 4,
+    "no fault stated: policy, transfer or another man preferred": 1,
+    "he asked to be relieved": 1
+   }
+  },
+  "complaint_from": {
+   "Umar": {
+    "people of his province": 17,
+    "not stated": 5,
+    "another official or a Companion": 1
+   },
+   "Uthman": {
+    "people of his province": 5,
+    "not stated": 3,
+    "another official or a Companion": 4
+   }
+  },
+  "uthman_kin": {
+   "occasions": 8,
+   "of": 17,
+   "complaint": 8,
+   "envoy": 2,
+   "summons": 2,
+   "removed": 4,
+   "punished": 1
+  },
+  "merged": {
+   "occasions": 89,
+   "multi_event": 25,
+   "largest": 14
+  },
+  "list": [
+   {
+    "occasion": "U-abza",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abd al-Rahman ibn Abza",
+    "matter": "removed as deputy at Makkah",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-itban",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abd Allah ibn Abd Allah ibn Itban",
+    "matter": "moved from Kufa to another front",
+    "acts": "removed",
+    "removal_ground": "no fault stated: policy, transfer or another man preferred",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "true",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-ibn-masud",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abd Allah ibn Mas'ud",
+    "matter": "complaint over a flogging he ordered; Umar approves",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 2,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-hurayrah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Hurayrah",
+    "matter": "wealth brought from al-Bahrayn questioned and taken",
+    "acts": "removed; punished",
+    "removal_ground": "not stated",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 6,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": "sound (A. D. al-Umari, p. 125)"
+   },
+   {
+    "occasion": "U-abu-maryam",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Maryam al-Hanafi",
+    "matter": "removed as judge of Basra",
+    "acts": "complaint against him heard; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U2",
+    "n_events": 2,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-musa-allowance",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Musa al-Ash'ari",
+    "matter": "food allowance fixed from the treasury",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-musa-ram-hurmuz",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Musa al-Ash'ari",
+    "matter": "his amnesty at Ram Hurmuz examined",
+    "acts": "inspector or envoy sent",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-musa-dabbah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Musa al-Ash'ari",
+    "matter": "Dabbah al-Anazi's complaint; summoned and questioned",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 2,
+    "n_works": 5,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-musa-soldier",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Musa al-Ash'ari",
+    "matter": "flogged a soldier; ordered to give retaliation",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-musa-tamimi",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Musa al-Ash'ari",
+    "matter": "complaint of a man he had flogged and shunned for wine",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-musa-rug",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Musa al-Ash'ari",
+    "matter": "gift of a rug to Umar's wife",
+    "acts": "summoned to answer; punished",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-three-houses",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Ubaydah ibn al-Jarrah, Khalid ibn al-Walid and Amr ibn al-As",
+    "matter": "Umar visits their houses in Syria",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-abu-ubaydah-plague",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Abu Ubaydah ibn al-Jarrah",
+    "matter": "ordered out of the plague",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-al-ala-transfer",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "al-Ala ibn al-Hadrami",
+    "matter": "moved from al-Bahrayn towards Basra",
+    "acts": "removed",
+    "removal_ground": "no fault stated: policy, transfer or another man preferred",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-al-ala-sea",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "al-Ala ibn al-Hadrami",
+    "matter": "removed for crossing the sea without leave",
+    "acts": "removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U1",
+    "n_events": 2,
+    "n_works": 1,
+    "sayf_only": "true",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-al-mughirah-basra",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "al-Mughirah ibn Shu'bah",
+    "matter": "accused at Basra, summoned, removed",
+    "acts": "complaint against him heard; summoned to answer; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U1",
+    "n_events": 4,
+    "n_works": 7,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-al-mughirah-kufa",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "al-Mughirah ibn Shu'bah",
+    "matter": "appointed to Kufa",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 4,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-al-numan-adi",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "al-Nu'man ibn Adi",
+    "matter": "removed from Maysan over his verse",
+    "acts": "removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-al-numan-muqarrin",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "al-Nu'man ibn Muqarrin",
+    "matter": "relieved of Kaskar at his own request",
+    "acts": "removed",
+    "removal_ground": "he asked to be relieved",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-al-walid-taghlib",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "al-Walid ibn Uqbah",
+    "matter": "removed from Banu Taghlib after his verse",
+    "acts": "removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "true",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-ammar",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Ammar ibn Yasir",
+    "matter": "the Kufans complain; removed from Kufa",
+    "acts": "complaint against him heard; summoned to answer; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U2",
+    "n_events": 3,
+    "n_works": 8,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-amr-wealth",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Amr ibn al-As",
+    "matter": "Ibn Maslamah sent to share his property",
+    "acts": "inspector or envoy sent",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-amr-tujibi",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Amr ibn al-As",
+    "matter": "complaint of a man of Tujib whom he called a hypocrite",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 2,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-amr-march",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Amr ibn al-As",
+    "matter": "report that he marched on Egypt without leave",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 6,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-amr-son",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Amr ibn al-As",
+    "matter": "an Egyptian complains of his son's blow; summoned",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-arfajah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Arfajah ibn Harthamah",
+    "matter": "Bajilah object to his command; Jarir appointed",
+    "acts": "complaint against him heard; summoned to answer; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U1",
+    "n_events": 2,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-hudhayfah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Hudhayfah ibn al-Yaman",
+    "matter": "removed from Adharbayjan; Utbah put over it",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-iyad-jazirah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Iyad ibn Ghanm",
+    "matter": "removed from the Jazirah",
+    "acts": "removed",
+    "removal_ground": "no fault stated: policy, transfer or another man preferred",
+    "period": "U2",
+    "n_events": 2,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-iyad-luxury",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Iyad ibn Ghanm",
+    "matter": "reported for doorkeepers and luxury; Ibn Maslamah sent; summoned",
+    "acts": "complaint against him heard; inspector or envoy sent; summoned to answer",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 2,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-kab",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Ka'b ibn Sur",
+    "matter": "appointed judge of Basra",
+    "acts": "",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-khalid-command",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Khalid ibn al-Walid",
+    "matter": "removed from the command in Syria at Umar's accession",
+    "acts": "removed",
+    "removal_ground": "no fault stated: policy, transfer or another man preferred",
+    "period": "U1",
+    "n_events": 5,
+    "n_works": 11,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": "a sound report gives his handling of public wealth as the reason (A. D. al-Umari, p. 125 n. 3)"
+   },
+   {
+    "occasion": "U-khalid-wealth",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Khalid ibn al-Walid",
+    "matter": "questioned over a gift; property reckoned and shared; removed",
+    "acts": "summoned to answer; removed; punished",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-khalid-bath",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Khalid ibn al-Walid",
+    "matter": "rebuked over a preparation with wine in the bath",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-khalid-house",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Khalid ibn al-Walid",
+    "matter": "house searched by Umar in person",
+    "acts": "",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-ibn-maslamah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Muhammad ibn Maslamah",
+    "matter": "a bedouin woman's complaint against him as collector",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-qudamah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Qudamah ibn Maz'un",
+    "matter": "wine; summoned from al-Bahrayn, flogged, removed",
+    "acts": "complaint against him heard; summoned to answer; removed; punished",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U1",
+    "n_events": 4,
+    "n_works": 6,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": "his appointment is in al-Bukhari no. 4011"
+   },
+   {
+    "occasion": "U-sad-booty",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sa'd ibn Abi Waqqas",
+    "matter": "a soldier complains of an unequal award of booty",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-sad-visitor",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sa'd ibn Abi Waqqas",
+    "matter": "Umar asks a visitor about him",
+    "acts": "",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-sad-door",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sa'd ibn Abi Waqqas",
+    "matter": "Ibn Maslamah sent to burn the door of his residence",
+    "acts": "inspector or envoy sent",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-sad-removed",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sa'd ibn Abi Waqqas",
+    "matter": "the Kufans complain; men sent to ask about him; removed",
+    "acts": "complaint against him heard; inspector or envoy sent; summoned to answer; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "U2",
+    "n_events": 5,
+    "n_works": 14,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": "al-Bukhari no. 755"
+   },
+   {
+    "occasion": "U-sad-order",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sa'd ibn Abi Waqqas",
+    "matter": "listed in the order of Umar's governors of Kufa",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-said-amir-kharaj",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sa'id ibn Amir ibn Hudhaym",
+    "matter": "struck for bringing the land tax late",
+    "acts": "punished",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 2,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-said-amir-hims",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sa'id ibn Amir ibn Hudhaym",
+    "matter": "the people of Hims complain of his habits; cleared",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-salamah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Salamah ibn Qays al-Ashja'i",
+    "matter": "jewels sent to Umar returned for division",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-salman",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Salman ibn Rabi'ah al-Bahili",
+    "matter": "removed as judge",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-shurahbil-simt",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Shurahbil ibn al-Simt",
+    "matter": "rebuked for asking his troops to confess",
+    "acts": "",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-shurahbil-hasanah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Shurahbil ibn Hasanah",
+    "matter": "removed for a stronger man, with no fault",
+    "acts": "removed",
+    "removal_ground": "no fault stated: policy, transfer or another man preferred",
+    "period": "U1",
+    "n_events": 2,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-sufyan-sabrah",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sufyan ibn Abd Allah al-Thaqafi",
+    "matter": "complaint over a claim he annulled",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-sufyan-lambs",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Sufyan ibn Abd Allah al-Thaqafi",
+    "matter": "herdsmen complain that he counts the lambs",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-utbah-ghazwan-deputy",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Utbah ibn Ghazwan",
+    "matter": "questioned about his choice of deputy",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 5,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-utbah-ghazwan-relief",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Utbah ibn Ghazwan",
+    "matter": "asks to be relieved; Umar refuses",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 4,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-utbah-farqad-mosul",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Utbah ibn Farqad",
+    "matter": "removed from Mosul; Harthamah appointed (the row gives only 'Utbah')",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-utbah-farqad-wine",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Utbah ibn Farqad",
+    "matter": "removed for sending the alms of wine",
+    "acts": "removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-utbah-farqad-sweets",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Utbah ibn Farqad",
+    "matter": "sweets returned with a rebuke",
+    "acts": "",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-yala-judgement",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Ya'la ibn Umayyah",
+    "matter": "complaint against his judgement; summoned and confirmed",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-yala-mare",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Ya'la ibn Umayyah",
+    "matter": "a Yemeni's complaint over a mare; written to",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-yazid-curtains",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Yazid ibn Abi Sufyan",
+    "matter": "curtains cut by Umar in person",
+    "acts": "",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-yazid-food",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Yazid ibn Abi Sufyan",
+    "matter": "Umar hears of his varied food and visits him",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-three-furnishings",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Yazid ibn Abi Sufyan, Amr ibn al-As and Abu Musa al-Ash'ari",
+    "matter": "found with furnishings from public wealth; struck",
+    "acts": "punished",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "U-ziyad-hudayr",
+    "caliph": "Umar",
+    "class": "named",
+    "official": "Ziyad ibn Hudayr",
+    "matter": "complaint that he tithed the same goods repeatedly",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 2,
+    "n_works": 4,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UX-commander-river",
+    "caliph": "Umar",
+    "class": "unnamed",
+    "official": "an army commander",
+    "matter": "removed after a soldier died crossing a cold river",
+    "acts": "removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UX-governor-hundred",
+    "caliph": "Umar",
+    "class": "unnamed",
+    "official": "a governor",
+    "matter": "a man he had flogged a hundred lashes is offered retaliation",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 2,
+    "n_works": 6,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UX-judge-dinar",
+    "caliph": "Umar",
+    "class": "unnamed",
+    "official": "a judge",
+    "matter": "dismissed for settling a case from his own purse",
+    "acts": "removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UX-judge-syria",
+    "caliph": "Umar",
+    "class": "unnamed",
+    "official": "a judge of Syria",
+    "matter": "told never to work for Umar again",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UX-ansari",
+    "caliph": "Umar",
+    "class": "unnamed",
+    "official": "a man of the Ansar",
+    "matter": "complaint of a humiliation; summoned and barred from office",
+    "acts": "complaint against him heard; summoned to answer; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UC-hajj",
+    "caliph": "Umar",
+    "class": "collective",
+    "official": "his governors as a body",
+    "matter": "required at the Hajj each year, where complaints are heard",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "U2",
+    "n_events": 1,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UC-gathered",
+    "caliph": "Umar",
+    "class": "collective",
+    "official": "his governors as a body",
+    "matter": "gathered and addressed after a report about some of them",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "UC-bilal",
+    "caliph": "Umar",
+    "class": "collective",
+    "official": "the commanders of the Syrian districts",
+    "matter": "Bilal's complaint of their fare; they guarantee the people's food",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "U1",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-ibn-amir-food",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Abd Allah ibn Amir",
+    "matter": "a complaint about food reaches Uthman; he does not act on it",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "T2",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-ibn-amir-kept",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Abd Allah ibn Amir",
+    "matter": "the Basrans ask that he be kept",
+    "acts": "",
+    "removal_ground": "",
+    "period": "T2",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-ibn-abi-sarh-amr",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Abd Allah ibn Sa'd ibn Abi Sarh",
+    "matter": "Amr asks his removal; Uthman refuses",
+    "acts": "",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-ibn-abi-sarh-egyptians",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Abd Allah ibn Sa'd ibn Abi Sarh",
+    "matter": "the Egyptians' complaint in 34–35; written to; replacement granted",
+    "acts": "complaint against him heard; inspector or envoy sent; summoned to answer; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "T2",
+    "n_events": 5,
+    "n_works": 5,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-ibn-abi-sarh-fifth",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Abd Allah ibn Sa'd ibn Abi Sarh",
+    "matter": "complaint over the fifth of the fifth; relieved of the western command",
+    "acts": "complaint against him heard; removed",
+    "removal_ground": "not stated",
+    "period": "T1",
+    "n_events": 2,
+    "n_works": 1,
+    "sayf_only": "true",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-abu-musa",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Abu Musa al-Ash'ari",
+    "matter": "removed from Basra; Ibn Amir appointed",
+    "acts": "complaint against him heard; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "T1",
+    "n_events": 2,
+    "n_works": 9,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-al-ashath",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "al-Ash'ath ibn Qays",
+    "matter": "removed on the complaint of the sons of Majduh",
+    "acts": "complaint against him heard; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "T2",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-al-harith",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "al-Harith ibn al-Hakam",
+    "matter": "complaint of his conduct over the market",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "",
+    "n_events": 1,
+    "n_works": 1,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-al-mughirah",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "al-Mughirah ibn Shu'bah",
+    "matter": "removed from Kufa; Sa'd appointed",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "T1",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-al-walid",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "al-Walid ibn Uqbah",
+    "matter": "the Kufans' complaint; Humran sent; witnesses heard; flogged and removed",
+    "acts": "complaint against him heard; inspector or envoy sent; summoned to answer; removed; punished",
+    "removal_ground": "complaint or fault alleged",
+    "period": "T1",
+    "n_events": 14,
+    "n_works": 11,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": "the testimony and the penalty: al-Bukhari no. 3696, Muslim no. 1707"
+   },
+   {
+    "occasion": "T-al-walid-jundab",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "al-Walid ibn Uqbah",
+    "matter": "Ali intercedes for Jundab; al-Walid ordered to hold back",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "T1",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-amr",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Amr ibn al-As",
+    "matter": "removed from Egypt; Ibn Abi Sarh appointed",
+    "acts": "complaint against him heard; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "T1",
+    "n_events": 5,
+    "n_works": 11,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-habib",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Habib ibn Maslamah",
+    "matter": "moved from Armenia; Hudhayfah appointed",
+    "acts": "removed",
+    "removal_ground": "no fault stated: policy, transfer or another man preferred",
+    "period": "",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-hudhayfah",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Hudhayfah ibn al-Yaman",
+    "matter": "removed from Armenia",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "",
+    "n_events": 1,
+    "n_works": 3,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-kab",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Ka'b ibn Sur",
+    "matter": "removed as judge of Basra",
+    "acts": "removed",
+    "removal_ground": "not stated",
+    "period": "T1",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-sad",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Sa'd ibn Abi Waqqas",
+    "matter": "removed from Kufa after a quarrel over a treasury loan (Sayf); al-Walid appointed",
+    "acts": "complaint against him heard; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "T1",
+    "n_events": 2,
+    "n_works": 7,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "T-said-kufans",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Sa'id ibn al-As",
+    "matter": "the Kufans' complaints; they refuse him; Abu Musa appointed",
+    "acts": "complaint against him heard; removed",
+    "removal_ground": "complaint or fault alleged",
+    "period": "T2",
+    "n_events": 4,
+    "n_works": 8,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-said-hashim",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Sa'id ibn al-As",
+    "matter": "Sa'd's complaint that he beat Hashim ibn Utbah",
+    "acts": "complaint against him heard",
+    "removal_ground": "",
+    "period": "T2",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "yes",
+    "standing": ""
+   },
+   {
+    "occasion": "T-umayr",
+    "caliph": "Uthman",
+    "class": "named",
+    "official": "Umayr ibn Sa'd al-Ansari",
+    "matter": "relieved at his own request; his district joined to Mu'awiyah's",
+    "acts": "removed",
+    "removal_ground": "he asked to be relieved",
+    "period": "T2",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "TC-summoned",
+    "caliph": "Uthman",
+    "class": "collective",
+    "official": "his governors as a body",
+    "matter": "summoned to Madinah in 34 and required at the Hajj with those who complain of them",
+    "acts": "complaint against him heard; summoned to answer",
+    "removal_ground": "",
+    "period": "T2",
+    "n_events": 3,
+    "n_works": 5,
+    "sayf_only": "false",
+    "kin_of_uthman": "",
+    "standing": ""
+   },
+   {
+    "occasion": "TC-envoys",
+    "caliph": "Uthman",
+    "class": "collective",
+    "official": "his governors as a body",
+    "matter": "envoys sent to the garrison towns to report on them",
+    "acts": "inspector or envoy sent",
+    "removal_ground": "",
+    "period": "T2",
+    "n_events": 1,
+    "n_works": 2,
+    "sayf_only": "true",
+    "kin_of_uthman": "",
+    "standing": ""
+   }
+  ]
+ },
+ "confront": {
+  "all": {
+   "Umar": {
+    "summons_or_penalty": 17,
+    "wealth_only": 6,
+    "total": 23
+   },
+   "Uthman": {
+    "summons_or_penalty": 2,
+    "wealth_only": 0,
+    "total": 2
+   },
+   "expected_Uthman": 6.9
+  },
+  "two_works": {
+   "Umar": {
+    "summons_or_penalty": 13,
+    "wealth_only": 2,
+    "total": 15
+   },
+   "Uthman": {
+    "summons_or_penalty": 2,
+    "wealth_only": 0,
+    "total": 2
+   },
+   "expected_Uthman": 4.7
+  },
+  "share_Uthman": 0.2753
+ }
+}

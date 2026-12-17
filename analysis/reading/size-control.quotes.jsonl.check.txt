@@ -1,0 +1,3 @@
+line 7: ok, punctuation differs: blau-1970-formal-theory-of-differentiation.pdf p.11
+line 87: ok, punctuation differs: greiner-1998-evolution-revolution-reprint.pdf p.4
+line 100: ok, punctuation differs: greiner-1998-evolution-revolution-reprint.pdf p.11

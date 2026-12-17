@@ -1,0 +1,24 @@
+R14 read1 | context 53902 | output 26770 | cache read 85387 | turns 6 | seconds 183 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote 9 lines to out-part1.jsonl and 9 lines to out-part2.jsonl. Part 1 has 17 encounters and part 2 has 9, so 26 in all. I ran no checks.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R14-01:** I logged Said ibn al-As as `other`, because the passage does not show him in office or as a Companion.
+- **R14-04:**
+  - I logged six encounters: the Egyptians, a second one for the Dhu Khushub tellings, Mughira, Ibn Umar, Ali and the Makhzumi man.
+  - The tellings differ. Some end in a written grant, others only in envoys being sent.
+  - I did not log Jabir's question about a pledge in R02597.
+  - I logged Mughira's response as `no response reported`, and the Makhzumi man's permission as `accepts and changes`.
+- **R14-05:** The passage has no name for the man. I chose `explains or persuades` over `accepts and changes`, although Umar later gives him a generous gift. I did not log the man's remark about Sad as a second encounter.
+- **R14-06:** No encounter. Umar asked for the advice, so I left it out.
+- **R14-08:** Al-Ahnaf's and al-Hutat's kind of person is not stated, and I chose `a critic from the provinces`. Al-Hutat's quote shows only his rising, since no run of six unbroken words gives Umar's answer. Who pardoned is also unclear.
+- **R14-09:** I logged two encounters about Kab, both under `other`. Umar's advice request was asked, so I based the first on his comment about the sandals. The second quote shows only the matter reaching Umar.
+- **R14-10:** I logged four separate happenings in one passage. The rider's praise is logged only because Umar takes it up. Utba's quote shows the questioning, not the penalty.
+- **R14-15:** The complainers are not named, and I placed the matter as `a request`.
+- **R14-16:** Doubtful as an encounter, because Uthman raised the matter himself. I logged al-Abbas with `declines`, taking Uthman's later withdrawal as the response.
+- **R14-17:** I logged al-Firuzan's advice as unasked, though the passage does not say. The quote has only three words.
+- **R14-18:** I took Umar's second letter as the response.
+- **R14-14:** R08895 says Uthman removed Umayr, but it gives no reason, so I did not log it.
+--- the check:
+ ~ R14-17, encounter 1: the quotation has 3 words (the sheet asks for 6 to 30)
+R14 read1: OK | events 18 | with an encounter 13 | encounters 23 | quotations exact 23, near 0, not found 0 | warnings 1

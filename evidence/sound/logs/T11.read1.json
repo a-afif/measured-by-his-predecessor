@@ -1,0 +1,41 @@
+{
+ "batch": "T11",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 257,
+ "turns": 31,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 95075,
+ "cache_read_input_tokens": 260556,
+ "output_tokens": 37993,
+ "context": 95087,
+ "cost_usd_at_list_price": 0.7865012,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 22,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 37993,
+   "cacheReadInputTokens": 260556,
+   "cacheCreationInputTokens": 95075,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 24,
+ "images": 25,
+ "parts_written": [
+  "T11.p1.jsonl",
+  "T11.p2.jsonl",
+  "T11.p3.jsonl"
+ ],
+ "reply": "All three part files are written.\n\n**Lines written**\n- Part 1 (pages 159–166): 22 lines, reports 218–239. Of these, 6 are acts of leading (224, 232, 234, 235, 237, 238). One more, 226, has a full line as an objection made away from the caliph.\n- Part 2 (pages 167–174): 24 lines, reports 240–263. Of these, 6 are acts of leading (240, 242, 246, 247, 248, 258).\n- Part 3 (pages 175–182): 18 lines, reports 264–281. Of these, 4 are acts of leading (270, 271, 273, 277).\n- Total: 64 lines and 16 acts of leading, plus the objection-away line.\n\n**Words I could not read with confidence**\n- 270: the page in the Muwatta reference is printed as «٠٢/ ٦٥١». I copied it as (٢/ ٦٥١).\n- 224: the Ibn Abi Shayba reference is printed (٢/ ٢٠٣-٨١٥١), and the number-range joins in 224 and 270 are tightly spaced. I copied them as I read them.\n\n**Not foreseen by the sheet**\n- Pages 175 and 176 carry no reports. Page 175 is the chapter title page for Chapter 8, on sales. Page 176 is a blank watermark page.\n- The footnote to 259 tells a longer story than the body does: Abdullah ibn Amir, the governor, entered ihram from Khurasan and was blamed by Uthman. The body says only that Uthman disliked entering ihram from there. I logged 259 as not an act, reading the body alone.\n- Footnote 281 includes the compiler's own commentary, which I did not copy.\n- I copied source references in the Arabic-Indic digits as printed.\n- Report 282 begins on the tail page 183, so I did not log it.\n- Several close calls are marked in `cautions` or chosen under the \"when in doubt, choose the act\" rule:\n  - 224 and 242, worship rulings taken as instruction to the people.\n  - 240, which concerns an estate.\n  - 277, a private sale dispute taken as a response to a petitioner."
+}

@@ -1,0 +1,61 @@
+﻿case,telling,item,event_id,caliph,person,rows,person_kind,matter,response,fixed_penalty,place_in_sheet_1,place_in_sheet_2
+C01,T0865,R34-08,EV-UMA-OFF-Kufa-01-E35,Umar,"Ziyad ibn Hanzala, commander of Kufa",R00902,an official,a request,accepts and changes,no,1,20
+C02,T0597,R24-17,EV-UMA-DIS-genera-01-E15,Umar,Sabigh of Iraq,R05849 R06912,other,other,penalises or exiles,no,2,6
+C03,T0857,R34-04,EV-UTH-DIS-Madina-05-E20,Uthman,Talha,R01627,a Companion who objects or advises,a request,rebukes,no,3,29
+C04,T0384,R16-10,EV-UTH-DIS-Madina-01-E64,Uthman,a man of Quraysh who spoke for Abu Dharr,R06933,other,a request,accepts and changes,no,4,2
+C05,T0697,R28-04,EV-UMA-OFF-Syria-01-E01,Umar,"Abu Hudayr, a man of Lakhm, for Lakhm and Judham",R06862 R06556,a critic from the provinces,a measure of the caliph,explains or persuades,no,5,4
+C06,T0273,R11-05,EV-UTH-DIS-Madina-02-E36,Uthman,Muhammad ibn Abi Hudhayfa,R01533,a petitioner,a request,explains or persuades,no,6,39
+C07,T0826,R33-03,EV-UTH-LEAD-01-E65,Uthman,Ibn Abbas,R02281 R02282,a Companion who objects or advises,a measure of the caliph,accepts and changes,no,7,59
+C08,T0523,R22-02,EV-UMA-OFF-Syria-01-E67,Umar,"Utayba and Furat, men of al-Muthanna's army",R00201,other,other,lets pass or pardons,no,8,46
+C09,T0674,R27-13,EV-UMA-LEAD-02-E88,Umar,"the three accusers of al-Mughira, among them Abu Bakra and Shibl",R09024,a critic from the provinces,other,penalises or exiles,yes,9,23
+C10,T0436,R18-04,EV-UTH-DIS-Kufa-01-E17,Uthman,al-Walid ibn Uqba,R02272 R02273 R02274 R02277,an official,other,penalises or exiles,yes,10,19
+C11,T0298,R12-08,EV-UMA-OFF-genera-01-E43,Umar,"a bedouin, and a man of Banu Tha'laba",R06586 R06908,other,a measure of the caliph,explains or persuades,no,11,44
+C12,T0077,R04-05,EV-UTH-DIS-Madina-01-E62,Uthman,the people who spoke to Uthman about his grants and loans,R03381,other,a measure of the caliph,explains or persuades,no,12,32
+C13,T0622,R26-02,EV-UTH-DIS-Madina-04-E49,Uthman,Sa'id ibn al-As,R03309 R09519,other,a measure of the caliph,explains or persuades,no,13,57
+C14,T0454,R18-18,EV-UMA-OFF-genera-01-E28,Umar,a slave girl of al-Mughira,R08071,a petitioner,a request,no response reported,no,14,18
+C15,T0749,R30-08,EV-UMA-OFF-Persia-01-E11,Umar,Jarir ibn Abdullah and the Kufan army at Ram Hormuz,R09620,an official,an alleged fault of an official,no response reported,no,15,27
+C16,T0668,R27-11,EV-UTH-OFF-Arabia-01-E09,Uthman,the man of Yemen whose camels were taken,R02445,a petitioner,a measure of the caliph,no response reported,no,16,1
+C17,T0611,R25-11,EV-UTH-OFF-Egypt-01-E27,Uthman,the delegation of the people of Egypt,R08458 R09485,a critic from the provinces,a measure of the caliph,explains or persuades,no,17,10
+C18,T0327,R14-10,EV-UMA-OFF-Madina-01-E63,Uthman,Abu Sufyan,R01121,a Companion who objects or advises,a measure of the caliph,no response reported,no,18,17
+C19,T0170,R07-15,EV-UTH-DIS-Syria-01-E01,Uthman,the men of Kufa who were sent to Syria,R01364,a critic from the provinces,other,penalises or exiles,no,19,47
+C20,T0308,R13-02,EV-UTH-DIS-Egypt-01-E01,Uthman,"the besiegers from Egypt, Kufa and Basra",R09349,a critic from the provinces,a request,declines,no,20,16
+C21,T0896,R35-07,EV-UTH-OFF-Kufa-01-E03,Uthman,"Saad ibn Abi Waqqas, governor of Kufa",R01190 R01189 R01248,an official,an alleged fault of an official,removes from office,no,21,25
+C22,T0455,R18-18,EV-UMA-OFF-genera-01-E28,Umar,al-Mughira ibn Shuba,R08071,an official,other,no response reported,no,22,45
+C23,T0193,R08-11,EV-UTH-OFF-Egypt-01-E26,Uthman,Muhammad ibn Maslama,R04113,an official,a measure of the caliph,no response reported,no,23,22
+C24,T0866,R34-09,EV-UMA-DIS-Arabia-01-E03,Umar,al-Abbas ibn Abd al-Muttalib,R06040,a Companion who objects or advises,a measure of the caliph,explains or persuades,no,24,13
+C25,T0451,R18-15,EV-UMA-LEAD-05-E20,Umar,Ubayy ibn Kab,R01701 R08017 R08119,a Companion who objects or advises,other,penalises or exiles,no,25,58
+C26,T0014,R01-07,EV-UMA-OFF-Syria-01-E44,Umar,Khalid ibn al-Walid,R00102,a Companion who objects or advises,an alleged fault of an official,penalises or exiles,no,26,38
+C27,T0836,R33-07,EV-UTH-OFF-Madina-01-E35,Uthman,the besiegers who brought in the slain man of Aslam,R02705,a critic from the provinces,a request,explains or persuades,no,27,53
+C28,T0813,R32-10,EV-UTH-DIS-Madina-02-E05,Uthman,"Abu Rabia, the bearer of the letter",R03222,other,other,no response reported,no,28,40
+C29,T0752,R30-11,EV-UMA-OFF-Madina-01-E44,Umar,"Banu Adi, his own clan",R09101,other,a request,explains or persuades,no,29,35
+C30,T0420,R17-10,EV-UTH-DIS-Madina-02-E78,Uthman,a man of Banu Tamim,R02396,other,a criticism of the caliph himself,lets pass or pardons,no,30,41
+C31,T0526,R22-04,EV-UMA-LEAD-01-E05,Umar,"Aisha and the women mourning with her, among them Umm Farwa bint Abi Quhafa",R01673,a Companion who objects or advises,other,penalises or exiles,no,31,56
+C32,T0201,R08-17,EV-UMA-OFF-genera-01-E89,Umar,Khalid ibn al-Walid,R01988,an official,a measure of the caliph,no response reported,no,32,51
+C33,T0621,R26-01,EV-UMA-OFF-Syria-01-E24,Umar,Ali ibn Abi Talib,R00707,a Companion who objects or advises,a measure of the caliph,accepts and changes,no,33,54
+C34,T0010,R01-04,EV-UMA-OFF-Kufa-01-E08,Umar,Al-Mughira ibn Shu'ba,R06070,a Companion who objects or advises,a request,rebukes,no,34,11
+C35,T0549,R22-13,EV-UMA-OFF-Basra-01-E10,Umar,"Abu Musa al-Ash'ari, governor of Basra",R09626 R09627,an official,an alleged fault of an official,rebukes,no,35,24
+C36,T0037,R02-09,EV-UTH-DIS-Madina-05-E28,Uthman,"Zayd ibn Thabit, for the Ansar at the door",R05567,a Companion who objects or advises,a measure of the caliph,declines,no,36,30
+C37,T0284,R12-01,EV-UTH-DIS-Madina-04-E25,Uthman,Muhammad ibn Abi Bakr,R09531,a critic from the provinces,a criticism of the caliph himself,rebukes,no,37,14
+C38,T0398,R17-01,EV-UTH-OFF-Syria-01-E01,Uthman,Abu Dharr,R02418 R02421 R01281 R09449,a Companion who objects or advises,an alleged fault of an official,no response reported,no,38,12
+C39,T0861,R34-05,EV-UTH-OFF-Kufa-01-E11,Uthman,the Kufans who complained of Said ibn al-As,R05113,a critic from the provinces,an alleged fault of an official,explains or persuades,no,39,42
+C40,T0280,R11-08,EV-UTH-OFF-Egypt-01-E06,Uthman,Amr ibn al-As,R03323,a Companion who objects or advises,a criticism of the caliph himself,rebukes,no,40,9
+C41,T0046,R02-13,EV-UTH-OFF-Madina-01-E13,Uthman,Abu Dharr,R06151,a Companion who objects or advises,an alleged fault of an official,penalises or exiles,no,41,43
+C42,T0258,R10-16,EV-UMA-DIS-genera-01-E23,Umar,a man who said to Umar: Fear God,R03565 R06264,other,a criticism of the caliph himself,lets pass or pardons,no,42,55
+C43,T0897,R35-07,EV-UTH-OFF-Kufa-01-E03,Uthman,Abdullah ibn Masud,R01190 R01189 R01248,a Companion who objects or advises,other,lets pass or pardons,no,43,33
+C44,T0009,R01-04,EV-UMA-OFF-Kufa-01-E08,Umar,The Kufans who came to have Abu Musa removed,R00972,a critic from the provinces,an alleged fault of an official,no response reported,no,44,8
+C45,T0851,R34-01,EV-UMA-FIS-06-E15,Umar,"the first holders of the grant, men of Juhayna or Muzayna",R06899,a petitioner,other,explains or persuades,no,45,50
+C46,T0180,R08-06,EV-UMA-OFF-genera-01-E73,Umar,"The chiefs of the Sawad, among them Ibn al-Rufayl",R07040,a critic from the provinces,a measure of the caliph,accepts and changes,no,46,52
+C47,T0732,R29-13,EV-UTH-OFF-genera-01-E21,Uthman,"the man who had married his daughter to his cousin on a condition, grandfather of the narrator Bahz",R02266,a petitioner,other,accepts and changes,no,47,48
+C48,T0678,R27-15,EV-UTH-DIS-Madina-02-E39,Uthman,Muhammad ibn Abi Bakr,R01514,a critic from the provinces,a criticism of the caliph himself,rebukes,no,48,49
+C49,T0825,R33-01,EV-UTH-OFF-genera-01-E29,Uthman,the people of Madinah who came to Uthman,R06188 R01404,other,an alleged fault of an official,no response reported,no,49,60
+C50,T0808,R32-07,EV-UTH-OFF-Egypt-01-E03,Uthman,Amr ibn al-As,R08929 R05893,an official,a measure of the caliph,removes from office,no,50,15
+C51,T0709,R28-12,EV-UMA-OFF-Syria-01-E73,Umar,Abu al-Darda,R01986,a Companion who objects or advises,a criticism of the caliph himself,lets pass or pardons,no,51,21
+C52,T0805,R32-05,EV-UMA-OFF-Syria-01-E48,Umar,Shurahbil ibn Hasana,R00734 R07290,an official,a measure of the caliph,explains or persuades,no,52,7
+C53,T0044,R02-11,EV-UMA-LEAD-04-E87,Umar,"Sad, for the people of Kufa",R00881,an official,a request,no response reported,no,53,26
+C54,T0326,R14-10,EV-UMA-OFF-Madina-01-E63,Umar,Utba ibn Abi Sufyan,R01121,an official,an alleged fault of an official,penalises or exiles,no,54,28
+C55,T0351,R15-09,EV-UMA-OFF-Madina-01-E25,Umar,Kab al-Ahbar,R01026,other,a measure of the caliph,no response reported,no,55,37
+C56,T0330,R14-15,EV-UMA-OFF-genera-01-E54,Umar,the people of Syria who pay the jizya,R07328,a critic from the provinces,a request,accepts and changes,no,56,3
+C57,T0020,R01-08,EV-UTH-OFF-Kufa-01-E26,Uthman,"Utba ibn al-Wa'l (al-Waghl) al-Taghlibi, poet of the people of Kufa",R05119 R03236,a critic from the provinces,a request,accepts and changes,no,57,31
+C58,T0632,R26-06,EV-UMA-OFF-Basra-01-E19,Umar,"Abu Bakra, Shibl ibn Ma'bad and Nafi', who testified against al-Mughira",R09026,a critic from the provinces,an alleged fault of an official,penalises or exiles,yes,58,36
+C59,T0157,R07-06,EV-UTH-LEAD-02-E01,Uthman,Mu'awiya ibn Abi Sufyan,R09403,an official,a request,explains or persuades,no,59,5
+C60,T0810,R32-08,EV-UMA-OFF-Madina-01-E33,Umar,"Aslam, Umar's servant sent to Abd al-Rahman",R01845,other,other,penalises or exiles,no,60,34

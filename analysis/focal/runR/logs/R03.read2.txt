@@ -1,0 +1,29 @@
+R03 read2 | context 55821 | output 28190 | cache read 86728 | turns 6 | seconds 193 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 7.
+
+Encounters: 11 in part 1 and 10 in part 2, so 21 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R03-02:** The text of the Talha exchange has gaps. I read Uthman as the speaker of the reminders.
+- **R03-03:** The passage names neither the speaker nor those who object. I coded Uthman, `while_caliph` as `unclear` and the kind of person as `other`.
+- **R03-04:** I coded Sa'sa'a's complaint as a criticism of the caliph. Uthman's "you have lied" came after his reasons, so I took `rebukes`.
+- **R03-05:** Ubada ibn al-Nu'man is not called a Companion, so I used `other`. R06359 does not tell his advice, so I left it out of the rows.
+- **R03-07:** Uthman asks Ibn al-Arqam what moved him and then sends him money. I coded `explains or persuades`, but this could be read as `no response reported`.
+- **R03-08:** The tellings of Umar's answer differ (reasons given in R09613, none in R08850), so I wrote separate encounters with the same `occasion_key`. R01210 does not state the request and adds a warning, so it could be read as a rebuke. It sits with the first encounter.
+- **R03-09:** R02405 and R02406 may be two occasions. I merged them because the codes are the same.
+- **R03-10:** I coded the matter as `other`. It is unclear whether Uthman sent Abu Dharr away against his wish, so `penalises or exiles` is uncertain.
+- **R03-11:** I coded the man's steering of the robe as a suggestion (a measure of the caliph). `other` is also possible.
+- **R03-12:** The delegation members who "asked for themselves" got a second encounter with `no response reported`. Their kind is mixed, because Salma and Harmala are called Companions, so I used `a petitioner`.
+- **R03-13:** Umar asked for advice, but the advice ran against his stated plan to march. I counted it as an encounter.
+- **R03-14:** I merged the complaints of the Egyptians, Talha, Aisha and Ali into one encounter with Ibn Abi Sarh as the person. R09238 breaks off before Uthman's answer, and I included it in the rows anyway. I did not log the letter found with the slave, because the passages do not show it reaching Uthman.
+- **R03-15:** I coded Talha's matter as a criticism of the caliph, since his conduct was reported to Uthman. `a request` is possible, because he comes to apologise.
+- **R03-16:** The two killings (the man of Aslam and Niyar ibn Ayyad) are separate encounters. Niyar's own adjuration of Uthman is a third encounter, with no res
+--- the check:
+ ~ R03-04, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R03-08, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R03-10, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R03-11, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R03-14, encounter 1: the summary has 53 words (the sheet allows 45)
+ ~ R03-15, encounter 1: the summary has 52 words (the sheet allows 45)
+R03 read2: OK | events 16 | with an encounter 15 | encounters 21 | quotations exact 21, near 0, not found 0 | warnings 6

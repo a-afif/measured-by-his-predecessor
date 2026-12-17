@@ -1,0 +1,20 @@
+R30 read1 | context 53132 | output 25559 | cache read 83914 | turns 6 | seconds 173 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 9. Encounters: part 1 has 12 and part 2 has 12.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R30-03:** I did not log Umar's questioning of Hudhayfa and Uthman ibn Hunayf about the land tax, because no fault is named. I also did not log Ibn Umar's remark about the raised voices of the electors, or the Ibn Abbas exchange. The "man suggests Abdullah ibn Umar" telling is split in two. R03991 and R01136 end in a rebuke, but R06095 has only the explanation. Both carry the same `occasion_key`.
+- **R30-04:** It is unclear whether Ibn Masud still held office when he was reported. Aisha's objection gets no answer in the passage, so I logged "no response reported".
+- **R30-06:** I logged Talha's apology as "a request" and Uthman's answer as "rebukes".
+- **R30-07:** The text has gaps, so Sad's offer and Uthman's answer are partly guesswork.
+- **R30-08:** This could be a field matter of war, or Abu Musa could be the person. I logged Jarir and the Kufans as the person, with "no response reported" because Umar only had the matter looked into.
+- **R30-09:** I am not sure a routine judgement counts as an encounter, and the ruling is not told. R02366 has one man disputing, R01524 two water-carriers.
+- **R30-10:** The passage does not name the caliph or the speaker, so I took Uthman from the event grouping and set `while_caliph` to "unclear".
+- **R30-11:** The Banu Adi request is inferred from Umar's reply. Muhammad ibn Abdullah ibn Jahsh is typed "other" because the passage does not show he was a Companion.
+- **R30-12:** I logged no encounter. Amr's request for leave to march on Alexandria is a field matter of war.
+- **R30-13:** R06119 and R03203 are merged into one encounter, because both end in a fixed penalty. They differ on who testified and who flogged, and only R06119 tells the removal.
+- **R30-14:** The passage does not say whether Uthman or someone else speaks, nor what the news was.
+- **R30-16:** I logged no encounter for the people whose grievances Uthman satisfied, because the passages do not describe them.
+- **R30-18:** The kind of person for the Makkan neighbours is a judgement call.
+--- the check:
+R30 read1: OK | events 18 | with an encounter 15 | encounters 24 | quotations exact 24, near 0, not found 0 | warnings 0

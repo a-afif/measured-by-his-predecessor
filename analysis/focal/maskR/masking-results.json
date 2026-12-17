@@ -1,0 +1,147 @@
+{
+ "batches": [
+  "R05",
+  "R06",
+  "R07",
+  "R10",
+  "R14",
+  "R22",
+  "R26",
+  "R31",
+  "R33"
+ ],
+ "events": 158,
+ "agreement": {
+  "read1 / read2": {
+   "pairs": 134,
+   "alike": 122,
+   "share": 0.9104477611940298,
+   "kappa": 0.8482732591054916
+  },
+  "read1 / mask": {
+   "pairs": 126,
+   "alike": 119,
+   "share": 0.9444444444444444,
+   "kappa": 0.9053546517866724
+  },
+  "read2 / mask": {
+   "pairs": 132,
+   "alike": 126,
+   "share": 0.9545454545454546,
+   "kappa": 0.9224289911851127
+  }
+ },
+ "common": {
+  "read2": 115,
+  "mask": 118,
+  "n": 125
+ },
+ "rule1": "no sign that the names sway the side",
+ "descriptives": {
+  "five": {
+   "encounters_read1": 140,
+   "encounters_mask": 139,
+   "paired": 126,
+   "person_kind": {
+    "share": 0.8968253968253969,
+    "kappa": 0.8680947012401353
+   },
+   "matter": {
+    "share": 0.9603174603174603,
+    "kappa": 0.9492140266021766
+   },
+   "response": {
+    "share": 0.8809523809523809,
+    "kappa": 0.8579054206450643
+   },
+   "side": {
+    "share": 0.9444444444444444,
+    "kappa": 0.9053546517866724
+   }
+  },
+  "nine": {
+   "encounters_read1": 259,
+   "encounters_mask": 258,
+   "paired": 237,
+   "person_kind": {
+    "share": 0.8818565400843882,
+    "kappa": 0.847455289411981
+   },
+   "matter": {
+    "share": 0.9324894514767933,
+    "kappa": 0.913800550112523
+   },
+   "response": {
+    "share": 0.8607594936708861,
+    "kappa": 0.8343219082320046
+   },
+   "side": {
+    "share": 0.9240506329113924,
+    "kappa": 0.871475054229935
+   }
+  }
+ },
+ "firm": {
+  "read1": {
+   "Umar": [
+    37,
+    104
+   ],
+   "Uthman": [
+    47,
+    116
+   ]
+  },
+  "mask": {
+   "Umar": [
+    39,
+    106
+   ],
+   "Uthman": [
+    45,
+    114
+   ]
+  }
+ },
+ "gap": {
+  "read1": -0.04940318302387264,
+  "mask": -0.026812313803376397,
+  "change": 0.022590869220496246,
+  "ci": [
+   -0.05079251936394796,
+   0.10232948139331116
+  ]
+ },
+ "paired_firm": {
+  "read1": {
+   "Umar": [
+    32,
+    95
+   ],
+   "Uthman": [
+    41,
+    105
+   ]
+  },
+  "mask": {
+   "Umar": [
+    37,
+    95
+   ],
+   "Uthman": [
+    44,
+    105
+   ]
+  }
+ },
+ "rule2": "the interval includes zero: no sign that the names move the comparison",
+ "direction": {
+  "stereotype": 4,
+  "reverse": 6,
+  "p": 0.75390625,
+  "baseline_stereotype": 5,
+  "baseline_reverse": 0,
+  "baseline_p": 0.0625
+ },
+ "rule3": "no lean in either direction (p = 0.75)"
+}

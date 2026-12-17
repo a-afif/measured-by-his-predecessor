@@ -1,0 +1,194 @@
+{
+ "batch": "T09",
+ "volume": "uthman",
+ "caliph_of_the_book": "Uthman",
+ "parts": [
+  {
+   "part": 1,
+   "output_name": "T09.p1.jsonl",
+   "own_printed_pages": [
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353
+   ]
+  },
+  {
+   "part": 2,
+   "output_name": "T09.p2.jsonl",
+   "own_printed_pages": [
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361
+   ]
+  },
+  {
+   "part": 3,
+   "output_name": "T09.p3.jsonl",
+   "own_printed_pages": [
+    362,
+    363,
+    364,
+    365
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "pdf_page": 346,
+   "printed_page": 346,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0346c1000.png"
+  },
+  {
+   "pdf_page": 347,
+   "printed_page": 347,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0347c1000.png"
+  },
+  {
+   "pdf_page": 348,
+   "printed_page": 348,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0348c1000.png"
+  },
+  {
+   "pdf_page": 349,
+   "printed_page": 349,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0349c1000.png"
+  },
+  {
+   "pdf_page": 350,
+   "printed_page": 350,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0350c1000.png"
+  },
+  {
+   "pdf_page": 351,
+   "printed_page": 351,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0351c1000.png"
+  },
+  {
+   "pdf_page": 352,
+   "printed_page": 352,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0352c1000.png"
+  },
+  {
+   "pdf_page": 353,
+   "printed_page": 353,
+   "tail": false,
+   "part": 1,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0353c1000.png"
+  },
+  {
+   "pdf_page": 354,
+   "printed_page": 354,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0354c1000.png"
+  },
+  {
+   "pdf_page": 355,
+   "printed_page": 355,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0355c1000.png"
+  },
+  {
+   "pdf_page": 356,
+   "printed_page": 356,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0356c1000.png"
+  },
+  {
+   "pdf_page": 357,
+   "printed_page": 357,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0357c1000.png"
+  },
+  {
+   "pdf_page": 358,
+   "printed_page": 358,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0358c1000.png"
+  },
+  {
+   "pdf_page": 359,
+   "printed_page": 359,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0359c1000.png"
+  },
+  {
+   "pdf_page": 360,
+   "printed_page": 360,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0360c1000.png"
+  },
+  {
+   "pdf_page": 361,
+   "printed_page": 361,
+   "tail": false,
+   "part": 2,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0361c1000.png"
+  },
+  {
+   "pdf_page": 362,
+   "printed_page": 362,
+   "tail": false,
+   "part": 3,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0362c1000.png"
+  },
+  {
+   "pdf_page": 363,
+   "printed_page": 363,
+   "tail": false,
+   "part": 3,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0363c1000.png"
+  },
+  {
+   "pdf_page": 364,
+   "printed_page": 364,
+   "tail": false,
+   "part": 3,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0364c1000.png"
+  },
+  {
+   "pdf_page": 365,
+   "printed_page": 365,
+   "tail": false,
+   "part": 3,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0365c1000.png"
+  },
+  {
+   "pdf_page": 366,
+   "printed_page": 366,
+   "tail": true,
+   "part": 3,
+   "image": "C:/Users/LENOVO/Desktop/Managing Organization – An Islamic Perspective/evidence/sound/pages/uthman/0366c1000.png"
+  }
+ ]
+}

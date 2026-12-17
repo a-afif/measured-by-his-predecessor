@@ -1,0 +1,44 @@
+{
+ "batch": "R31",
+ "stage": "mask",
+ "reading": "mask",
+ "date": "2026-11-29",
+ "seconds": 462,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 103004,
+ "cache_read_input_tokens": 139754,
+ "output_tokens": 67501,
+ "context": 103012,
+ "cost_usd_at_list_price": 1.1013475000000001,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1861,
+   "outputTokens": 288,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 67501,
+   "cacheReadInputTokens": 139754,
+   "cacheCreationInputTokens": 103004,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 17,
+ "parts": 2,
+ "characters": 72406,
+ "parts_written": [
+  "R31.part1.jsonl",
+  "R31.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 8 lines and part 2 has 9 lines. Encounters: part 1 has 21 (R31-01 0, -02 1, -03 1, -04 2, -05 1, -06 0, -07 16, -08 1). Part 2 has 17 (R31-09 1, -10 1, -11 1, -12 7, -13 4, -14 1, -15 1, -16 1, -17 1, so 18 in all, not 17). That makes 39 encounters in total.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R31-06:** The passage names no caliph, so I logged no encounter. In content it is a caliph taking up his wife's gift.\n- **R31-07:**\n  - **Unlabelled row:** R09492 carries no caliph label, so I did not code it.\n  - **Uncoded remark:** Umm Salama's remark in R02526 is unclear, so I did not code it.\n  - **Ammar's beating:** The tellings differ in cause. I gave them separate encounters under one occasion key, `ammar-beaten-by-caliph`.\n  - **Marwan:** The response is coded `declines`, because the caliph had Ammar beaten rather than killed. The code is uncertain.\n- **R31-04:**\n  - **Person kind:** The Najran people are coded `a petitioner`, but `a critic from the provinces` is possible.\n  - **Wording:** I could not tell whether \"أجلنا\" means expel us or give us respite.\n- **R31-05:** I did not log Abu Ubayd's \"I am the first to volunteer\", because it answers the caliph's own call.\n- **R31-08:** The matter could also be read as working against the caliph. Barring the man from Madinah is coded as exile.\n- **R31-09 and R31-17:** The pulpit speech is coded as `explains or persuades` in R31-09 and as `rebukes` in R31-17. The two codes could be read the other way round.\n- **R31-11:** The collector threw down the keys himself, and the passage does not say the caliph dismissed him. I coded `explains or persuades`.\n- **R31-12:**\n  - **Al-Jarud:** He is coded as a Companion from common knowledge, as in R31-16.\n  - **Row R00854:** It gives Qudama's removal and flogging without naming a caliph, so I did not code it. The same is true of the removal itself.\n- **R31-13:** Ali's intercession for the letter bearer is coded `accepts and changes`, but that is an inference.\n- **R31-14:** The passage breaks off, so the response is coded `no response reported`."
+}

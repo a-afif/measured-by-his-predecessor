@@ -1,0 +1,44 @@
+{
+ "batch": "R11",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 130,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 36461,
+ "cache_read_input_tokens": 61487,
+ "output_tokens": 19107,
+ "context": 36469,
+ "cost_usd_at_list_price": 0.34326190000000006,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1737,
+   "outputTokens": 19,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 19107,
+   "cacheReadInputTokens": 61487,
+   "cacheCreationInputTokens": 36461,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 10,
+ "parts": 2,
+ "characters": 27125,
+ "parts_written": [
+  "R11.part1.jsonl",
+  "R11.part2.jsonl"
+ ],
+ "reply": "Lines written: part 1 has 9 lines and part 2 has 1 line.\n\nEncounters: 20 in all. Part 1 has 19 (R11-01: 1, R11-02: 4, R11-03: 2, R11-04: 1, R11-05: 3, R11-06: 4, R11-07: 1, R11-08: 1, R11-09: 1). Part 2 has 1 (R11-10). No event came out with none.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R11-01:** The passage opens mid-account. The speaker is not named, so `brought_by` is empty. I coded al-Walid as `an official`, which the passage does not state.\n- **R11-02:**\n  - Marwan's office is not stated. I coded him as `an official` so the demand for him counts as a complaint about an official.\n  - The first meeting at Dhu Khushub, where Ali was sent to promise justice, is not logged because no matter is stated.\n  - I logged Muhammad ibn Abi Bakr seizing the beard as a separate encounter.\n- **R11-03:** Muhammad ibn Abi Bakr seizing the beard is coded `no response reported`, because Uthman's only words are a plea to let go.\n- **R11-04:** The matter could be `a criticism of the caliph himself` or `a measure of the caliph`. I chose criticism, because Zubayr called Uthman astray.\n- **R11-05:** Muhammad ibn Abi Hudhayfa was refused work but given leave and help. I coded the later response in list D, `explains or persuades`. The passage does not say how the Ammar and Abbas quarrel reached Uthman.\n- **R11-06:**\n  - The passage opens mid-account, and the first encounter's actors are not fully named.\n  - The wording about Said ibn al-As ordering something is unclear, so I coded Uthman's words to al-Walid as `explains or persuades`.\n  - Jundab's companions get two encounters: one as the people who complained about al-Walid, and one as the people Uthman rebuked.\n- **R11-07:** R05979 says only that Uthman refused. R05873 gives his reason. I merged them into one encounter. I coded Abdullah ibn Sad as the person and Amr as `brought_by`, although no fault is named.\n- **R11-10:** The passage does not name the offence. I coded the hundred lashes as `fixed_penalty: no` and the man who brought the verses as `brought_by`."
+}

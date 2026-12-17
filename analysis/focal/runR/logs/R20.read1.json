@@ -1,0 +1,44 @@
+{
+ "batch": "R20",
+ "stage": "full",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 133,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 53418,
+ "cache_read_input_tokens": 91555,
+ "output_tokens": 19374,
+ "context": 53426,
+ "cost_usd_at_list_price": 0.41676569999999996,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1737,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 19374,
+   "cacheReadInputTokens": 91555,
+   "cacheCreationInputTokens": 53418,
+   "contextWindow": 1000000
+  }
+ },
+ "sheet_sha256": "f680fce1165d9163eb4ffc9a3771b0246409226bc5de0a30a2b50969a368de54",
+ "sheet_state": "frozen",
+ "permission_denials": 0,
+ "events": 17,
+ "parts": 2,
+ "characters": 69700,
+ "parts_written": [
+  "R20.part1.jsonl",
+  "R20.part2.jsonl"
+ ],
+ "reply": "I wrote 9 lines in part 1 and 8 lines in part 2. They hold 8 encounters in part 1 and 9 in part 2, 17 in all.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R20-01:** R06482 and R06758 tell only that Umar questioned Abu Musa. R01956 adds that Umar kept the slave girl, which I coded as `penalises or exiles`. I wrote two encounters for Abu Musa with the same `occasion_key`. I also logged a third for Dabba, read from \"no welcome\" in R01956 as `rebukes`. That reading is uncertain.\n- **R20-03:** I logged no encounter. Unnamed people say his blood is lawful, and this reaches Uthman only because he sent a man to listen.\n- **R20-05:** I logged no encounter. Bashir declines Uthman's offered grant, and I read that as declining a gift, not an objection.\n- **R20-07:** R02397 says the sounder report has him returned to prison until he died. That would be a penalty, but I coded `lets pass or pardons` from the main telling and R02395. I also chose `other` as the kind of person.\n- **R20-09:** Ibn Abi Sarh's request for leave to raid Ifriqiya is logged as an encounter, though the sheet excludes fighting itself. R05918 does not name him, so I read it with R05917.\n- **R20-11:** I merged R03940, which tells no words from Umar, with R01996. The kind of person (`other`) is a choice.\n- **R20-12:** Marwan's kind (`other`) is a choice. His sword offer is in R01399 only.\n- **R20-13:** Three encounters (Ibn Abi Hudhayfa, Ammar, Ibn Abi Sarh). Ammar's response (`lets pass or pardons`) is read from his being sent for, not punished. Uthman's apology to Ammar is not logged.\n- **R20-06:** I split the letter episode from the pasture as a second encounter with `a measure of the caliph`. It could instead be read as a criticism of the caliph himself.\n- **R20-10:** Abd al-Rahman's \"begin with yourself\" is advice Umar asked for, so I logged no encounter.\n- **R20-16:** Abu Thawr's kind (`other`) is a choice."
+}

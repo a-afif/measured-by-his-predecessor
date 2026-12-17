@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+<rect width="800" height="520" fill="#ffffff"/>
+<circle cx="300" cy="22" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="312.0" y="27.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="normal">Umar</text>
+<circle cx="390" cy="22" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="402.0" y="27.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="normal">Uthman</text>
+<line x1="300.0" y1="50" x2="300.0" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="300.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">0%</text>
+<line x1="351.1" y1="50" x2="351.1" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="351.1" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">10%</text>
+<line x1="402.2" y1="50" x2="402.2" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="402.2" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">20%</text>
+<line x1="453.3" y1="50" x2="453.3" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="453.3" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">30%</text>
+<line x1="504.4" y1="50" x2="504.4" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="504.4" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">40%</text>
+<line x1="555.6" y1="50" x2="555.6" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="555.6" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">50%</text>
+<line x1="606.7" y1="50" x2="606.7" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="606.7" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">60%</text>
+<line x1="657.8" y1="50" x2="657.8" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="657.8" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">70%</text>
+<line x1="708.9" y1="50" x2="708.9" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="708.9" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">80%</text>
+<line x1="760.0" y1="50" x2="760.0" y2="472" stroke="#d8dde3" stroke-width="1"/>
+<text x="760.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#57606a" font-weight="normal">90%</text>
+<text x="20.0" y="72.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">No difference shown</text>
+<text x="286.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" font-weight="normal">Firm answers, other situations</text>
+<line x1="300" y1="94" x2="453.3" y2="94" stroke="#184f95" stroke-width="2"/>
+<circle cx="453.3" cy="94" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="464.3" y="99.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">30%</text>
+<line x1="300" y1="110" x2="458.4" y2="110" stroke="#eb6834" stroke-width="2"/>
+<circle cx="458.4" cy="110" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="469.4" y="115.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">31%</text>
+<text x="286.0" y="151.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" font-weight="normal">Consultation</text>
+<line x1="300" y1="138" x2="351.1" y2="138" stroke="#184f95" stroke-width="2"/>
+<circle cx="351.1" cy="138" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="362.1" y="143.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">10%</text>
+<line x1="300" y1="154" x2="356.2" y2="154" stroke="#eb6834" stroke-width="2"/>
+<circle cx="356.2" cy="154" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="367.2" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">11%</text>
+<text x="286.0" y="195.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" font-weight="normal">Appointment</text>
+<line x1="300" y1="182" x2="361.3" y2="182" stroke="#184f95" stroke-width="2"/>
+<circle cx="361.3" cy="182" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="372.3" y="187.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">12%</text>
+<line x1="300" y1="198" x2="361.3" y2="198" stroke="#eb6834" stroke-width="2"/>
+<circle cx="361.3" cy="198" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="372.3" y="203.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">12%</text>
+<text x="20.0" y="244.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">Not clear</text>
+<text x="286.0" y="279.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" font-weight="normal">An objection told, distinct acts</text>
+<line x1="300" y1="266" x2="560.7" y2="266" stroke="#184f95" stroke-width="2"/>
+<circle cx="560.7" cy="266" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="571.7" y="271.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">51%</text>
+<line x1="300" y1="282" x2="642.4" y2="282" stroke="#eb6834" stroke-width="2"/>
+<circle cx="642.4" cy="282" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="653.4" y="287.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">67%</text>
+<text x="20.0" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">A difference told</text>
+<text x="286.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" font-weight="normal">Firm answers, an official accused</text>
+<line x1="300" y1="350" x2="714.0" y2="350" stroke="#184f95" stroke-width="2"/>
+<circle cx="714.0" cy="350" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="725.0" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">81%</text>
+<line x1="300" y1="366" x2="576.0" y2="366" stroke="#eb6834" stroke-width="2"/>
+<circle cx="576.0" cy="366" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="587.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">54%</text>
+<text x="286.0" y="407.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" font-weight="normal">An earlier caliph&#8217;s practice invoked</text>
+<line x1="300" y1="394" x2="351.1" y2="394" stroke="#184f95" stroke-width="2"/>
+<circle cx="351.1" cy="394" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="362.1" y="399.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">10%</text>
+<line x1="300" y1="410" x2="463.6" y2="410" stroke="#eb6834" stroke-width="2"/>
+<circle cx="463.6" cy="410" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="474.6" y="415.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">32%</text>
+<text x="286.0" y="451.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" font-weight="normal">The caliph himself faulted</text>
+<line x1="300" y1="438" x2="315.3" y2="438" stroke="#184f95" stroke-width="2"/>
+<circle cx="315.3" cy="438" r="6" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
+<text x="326.3" y="443.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">3%</text>
+<line x1="300" y1="454" x2="432.9" y2="454" stroke="#eb6834" stroke-width="2"/>
+<circle cx="432.9" cy="454" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="443.9" y="459.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">26%</text>
+</svg>

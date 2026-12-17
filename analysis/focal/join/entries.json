@@ -1,0 +1,7005 @@
+[
+ {
+  "entry": "JU001",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-05-E27",
+  "tellings": [
+   "T0001"
+  ]
+ },
+ {
+  "entry": "JT001",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E02",
+  "tellings": [
+   "T0002"
+  ]
+ },
+ {
+  "entry": "JT002",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E02",
+  "tellings": [
+   "T0003"
+  ]
+ },
+ {
+  "entry": "JU002",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E29",
+  "tellings": [
+   "T0004"
+  ]
+ },
+ {
+  "entry": "JU003",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E29",
+  "tellings": [
+   "T0005"
+  ]
+ },
+ {
+  "entry": "JU004",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0006"
+  ]
+ },
+ {
+  "entry": "JU005",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0007"
+  ]
+ },
+ {
+  "entry": "JU006",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0008"
+  ]
+ },
+ {
+  "entry": "JU007",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0009"
+  ]
+ },
+ {
+  "entry": "JU008",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0010"
+  ]
+ },
+ {
+  "entry": "JU009",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E45",
+  "tellings": [
+   "T0011"
+  ]
+ },
+ {
+  "entry": "JU010",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E45",
+  "tellings": [
+   "T0012"
+  ]
+ },
+ {
+  "entry": "JU011",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E44",
+  "tellings": [
+   "T0013"
+  ]
+ },
+ {
+  "entry": "JU012",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E44",
+  "tellings": [
+   "T0014"
+  ]
+ },
+ {
+  "entry": "JU013",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E44",
+  "tellings": [
+   "T0015"
+  ]
+ },
+ {
+  "entry": "JU014",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E44",
+  "tellings": [
+   "T0016"
+  ]
+ },
+ {
+  "entry": "JT003",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E26",
+  "tellings": [
+   "T0017"
+  ]
+ },
+ {
+  "entry": "JT004",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E26",
+  "tellings": [
+   "T0018"
+  ]
+ },
+ {
+  "entry": "JT005",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E26",
+  "tellings": [
+   "T0019"
+  ]
+ },
+ {
+  "entry": "JT006",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E26",
+  "tellings": [
+   "T0020"
+  ]
+ },
+ {
+  "entry": "JT007",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E26",
+  "tellings": [
+   "T0021"
+  ]
+ },
+ {
+  "entry": "JT008",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E77",
+  "tellings": [
+   "T0022"
+  ]
+ },
+ {
+  "entry": "JT009",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E77",
+  "tellings": [
+   "T0023"
+  ]
+ },
+ {
+  "entry": "JU015",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E30",
+  "tellings": [
+   "T0024"
+  ]
+ },
+ {
+  "entry": "JU016",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E30",
+  "tellings": [
+   "T0025"
+  ]
+ },
+ {
+  "entry": "JU017",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E23",
+  "tellings": [
+   "T0026"
+  ]
+ },
+ {
+  "entry": "JU018",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E18",
+  "tellings": [
+   "T0027"
+  ]
+ },
+ {
+  "entry": "JU019",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E18",
+  "tellings": [
+   "T0028"
+  ]
+ },
+ {
+  "entry": "JU020",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E37",
+  "tellings": [
+   "T0029"
+  ]
+ },
+ {
+  "entry": "JU021",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E81",
+  "tellings": [
+   "T0030"
+  ]
+ },
+ {
+  "entry": "JT010",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E15",
+  "tellings": [
+   "T0031"
+  ]
+ },
+ {
+  "entry": "JT011",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E18",
+  "tellings": [
+   "T0032"
+  ]
+ },
+ {
+  "entry": "JU022",
+  "caliph": "Umar",
+  "event_id": "EV-BOT-ALL-01-E56",
+  "tellings": [
+   "T0033"
+  ]
+ },
+ {
+  "entry": "JT012",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E56",
+  "tellings": [
+   "T0034"
+  ]
+ },
+ {
+  "entry": "JU023",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E29",
+  "tellings": [
+   "T0035"
+  ]
+ },
+ {
+  "entry": "JU024",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E29",
+  "tellings": [
+   "T0036"
+  ]
+ },
+ {
+  "entry": "JT013",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E28",
+  "tellings": [
+   "T0037"
+  ]
+ },
+ {
+  "entry": "JT014",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E28",
+  "tellings": [
+   "T0038"
+  ]
+ },
+ {
+  "entry": "JT015",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E28",
+  "tellings": [
+   "T0039"
+  ]
+ },
+ {
+  "entry": "JT016",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E28",
+  "tellings": [
+   "T0040"
+  ]
+ },
+ {
+  "entry": "JT017",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E28",
+  "tellings": [
+   "T0041"
+  ]
+ },
+ {
+  "entry": "JU025",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E66",
+  "tellings": [
+   "T0042"
+  ]
+ },
+ {
+  "entry": "JU026",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E66",
+  "tellings": [
+   "T0043"
+  ]
+ },
+ {
+  "entry": "JU027",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-04-E87",
+  "tellings": [
+   "T0044"
+  ]
+ },
+ {
+  "entry": "JU028",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E51",
+  "tellings": [
+   "T0045"
+  ]
+ },
+ {
+  "entry": "JT018",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E13",
+  "tellings": [
+   "T0046"
+  ]
+ },
+ {
+  "entry": "JT019",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E12",
+  "tellings": [
+   "T0047"
+  ]
+ },
+ {
+  "entry": "JT020",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E12",
+  "tellings": [
+   "T0048"
+  ]
+ },
+ {
+  "entry": "JU029",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E12",
+  "tellings": [
+   "T0049"
+  ]
+ },
+ {
+  "entry": "JT021",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E12",
+  "tellings": [
+   "T0050"
+  ]
+ },
+ {
+  "entry": "JT022",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E32",
+  "tellings": [
+   "T0051"
+  ]
+ },
+ {
+  "entry": "JT023",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E32",
+  "tellings": [
+   "T0052"
+  ]
+ },
+ {
+  "entry": "JT024",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E18",
+  "tellings": [
+   "T0053"
+  ]
+ },
+ {
+  "entry": "JT025",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E25",
+  "tellings": [
+   "T0054"
+  ]
+ },
+ {
+  "entry": "JU030",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-05-E74",
+  "tellings": [
+   "T0055"
+  ]
+ },
+ {
+  "entry": "JU031",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E20",
+  "tellings": [
+   "T0056"
+  ]
+ },
+ {
+  "entry": "JT026",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E06",
+  "tellings": [
+   "T0057"
+  ]
+ },
+ {
+  "entry": "JU032",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-04-E36",
+  "tellings": [
+   "T0058"
+  ]
+ },
+ {
+  "entry": "JT027",
+  "caliph": "Uthman",
+  "event_id": "EV-UMA-LEAD-04-E36",
+  "tellings": [
+   "T0059"
+  ]
+ },
+ {
+  "entry": "JT028",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E09",
+  "tellings": [
+   "T0060"
+  ]
+ },
+ {
+  "entry": "JT029",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Syria-01-E02",
+  "tellings": [
+   "T0061"
+  ]
+ },
+ {
+  "entry": "JU033",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E29",
+  "tellings": [
+   "T0062"
+  ]
+ },
+ {
+  "entry": "JU034",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E22",
+  "tellings": [
+   "T0063"
+  ]
+ },
+ {
+  "entry": "JU035",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E22",
+  "tellings": [
+   "T0064"
+  ]
+ },
+ {
+  "entry": "JU036",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E101",
+  "tellings": [
+   "T0065"
+  ]
+ },
+ {
+  "entry": "JT030",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E17",
+  "tellings": [
+   "T0066"
+  ]
+ },
+ {
+  "entry": "JT031",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E62",
+  "tellings": [
+   "T0067"
+  ]
+ },
+ {
+  "entry": "JT032",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E08",
+  "tellings": [
+   "T0068"
+  ]
+ },
+ {
+  "entry": "JT033",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E08",
+  "tellings": [
+   "T0069"
+  ]
+ },
+ {
+  "entry": "JT034",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E24",
+  "tellings": [
+   "T0070",
+   "T0071"
+  ]
+ },
+ {
+  "entry": "JT035",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E24",
+  "tellings": [
+   "T0072"
+  ]
+ },
+ {
+  "entry": "JU037",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E26",
+  "tellings": [
+   "T0073"
+  ]
+ },
+ {
+  "entry": "JT036",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E49",
+  "tellings": [
+   "T0074"
+  ]
+ },
+ {
+  "entry": "JT037",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E49",
+  "tellings": [
+   "T0075"
+  ]
+ },
+ {
+  "entry": "JT038",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E54",
+  "tellings": [
+   "T0076"
+  ]
+ },
+ {
+  "entry": "JT039",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E62",
+  "tellings": [
+   "T0077"
+  ]
+ },
+ {
+  "entry": "JT040",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E62",
+  "tellings": [
+   "T0078"
+  ]
+ },
+ {
+  "entry": "JU038",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E31",
+  "tellings": [
+   "T0079"
+  ]
+ },
+ {
+  "entry": "JU039",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E31",
+  "tellings": [
+   "T0080"
+  ]
+ },
+ {
+  "entry": "JU040",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E31",
+  "tellings": [
+   "T0081"
+  ]
+ },
+ {
+  "entry": "JT041",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E28",
+  "tellings": [
+   "T0082"
+  ]
+ },
+ {
+  "entry": "JT042",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E28",
+  "tellings": [
+   "T0083"
+  ]
+ },
+ {
+  "entry": "JT043",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E28",
+  "tellings": [
+   "T0084"
+  ]
+ },
+ {
+  "entry": "JT044",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E28",
+  "tellings": [
+   "T0085"
+  ]
+ },
+ {
+  "entry": "JU041",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E50",
+  "tellings": [
+   "T0086"
+  ]
+ },
+ {
+  "entry": "JU042",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E18",
+  "tellings": [
+   "T0087"
+  ]
+ },
+ {
+  "entry": "JT045",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E15",
+  "tellings": [
+   "T0088",
+   "T0089"
+  ]
+ },
+ {
+  "entry": "JT046",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E15",
+  "tellings": [
+   "T0090"
+  ]
+ },
+ {
+  "entry": "JT047",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E15",
+  "tellings": [
+   "T0091"
+  ]
+ },
+ {
+  "entry": "JU043",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E88",
+  "tellings": [
+   "T0092"
+  ]
+ },
+ {
+  "entry": "JU044",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E57",
+  "tellings": [
+   "T0093"
+  ]
+ },
+ {
+  "entry": "JU045",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E88",
+  "tellings": [
+   "T0094"
+  ]
+ },
+ {
+  "entry": "JU046",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-06-E15",
+  "tellings": [
+   "T0095"
+  ]
+ },
+ {
+  "entry": "JT048",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E10",
+  "tellings": [
+   "T0096"
+  ]
+ },
+ {
+  "entry": "JT049",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E21",
+  "tellings": [
+   "T0097"
+  ]
+ },
+ {
+  "entry": "JT050",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E21",
+  "tellings": [
+   "T0098"
+  ]
+ },
+ {
+  "entry": "JT051",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E10",
+  "tellings": [
+   "T0099"
+  ]
+ },
+ {
+  "entry": "JT052",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E10",
+  "tellings": [
+   "T0100"
+  ]
+ },
+ {
+  "entry": "JT053",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E04",
+  "tellings": [
+   "T0101"
+  ]
+ },
+ {
+  "entry": "JT054",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E04",
+  "tellings": [
+   "T0102"
+  ]
+ },
+ {
+  "entry": "JT055",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E04",
+  "tellings": [
+   "T0103"
+  ]
+ },
+ {
+  "entry": "JU047",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E22",
+  "tellings": [
+   "T0104"
+  ]
+ },
+ {
+  "entry": "JU048",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E22",
+  "tellings": [
+   "T0105"
+  ]
+ },
+ {
+  "entry": "JU049",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E22",
+  "tellings": [
+   "T0106"
+  ]
+ },
+ {
+  "entry": "JU050",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E22",
+  "tellings": [
+   "T0107"
+  ]
+ },
+ {
+  "entry": "JT056",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E04",
+  "tellings": [
+   "T0108"
+  ]
+ },
+ {
+  "entry": "JU051",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-02-E03",
+  "tellings": [
+   "T0109"
+  ]
+ },
+ {
+  "entry": "JU052",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E69",
+  "tellings": [
+   "T0110"
+  ]
+ },
+ {
+  "entry": "JU053",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E69",
+  "tellings": [
+   "T0111"
+  ]
+ },
+ {
+  "entry": "JT057",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E28",
+  "tellings": [
+   "T0112"
+  ]
+ },
+ {
+  "entry": "JT058",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E28",
+  "tellings": [
+   "T0113"
+  ]
+ },
+ {
+  "entry": "JT059",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E79",
+  "tellings": [
+   "T0114"
+  ]
+ },
+ {
+  "entry": "JT060",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E79",
+  "tellings": [
+   "T0115"
+  ]
+ },
+ {
+  "entry": "JT061",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E23",
+  "tellings": [
+   "T0116"
+  ]
+ },
+ {
+  "entry": "JT062",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E34",
+  "tellings": [
+   "T0117"
+  ]
+ },
+ {
+  "entry": "JT063",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E34",
+  "tellings": [
+   "T0118"
+  ]
+ },
+ {
+  "entry": "JU054",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E30",
+  "tellings": [
+   "T0119"
+  ]
+ },
+ {
+  "entry": "JU055",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E30",
+  "tellings": [
+   "T0120"
+  ]
+ },
+ {
+  "entry": "JT064",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E19",
+  "tellings": [
+   "T0121"
+  ]
+ },
+ {
+  "entry": "JT065",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E46",
+  "tellings": [
+   "T0122"
+  ]
+ },
+ {
+  "entry": "JU056",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E77",
+  "tellings": [
+   "T0123"
+  ]
+ },
+ {
+  "entry": "JU057",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E77",
+  "tellings": [
+   "T0124"
+  ]
+ },
+ {
+  "entry": "JU058",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E97",
+  "tellings": [
+   "T0125"
+  ]
+ },
+ {
+  "entry": "JT066",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E14",
+  "tellings": [
+   "T0126"
+  ]
+ },
+ {
+  "entry": "JU059",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Syria-01-E03",
+  "tellings": [
+   "T0127"
+  ]
+ },
+ {
+  "entry": "JU060",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E41",
+  "tellings": [
+   "T0128"
+  ]
+ },
+ {
+  "entry": "JU061",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E41",
+  "tellings": [
+   "T0129"
+  ]
+ },
+ {
+  "entry": "JT067",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E11",
+  "tellings": [
+   "T0130"
+  ]
+ },
+ {
+  "entry": "JT068",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E43",
+  "tellings": [
+   "T0131"
+  ]
+ },
+ {
+  "entry": "JU062",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E04",
+  "tellings": [
+   "T0132"
+  ]
+ },
+ {
+  "entry": "JU063",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E04",
+  "tellings": [
+   "T0133"
+  ]
+ },
+ {
+  "entry": "JU064",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E04",
+  "tellings": [
+   "T0134"
+  ]
+ },
+ {
+  "entry": "JT069",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E14",
+  "tellings": [
+   "T0135"
+  ]
+ },
+ {
+  "entry": "JU065",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-03-E45",
+  "tellings": [
+   "T0136"
+  ]
+ },
+ {
+  "entry": "JT070",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E50",
+  "tellings": [
+   "T0137"
+  ]
+ },
+ {
+  "entry": "JT071",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E50",
+  "tellings": [
+   "T0138"
+  ]
+ },
+ {
+  "entry": "JT072",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E24",
+  "tellings": [
+   "T0139"
+  ]
+ },
+ {
+  "entry": "JT073",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E11",
+  "tellings": [
+   "T0140"
+  ]
+ },
+ {
+  "entry": "JT074",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E11",
+  "tellings": [
+   "T0141"
+  ]
+ },
+ {
+  "entry": "JT075",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E11",
+  "tellings": [
+   "T0142"
+  ]
+ },
+ {
+  "entry": "JT076",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E55",
+  "tellings": [
+   "T0143"
+  ]
+ },
+ {
+  "entry": "JT077",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E42",
+  "tellings": [
+   "T0144"
+  ]
+ },
+ {
+  "entry": "JT078",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E42",
+  "tellings": [
+   "T0145"
+  ]
+ },
+ {
+  "entry": "JU066",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E01",
+  "tellings": [
+   "T0146"
+  ]
+ },
+ {
+  "entry": "JT079",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Syria-01-E12",
+  "tellings": [
+   "T0147"
+  ]
+ },
+ {
+  "entry": "JT080",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E37",
+  "tellings": [
+   "T0148"
+  ]
+ },
+ {
+  "entry": "JU067",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-LEAD-01-E48",
+  "tellings": [
+   "T0149"
+  ]
+ },
+ {
+  "entry": "JT081",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E48",
+  "tellings": [
+   "T0150"
+  ]
+ },
+ {
+  "entry": "JT082",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E56",
+  "tellings": [
+   "T0151"
+  ]
+ },
+ {
+  "entry": "JT083",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E56",
+  "tellings": [
+   "T0152"
+  ]
+ },
+ {
+  "entry": "JT084",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E56",
+  "tellings": [
+   "T0153"
+  ]
+ },
+ {
+  "entry": "JT085",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E28",
+  "tellings": [
+   "T0154"
+  ]
+ },
+ {
+  "entry": "JU068",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-LEAD-02-E01",
+  "tellings": [
+   "T0155"
+  ]
+ },
+ {
+  "entry": "JT086",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-02-E01",
+  "tellings": [
+   "T0156",
+   "T0157"
+  ]
+ },
+ {
+  "entry": "JT087",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E79",
+  "tellings": [
+   "T0158"
+  ]
+ },
+ {
+  "entry": "JU069",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-04-E23",
+  "tellings": [
+   "T0159"
+  ]
+ },
+ {
+  "entry": "JU070",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E70",
+  "tellings": [
+   "T0160"
+  ]
+ },
+ {
+  "entry": "JT088",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E05",
+  "tellings": [
+   "T0161"
+  ]
+ },
+ {
+  "entry": "JT089",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E05",
+  "tellings": [
+   "T0162"
+  ]
+ },
+ {
+  "entry": "JT090",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E05",
+  "tellings": [
+   "T0163"
+  ]
+ },
+ {
+  "entry": "JT091",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E05",
+  "tellings": [
+   "T0164"
+  ]
+ },
+ {
+  "entry": "JU071",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E17",
+  "tellings": [
+   "T0165"
+  ]
+ },
+ {
+  "entry": "JU072",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E17",
+  "tellings": [
+   "T0166"
+  ]
+ },
+ {
+  "entry": "JU073",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E17",
+  "tellings": [
+   "T0167"
+  ]
+ },
+ {
+  "entry": "JU074",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E17",
+  "tellings": [
+   "T0168"
+  ]
+ },
+ {
+  "entry": "JU075",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E17",
+  "tellings": [
+   "T0169"
+  ]
+ },
+ {
+  "entry": "JT092",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E01",
+  "tellings": [
+   "T0170"
+  ]
+ },
+ {
+  "entry": "JT093",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E23",
+  "tellings": [
+   "T0171"
+  ]
+ },
+ {
+  "entry": "JT094",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E23",
+  "tellings": [
+   "T0172"
+  ]
+ },
+ {
+  "entry": "JU076",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E35",
+  "tellings": [
+   "T0173"
+  ]
+ },
+ {
+  "entry": "JU077",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-03-E84",
+  "tellings": [
+   "T0174"
+  ]
+ },
+ {
+  "entry": "JU078",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-04-E01",
+  "tellings": [
+   "T0175"
+  ]
+ },
+ {
+  "entry": "JU079",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E89",
+  "tellings": [
+   "T0176"
+  ]
+ },
+ {
+  "entry": "JT095",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E16",
+  "tellings": [
+   "T0177"
+  ]
+ },
+ {
+  "entry": "JT096",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E59",
+  "tellings": [
+   "T0178"
+  ]
+ },
+ {
+  "entry": "JU080",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E74",
+  "tellings": [
+   "T0179"
+  ]
+ },
+ {
+  "entry": "JU081",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E73",
+  "tellings": [
+   "T0180"
+  ]
+ },
+ {
+  "entry": "JT097",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E78",
+  "tellings": [
+   "T0181"
+  ]
+ },
+ {
+  "entry": "JT098",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E78",
+  "tellings": [
+   "T0182"
+  ]
+ },
+ {
+  "entry": "JT099",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E78",
+  "tellings": [
+   "T0183"
+  ]
+ },
+ {
+  "entry": "JU082",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E34",
+  "tellings": [
+   "T0184"
+  ]
+ },
+ {
+  "entry": "JU083",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E34",
+  "tellings": [
+   "T0185"
+  ]
+ },
+ {
+  "entry": "JT100",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E11",
+  "tellings": [
+   "T0186"
+  ]
+ },
+ {
+  "entry": "JT101",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E11",
+  "tellings": [
+   "T0187"
+  ]
+ },
+ {
+  "entry": "JT102",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E26",
+  "tellings": [
+   "T0188"
+  ]
+ },
+ {
+  "entry": "JT103",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E26",
+  "tellings": [
+   "T0189"
+  ]
+ },
+ {
+  "entry": "JT104",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E26",
+  "tellings": [
+   "T0190"
+  ]
+ },
+ {
+  "entry": "JT105",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E26",
+  "tellings": [
+   "T0191"
+  ]
+ },
+ {
+  "entry": "JT106",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E26",
+  "tellings": [
+   "T0192"
+  ]
+ },
+ {
+  "entry": "JT107",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E26",
+  "tellings": [
+   "T0193"
+  ]
+ },
+ {
+  "entry": "JU084",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E34",
+  "tellings": [
+   "T0194"
+  ]
+ },
+ {
+  "entry": "JU085",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E34",
+  "tellings": [
+   "T0195"
+  ]
+ },
+ {
+  "entry": "JT108",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E09",
+  "tellings": [
+   "T0196"
+  ]
+ },
+ {
+  "entry": "JT109",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E09",
+  "tellings": [
+   "T0197"
+  ]
+ },
+ {
+  "entry": "JT110",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E09",
+  "tellings": [
+   "T0198"
+  ]
+ },
+ {
+  "entry": "JU086",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E82",
+  "tellings": [
+   "T0199"
+  ]
+ },
+ {
+  "entry": "JU087",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E69",
+  "tellings": [
+   "T0200"
+  ]
+ },
+ {
+  "entry": "JU088",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E89",
+  "tellings": [
+   "T0201"
+  ]
+ },
+ {
+  "entry": "JT111",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E25",
+  "tellings": [
+   "T0202"
+  ]
+ },
+ {
+  "entry": "JU089",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E49",
+  "tellings": [
+   "T0203"
+  ]
+ },
+ {
+  "entry": "JU090",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E49",
+  "tellings": [
+   "T0204"
+  ]
+ },
+ {
+  "entry": "JT112",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E27",
+  "tellings": [
+   "T0205"
+  ]
+ },
+ {
+  "entry": "JU091",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E44",
+  "tellings": [
+   "T0206"
+  ]
+ },
+ {
+  "entry": "JU092",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E44",
+  "tellings": [
+   "T0207"
+  ]
+ },
+ {
+  "entry": "JU093",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E44",
+  "tellings": [
+   "T0208"
+  ]
+ },
+ {
+  "entry": "JU094",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E44",
+  "tellings": [
+   "T0209"
+  ]
+ },
+ {
+  "entry": "JU095",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E44",
+  "tellings": [
+   "T0210"
+  ]
+ },
+ {
+  "entry": "JU096",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E20",
+  "tellings": [
+   "T0211"
+  ]
+ },
+ {
+  "entry": "JT113",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E01",
+  "tellings": [
+   "T0212"
+  ]
+ },
+ {
+  "entry": "JT114",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E01",
+  "tellings": [
+   "T0213"
+  ]
+ },
+ {
+  "entry": "JT115",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E01",
+  "tellings": [
+   "T0214"
+  ]
+ },
+ {
+  "entry": "JU097",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E01",
+  "tellings": [
+   "T0215"
+  ]
+ },
+ {
+  "entry": "JT116",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E21",
+  "tellings": [
+   "T0216"
+  ]
+ },
+ {
+  "entry": "JT117",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E21",
+  "tellings": [
+   "T0217"
+  ]
+ },
+ {
+  "entry": "JT118",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E21",
+  "tellings": [
+   "T0218"
+  ]
+ },
+ {
+  "entry": "JU098",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E07",
+  "tellings": [
+   "T0219"
+  ]
+ },
+ {
+  "entry": "JT119",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E09",
+  "tellings": [
+   "T0220"
+  ]
+ },
+ {
+  "entry": "JT120",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E29",
+  "tellings": [
+   "T0221"
+  ]
+ },
+ {
+  "entry": "JT121",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E29",
+  "tellings": [
+   "T0222"
+  ]
+ },
+ {
+  "entry": "JT122",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E29",
+  "tellings": [
+   "T0223"
+  ]
+ },
+ {
+  "entry": "JU099",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E05",
+  "tellings": [
+   "T0224",
+   "T0225"
+  ]
+ },
+ {
+  "entry": "JT123",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E06",
+  "tellings": [
+   "T0226"
+  ]
+ },
+ {
+  "entry": "JT124",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E06",
+  "tellings": [
+   "T0227"
+  ]
+ },
+ {
+  "entry": "JU100",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E36",
+  "tellings": [
+   "T0228"
+  ]
+ },
+ {
+  "entry": "JU101",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Egypt-01-E07",
+  "tellings": [
+   "T0229"
+  ]
+ },
+ {
+  "entry": "JU102",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Egypt-01-E07",
+  "tellings": [
+   "T0230",
+   "T0231"
+  ]
+ },
+ {
+  "entry": "JT125",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E36",
+  "tellings": [
+   "T0232"
+  ]
+ },
+ {
+  "entry": "JT126",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E36",
+  "tellings": [
+   "T0233"
+  ]
+ },
+ {
+  "entry": "JT127",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E36",
+  "tellings": [
+   "T0234"
+  ]
+ },
+ {
+  "entry": "JT128",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E36",
+  "tellings": [
+   "T0235"
+  ]
+ },
+ {
+  "entry": "JT129",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E36",
+  "tellings": [
+   "T0236"
+  ]
+ },
+ {
+  "entry": "JT130",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E46",
+  "tellings": [
+   "T0237"
+  ]
+ },
+ {
+  "entry": "JT131",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E46",
+  "tellings": [
+   "T0238"
+  ]
+ },
+ {
+  "entry": "JT132",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E46",
+  "tellings": [
+   "T0239"
+  ]
+ },
+ {
+  "entry": "JT133",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E46",
+  "tellings": [
+   "T0240"
+  ]
+ },
+ {
+  "entry": "JT134",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E25",
+  "tellings": [
+   "T0241",
+   "T0242"
+  ]
+ },
+ {
+  "entry": "JT135",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E25",
+  "tellings": [
+   "T0243"
+  ]
+ },
+ {
+  "entry": "JT136",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E66",
+  "tellings": [
+   "T0244"
+  ]
+ },
+ {
+  "entry": "JT137",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E66",
+  "tellings": [
+   "T0245"
+  ]
+ },
+ {
+  "entry": "JT138",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E73",
+  "tellings": [
+   "T0246"
+  ]
+ },
+ {
+  "entry": "JU103",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-04-E51",
+  "tellings": [
+   "T0247"
+  ]
+ },
+ {
+  "entry": "JU104",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-04-E51",
+  "tellings": [
+   "T0248"
+  ]
+ },
+ {
+  "entry": "JU105",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E21",
+  "tellings": [
+   "T0249"
+  ]
+ },
+ {
+  "entry": "JU106",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E38",
+  "tellings": [
+   "T0250"
+  ]
+ },
+ {
+  "entry": "JU107",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E47",
+  "tellings": [
+   "T0251"
+  ]
+ },
+ {
+  "entry": "JU108",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E14",
+  "tellings": [
+   "T0252"
+  ]
+ },
+ {
+  "entry": "JU109",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E14",
+  "tellings": [
+   "T0253"
+  ]
+ },
+ {
+  "entry": "JU110",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E12",
+  "tellings": [
+   "T0254"
+  ]
+ },
+ {
+  "entry": "JU111",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E28",
+  "tellings": [
+   "T0255"
+  ]
+ },
+ {
+  "entry": "JT139",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E74",
+  "tellings": [
+   "T0256"
+  ]
+ },
+ {
+  "entry": "JU112",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Egypt-01-E19",
+  "tellings": [
+   "T0257"
+  ]
+ },
+ {
+  "entry": "JU113",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E23",
+  "tellings": [
+   "T0258"
+  ]
+ },
+ {
+  "entry": "JU114",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E38",
+  "tellings": [
+   "T0259"
+  ]
+ },
+ {
+  "entry": "JU115",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E38",
+  "tellings": [
+   "T0260"
+  ]
+ },
+ {
+  "entry": "JU116",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E38",
+  "tellings": [
+   "T0261"
+  ]
+ },
+ {
+  "entry": "JT140",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E54",
+  "tellings": [
+   "T0262"
+  ]
+ },
+ {
+  "entry": "JT141",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E54",
+  "tellings": [
+   "T0263"
+  ]
+ },
+ {
+  "entry": "JT142",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E38",
+  "tellings": [
+   "T0264"
+  ]
+ },
+ {
+  "entry": "JT143",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E08",
+  "tellings": [
+   "T0265"
+  ]
+ },
+ {
+  "entry": "JT144",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E08",
+  "tellings": [
+   "T0266"
+  ]
+ },
+ {
+  "entry": "JT145",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E08",
+  "tellings": [
+   "T0267"
+  ]
+ },
+ {
+  "entry": "JT146",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E08",
+  "tellings": [
+   "T0268"
+  ]
+ },
+ {
+  "entry": "JT147",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E38",
+  "tellings": [
+   "T0269"
+  ]
+ },
+ {
+  "entry": "JT148",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E38",
+  "tellings": [
+   "T0270"
+  ]
+ },
+ {
+  "entry": "JT149",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E61",
+  "tellings": [
+   "T0271"
+  ]
+ },
+ {
+  "entry": "JT150",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E36",
+  "tellings": [
+   "T0272"
+  ]
+ },
+ {
+  "entry": "JT151",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E36",
+  "tellings": [
+   "T0273"
+  ]
+ },
+ {
+  "entry": "JT152",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E36",
+  "tellings": [
+   "T0274"
+  ]
+ },
+ {
+  "entry": "JT153",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0275"
+  ]
+ },
+ {
+  "entry": "JT154",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0276"
+  ]
+ },
+ {
+  "entry": "JT155",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0277"
+  ]
+ },
+ {
+  "entry": "JT156",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E08",
+  "tellings": [
+   "T0278"
+  ]
+ },
+ {
+  "entry": "JT157",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E49",
+  "tellings": [
+   "T0279"
+  ]
+ },
+ {
+  "entry": "JT158",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E06",
+  "tellings": [
+   "T0280"
+  ]
+ },
+ {
+  "entry": "JT159",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E22",
+  "tellings": [
+   "T0281"
+  ]
+ },
+ {
+  "entry": "JU117",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E40",
+  "tellings": [
+   "T0282"
+  ]
+ },
+ {
+  "entry": "JT160",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E25",
+  "tellings": [
+   "T0283",
+   "T0284"
+  ]
+ },
+ {
+  "entry": "JT161",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E25",
+  "tellings": [
+   "T0285"
+  ]
+ },
+ {
+  "entry": "JT162",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E25",
+  "tellings": [
+   "T0286"
+  ]
+ },
+ {
+  "entry": "JT163",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E25",
+  "tellings": [
+   "T0287"
+  ]
+ },
+ {
+  "entry": "JT164",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E25",
+  "tellings": [
+   "T0288"
+  ]
+ },
+ {
+  "entry": "JU118",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E36",
+  "tellings": [
+   "T0289"
+  ]
+ },
+ {
+  "entry": "JT165",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E05",
+  "tellings": [
+   "T0290"
+  ]
+ },
+ {
+  "entry": "JT166",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E05",
+  "tellings": [
+   "T0291"
+  ]
+ },
+ {
+  "entry": "JT167",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E05",
+  "tellings": [
+   "T0292"
+  ]
+ },
+ {
+  "entry": "JU119",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E03",
+  "tellings": [
+   "T0293"
+  ]
+ },
+ {
+  "entry": "JT168",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E20",
+  "tellings": [
+   "T0294"
+  ]
+ },
+ {
+  "entry": "JT169",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E20",
+  "tellings": [
+   "T0295"
+  ]
+ },
+ {
+  "entry": "JT170",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E19",
+  "tellings": [
+   "T0296"
+  ]
+ },
+ {
+  "entry": "JT171",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E71",
+  "tellings": [
+   "T0297"
+  ]
+ },
+ {
+  "entry": "JU120",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E43",
+  "tellings": [
+   "T0298"
+  ]
+ },
+ {
+  "entry": "JU121",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E31",
+  "tellings": [
+   "T0299"
+  ]
+ },
+ {
+  "entry": "JT172",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E45",
+  "tellings": [
+   "T0300"
+  ]
+ },
+ {
+  "entry": "JT173",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E09",
+  "tellings": [
+   "T0301"
+  ]
+ },
+ {
+  "entry": "JT174",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E09",
+  "tellings": [
+   "T0302"
+  ]
+ },
+ {
+  "entry": "JT175",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0303"
+  ]
+ },
+ {
+  "entry": "JT176",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0304"
+  ]
+ },
+ {
+  "entry": "JT177",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0305"
+  ]
+ },
+ {
+  "entry": "JT178",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0306"
+  ]
+ },
+ {
+  "entry": "JT179",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0307"
+  ]
+ },
+ {
+  "entry": "JT180",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0308"
+  ]
+ },
+ {
+  "entry": "JT181",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0309"
+  ]
+ },
+ {
+  "entry": "JT182",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E01",
+  "tellings": [
+   "T0310"
+  ]
+ },
+ {
+  "entry": "JT183",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E48",
+  "tellings": [
+   "T0311"
+  ]
+ },
+ {
+  "entry": "JT184",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E13",
+  "tellings": [
+   "T0312"
+  ]
+ },
+ {
+  "entry": "JT185",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E09",
+  "tellings": [
+   "T0313"
+  ]
+ },
+ {
+  "entry": "JT186",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E09",
+  "tellings": [
+   "T0314"
+  ]
+ },
+ {
+  "entry": "JT187",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E09",
+  "tellings": [
+   "T0315"
+  ]
+ },
+ {
+  "entry": "JT188",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E09",
+  "tellings": [
+   "T0316"
+  ]
+ },
+ {
+  "entry": "JT189",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E09",
+  "tellings": [
+   "T0317"
+  ]
+ },
+ {
+  "entry": "JT190",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E09",
+  "tellings": [
+   "T0318"
+  ]
+ },
+ {
+  "entry": "JU122",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E39",
+  "tellings": [
+   "T0319"
+  ]
+ },
+ {
+  "entry": "JU123",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E08",
+  "tellings": [
+   "T0320"
+  ]
+ },
+ {
+  "entry": "JU124",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E08",
+  "tellings": [
+   "T0321"
+  ]
+ },
+ {
+  "entry": "JU125",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E50",
+  "tellings": [
+   "T0322"
+  ]
+ },
+ {
+  "entry": "JU126",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E50",
+  "tellings": [
+   "T0323"
+  ]
+ },
+ {
+  "entry": "JU127",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E63",
+  "tellings": [
+   "T0324"
+  ]
+ },
+ {
+  "entry": "JU128",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E63",
+  "tellings": [
+   "T0325"
+  ]
+ },
+ {
+  "entry": "JU129",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E63",
+  "tellings": [
+   "T0326"
+  ]
+ },
+ {
+  "entry": "JT191",
+  "caliph": "Uthman",
+  "event_id": "EV-UMA-OFF-Madina-01-E63",
+  "tellings": [
+   "T0327"
+  ]
+ },
+ {
+  "entry": "JU130",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E26",
+  "tellings": [
+   "T0328"
+  ]
+ },
+ {
+  "entry": "JT192",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Syria-01-E04",
+  "tellings": [
+   "T0329"
+  ]
+ },
+ {
+  "entry": "JU131",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E54",
+  "tellings": [
+   "T0330"
+  ]
+ },
+ {
+  "entry": "JT193",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E17",
+  "tellings": [
+   "T0331"
+  ]
+ },
+ {
+  "entry": "JU132",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-02-E16",
+  "tellings": [
+   "T0332"
+  ]
+ },
+ {
+  "entry": "JU133",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E12",
+  "tellings": [
+   "T0333"
+  ]
+ },
+ {
+  "entry": "JU134",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Egypt-01-E03",
+  "tellings": [
+   "T0334"
+  ]
+ },
+ {
+  "entry": "JU135",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E20",
+  "tellings": [
+   "T0335",
+   "T0336"
+  ]
+ },
+ {
+  "entry": "JU136",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E20",
+  "tellings": [
+   "T0337"
+  ]
+ },
+ {
+  "entry": "JT194",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E10",
+  "tellings": [
+   "T0338"
+  ]
+ },
+ {
+  "entry": "JT195",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E71",
+  "tellings": [
+   "T0339"
+  ]
+ },
+ {
+  "entry": "JT196",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E71",
+  "tellings": [
+   "T0340"
+  ]
+ },
+ {
+  "entry": "JT197",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E71",
+  "tellings": [
+   "T0341"
+  ]
+ },
+ {
+  "entry": "JU137",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Persia-01-E01",
+  "tellings": [
+   "T0342"
+  ]
+ },
+ {
+  "entry": "JU138",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Persia-01-E01",
+  "tellings": [
+   "T0343"
+  ]
+ },
+ {
+  "entry": "JU139",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E33",
+  "tellings": [
+   "T0344"
+  ]
+ },
+ {
+  "entry": "JT198",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E73",
+  "tellings": [
+   "T0345"
+  ]
+ },
+ {
+  "entry": "JT199",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E12",
+  "tellings": [
+   "T0346"
+  ]
+ },
+ {
+  "entry": "JT200",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E12",
+  "tellings": [
+   "T0347"
+  ]
+ },
+ {
+  "entry": "JU140",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E25",
+  "tellings": [
+   "T0348",
+   "T0349"
+  ]
+ },
+ {
+  "entry": "JU141",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E25",
+  "tellings": [
+   "T0350"
+  ]
+ },
+ {
+  "entry": "JU142",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E25",
+  "tellings": [
+   "T0351"
+  ]
+ },
+ {
+  "entry": "JU143",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E25",
+  "tellings": [
+   "T0352"
+  ]
+ },
+ {
+  "entry": "JU144",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E25",
+  "tellings": [
+   "T0353"
+  ]
+ },
+ {
+  "entry": "JU145",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E25",
+  "tellings": [
+   "T0354"
+  ]
+ },
+ {
+  "entry": "JU146",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E25",
+  "tellings": [
+   "T0355"
+  ]
+ },
+ {
+  "entry": "JU147",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E17",
+  "tellings": [
+   "T0356"
+  ]
+ },
+ {
+  "entry": "JU148",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E17",
+  "tellings": [
+   "T0357"
+  ]
+ },
+ {
+  "entry": "JU149",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E32",
+  "tellings": [
+   "T0358"
+  ]
+ },
+ {
+  "entry": "JU150",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E32",
+  "tellings": [
+   "T0359"
+  ]
+ },
+ {
+  "entry": "JU151",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E32",
+  "tellings": [
+   "T0360"
+  ]
+ },
+ {
+  "entry": "JT201",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E07",
+  "tellings": [
+   "T0361"
+  ]
+ },
+ {
+  "entry": "JU152",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E78",
+  "tellings": [
+   "T0362"
+  ]
+ },
+ {
+  "entry": "JU153",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E78",
+  "tellings": [
+   "T0363"
+  ]
+ },
+ {
+  "entry": "JU154",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E30",
+  "tellings": [
+   "T0364"
+  ]
+ },
+ {
+  "entry": "JU155",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E34",
+  "tellings": [
+   "T0365"
+  ]
+ },
+ {
+  "entry": "JT202",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E08",
+  "tellings": [
+   "T0366"
+  ]
+ },
+ {
+  "entry": "JU156",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E27",
+  "tellings": [
+   "T0367"
+  ]
+ },
+ {
+  "entry": "JU157",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E27",
+  "tellings": [
+   "T0368"
+  ]
+ },
+ {
+  "entry": "JU158",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E27",
+  "tellings": [
+   "T0369"
+  ]
+ },
+ {
+  "entry": "JU159",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E27",
+  "tellings": [
+   "T0370"
+  ]
+ },
+ {
+  "entry": "JT203",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E13",
+  "tellings": [
+   "T0371",
+   "T0372"
+  ]
+ },
+ {
+  "entry": "JT204",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E13",
+  "tellings": [
+   "T0373"
+  ]
+ },
+ {
+  "entry": "JT205",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E18",
+  "tellings": [
+   "T0374"
+  ]
+ },
+ {
+  "entry": "JT206",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E44",
+  "tellings": [
+   "T0375"
+  ]
+ },
+ {
+  "entry": "JT207",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E44",
+  "tellings": [
+   "T0376"
+  ]
+ },
+ {
+  "entry": "JT208",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E44",
+  "tellings": [
+   "T0377"
+  ]
+ },
+ {
+  "entry": "JU160",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-OFF-Madina-01-E12",
+  "tellings": [
+   "T0378"
+  ]
+ },
+ {
+  "entry": "JT209",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E12",
+  "tellings": [
+   "T0379"
+  ]
+ },
+ {
+  "entry": "JT210",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E44",
+  "tellings": [
+   "T0380"
+  ]
+ },
+ {
+  "entry": "JT211",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E79",
+  "tellings": [
+   "T0381"
+  ]
+ },
+ {
+  "entry": "JU161",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E56",
+  "tellings": [
+   "T0382"
+  ]
+ },
+ {
+  "entry": "JU162",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E56",
+  "tellings": [
+   "T0383"
+  ]
+ },
+ {
+  "entry": "JT212",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E64",
+  "tellings": [
+   "T0384"
+  ]
+ },
+ {
+  "entry": "JT213",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E64",
+  "tellings": [
+   "T0385"
+  ]
+ },
+ {
+  "entry": "JT214",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E64",
+  "tellings": [
+   "T0386"
+  ]
+ },
+ {
+  "entry": "JT215",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E64",
+  "tellings": [
+   "T0387"
+  ]
+ },
+ {
+  "entry": "JT216",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E64",
+  "tellings": [
+   "T0388"
+  ]
+ },
+ {
+  "entry": "JU163",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E103",
+  "tellings": [
+   "T0389"
+  ]
+ },
+ {
+  "entry": "JU164",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E103",
+  "tellings": [
+   "T0390"
+  ]
+ },
+ {
+  "entry": "JU165",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Basra-01-E03",
+  "tellings": [
+   "T0391"
+  ]
+ },
+ {
+  "entry": "JU166",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Basra-01-E03",
+  "tellings": [
+   "T0392"
+  ]
+ },
+ {
+  "entry": "JU167",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E17",
+  "tellings": [
+   "T0393"
+  ]
+ },
+ {
+  "entry": "JU168",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E17",
+  "tellings": [
+   "T0394"
+  ]
+ },
+ {
+  "entry": "JT217",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E35",
+  "tellings": [
+   "T0395"
+  ]
+ },
+ {
+  "entry": "JT218",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Syria-01-E01",
+  "tellings": [
+   "T0396",
+   "T0397",
+   "T0398"
+  ]
+ },
+ {
+  "entry": "JT219",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Syria-01-E01",
+  "tellings": [
+   "T0399"
+  ]
+ },
+ {
+  "entry": "JT220",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Syria-01-E01",
+  "tellings": [
+   "T0400"
+  ]
+ },
+ {
+  "entry": "JT221",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Syria-01-E01",
+  "tellings": [
+   "T0401"
+  ]
+ },
+ {
+  "entry": "JT222",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E56",
+  "tellings": [
+   "T0402"
+  ]
+ },
+ {
+  "entry": "JU169",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E05",
+  "tellings": [
+   "T0403"
+  ]
+ },
+ {
+  "entry": "JU170",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E05",
+  "tellings": [
+   "T0404"
+  ]
+ },
+ {
+  "entry": "JU171",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E10",
+  "tellings": [
+   "T0405"
+  ]
+ },
+ {
+  "entry": "JU172",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E10",
+  "tellings": [
+   "T0406"
+  ]
+ },
+ {
+  "entry": "JU173",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E45",
+  "tellings": [
+   "T0407",
+   "T0408"
+  ]
+ },
+ {
+  "entry": "JT223",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E14",
+  "tellings": [
+   "T0409"
+  ]
+ },
+ {
+  "entry": "JU174",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E30",
+  "tellings": [
+   "T0410"
+  ]
+ },
+ {
+  "entry": "JT224",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E16",
+  "tellings": [
+   "T0411"
+  ]
+ },
+ {
+  "entry": "JT225",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E16",
+  "tellings": [
+   "T0412"
+  ]
+ },
+ {
+  "entry": "JT226",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E16",
+  "tellings": [
+   "T0413"
+  ]
+ },
+ {
+  "entry": "JT227",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E16",
+  "tellings": [
+   "T0414",
+   "T0415"
+  ]
+ },
+ {
+  "entry": "JU175",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E36",
+  "tellings": [
+   "T0416"
+  ]
+ },
+ {
+  "entry": "JU176",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E36",
+  "tellings": [
+   "T0417"
+  ]
+ },
+ {
+  "entry": "JU177",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E36",
+  "tellings": [
+   "T0418"
+  ]
+ },
+ {
+  "entry": "JU178",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E36",
+  "tellings": [
+   "T0419"
+  ]
+ },
+ {
+  "entry": "JT228",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E78",
+  "tellings": [
+   "T0420"
+  ]
+ },
+ {
+  "entry": "JU179",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E10",
+  "tellings": [
+   "T0421"
+  ]
+ },
+ {
+  "entry": "JU180",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E10",
+  "tellings": [
+   "T0422"
+  ]
+ },
+ {
+  "entry": "JU181",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E11",
+  "tellings": [
+   "T0423"
+  ]
+ },
+ {
+  "entry": "JU182",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E11",
+  "tellings": [
+   "T0424"
+  ]
+ },
+ {
+  "entry": "JU183",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E11",
+  "tellings": [
+   "T0425"
+  ]
+ },
+ {
+  "entry": "JU184",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E80",
+  "tellings": [
+   "T0426"
+  ]
+ },
+ {
+  "entry": "JU185",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E80",
+  "tellings": [
+   "T0427"
+  ]
+ },
+ {
+  "entry": "JT229",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E27",
+  "tellings": [
+   "T0428"
+  ]
+ },
+ {
+  "entry": "JT230",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E27",
+  "tellings": [
+   "T0429"
+  ]
+ },
+ {
+  "entry": "JT231",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E27",
+  "tellings": [
+   "T0430"
+  ]
+ },
+ {
+  "entry": "JT232",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E79",
+  "tellings": [
+   "T0431"
+  ]
+ },
+ {
+  "entry": "JT233",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E79",
+  "tellings": [
+   "T0432"
+  ]
+ },
+ {
+  "entry": "JT234",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E79",
+  "tellings": [
+   "T0433"
+  ]
+ },
+ {
+  "entry": "JT235",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E79",
+  "tellings": [
+   "T0434"
+  ]
+ },
+ {
+  "entry": "JT236",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E79",
+  "tellings": [
+   "T0435"
+  ]
+ },
+ {
+  "entry": "JT237",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E17",
+  "tellings": [
+   "T0436"
+  ]
+ },
+ {
+  "entry": "JU186",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E05",
+  "tellings": [
+   "T0437"
+  ]
+ },
+ {
+  "entry": "JU187",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E05",
+  "tellings": [
+   "T0438"
+  ]
+ },
+ {
+  "entry": "JT238",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E36",
+  "tellings": [
+   "T0439",
+   "T0440"
+  ]
+ },
+ {
+  "entry": "JT239",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E36",
+  "tellings": [
+   "T0441"
+  ]
+ },
+ {
+  "entry": "JT240",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E36",
+  "tellings": [
+   "T0442"
+  ]
+ },
+ {
+  "entry": "JT241",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E36",
+  "tellings": [
+   "T0443"
+  ]
+ },
+ {
+  "entry": "JT242",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E22",
+  "tellings": [
+   "T0444"
+  ]
+ },
+ {
+  "entry": "JT243",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E07",
+  "tellings": [
+   "T0445"
+  ]
+ },
+ {
+  "entry": "JT244",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E07",
+  "tellings": [
+   "T0446"
+  ]
+ },
+ {
+  "entry": "JU188",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E02",
+  "tellings": [
+   "T0447"
+  ]
+ },
+ {
+  "entry": "JU189",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-06-E13",
+  "tellings": [
+   "T0448"
+  ]
+ },
+ {
+  "entry": "JT245",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E15",
+  "tellings": [
+   "T0449"
+  ]
+ },
+ {
+  "entry": "JT246",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E29",
+  "tellings": [
+   "T0450"
+  ]
+ },
+ {
+  "entry": "JU190",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E20",
+  "tellings": [
+   "T0451"
+  ]
+ },
+ {
+  "entry": "JT247",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E67",
+  "tellings": [
+   "T0452"
+  ]
+ },
+ {
+  "entry": "JU191",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E74",
+  "tellings": [
+   "T0453"
+  ]
+ },
+ {
+  "entry": "JU192",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E28",
+  "tellings": [
+   "T0454"
+  ]
+ },
+ {
+  "entry": "JU193",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E28",
+  "tellings": [
+   "T0455"
+  ]
+ },
+ {
+  "entry": "JT248",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E15",
+  "tellings": [
+   "T0456"
+  ]
+ },
+ {
+  "entry": "JT249",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E15",
+  "tellings": [
+   "T0457"
+  ]
+ },
+ {
+  "entry": "JT250",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E15",
+  "tellings": [
+   "T0458"
+  ]
+ },
+ {
+  "entry": "JT251",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E15",
+  "tellings": [
+   "T0459"
+  ]
+ },
+ {
+  "entry": "JU194",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E65",
+  "tellings": [
+   "T0460"
+  ]
+ },
+ {
+  "entry": "JT252",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E17",
+  "tellings": [
+   "T0461"
+  ]
+ },
+ {
+  "entry": "JT253",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E17",
+  "tellings": [
+   "T0462"
+  ]
+ },
+ {
+  "entry": "JT254",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E31",
+  "tellings": [
+   "T0463"
+  ]
+ },
+ {
+  "entry": "JT255",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E31",
+  "tellings": [
+   "T0464"
+  ]
+ },
+ {
+  "entry": "JT256",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E82",
+  "tellings": [
+   "T0465"
+  ]
+ },
+ {
+  "entry": "JT257",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E17",
+  "tellings": [
+   "T0466"
+  ]
+ },
+ {
+  "entry": "JT258",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E17",
+  "tellings": [
+   "T0467"
+  ]
+ },
+ {
+  "entry": "JT259",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E17",
+  "tellings": [
+   "T0468"
+  ]
+ },
+ {
+  "entry": "JT260",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E17",
+  "tellings": [
+   "T0469"
+  ]
+ },
+ {
+  "entry": "JT261",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E59",
+  "tellings": [
+   "T0470"
+  ]
+ },
+ {
+  "entry": "JT262",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E07",
+  "tellings": [
+   "T0471"
+  ]
+ },
+ {
+  "entry": "JT263",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E07",
+  "tellings": [
+   "T0472"
+  ]
+ },
+ {
+  "entry": "JU195",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-02-E05",
+  "tellings": [
+   "T0473"
+  ]
+ },
+ {
+  "entry": "JU196",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E16",
+  "tellings": [
+   "T0474"
+  ]
+ },
+ {
+  "entry": "JT264",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E16",
+  "tellings": [
+   "T0475"
+  ]
+ },
+ {
+  "entry": "JT265",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E16",
+  "tellings": [
+   "T0476"
+  ]
+ },
+ {
+  "entry": "JU197",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Egypt-01-E21",
+  "tellings": [
+   "T0477"
+  ]
+ },
+ {
+  "entry": "JT266",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E28",
+  "tellings": [
+   "T0478"
+  ]
+ },
+ {
+  "entry": "JT267",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E28",
+  "tellings": [
+   "T0479"
+  ]
+ },
+ {
+  "entry": "JU198",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E45",
+  "tellings": [
+   "T0480"
+  ]
+ },
+ {
+  "entry": "JU199",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E27",
+  "tellings": [
+   "T0481"
+  ]
+ },
+ {
+  "entry": "JU200",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E21",
+  "tellings": [
+   "T0482",
+   "T0483"
+  ]
+ },
+ {
+  "entry": "JU201",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E21",
+  "tellings": [
+   "T0484"
+  ]
+ },
+ {
+  "entry": "JT268",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E19",
+  "tellings": [
+   "T0485"
+  ]
+ },
+ {
+  "entry": "JT269",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E21",
+  "tellings": [
+   "T0486",
+   "T0487"
+  ]
+ },
+ {
+  "entry": "JT270",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E36",
+  "tellings": [
+   "T0488"
+  ]
+ },
+ {
+  "entry": "JT271",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E12",
+  "tellings": [
+   "T0489"
+  ]
+ },
+ {
+  "entry": "JU202",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E90",
+  "tellings": [
+   "T0490"
+  ]
+ },
+ {
+  "entry": "JT272",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E42",
+  "tellings": [
+   "T0491"
+  ]
+ },
+ {
+  "entry": "JT273",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E42",
+  "tellings": [
+   "T0492"
+  ]
+ },
+ {
+  "entry": "JT274",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E09",
+  "tellings": [
+   "T0493"
+  ]
+ },
+ {
+  "entry": "JT275",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E09",
+  "tellings": [
+   "T0494"
+  ]
+ },
+ {
+  "entry": "JT276",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Egypt-01-E09",
+  "tellings": [
+   "T0495"
+  ]
+ },
+ {
+  "entry": "JT277",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E45",
+  "tellings": [
+   "T0496"
+  ]
+ },
+ {
+  "entry": "JU203",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E13",
+  "tellings": [
+   "T0497"
+  ]
+ },
+ {
+  "entry": "JT278",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E18",
+  "tellings": [
+   "T0498"
+  ]
+ },
+ {
+  "entry": "JU204",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E33",
+  "tellings": [
+   "T0499",
+   "T0500"
+  ]
+ },
+ {
+  "entry": "JU205",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E33",
+  "tellings": [
+   "T0501"
+  ]
+ },
+ {
+  "entry": "JU206",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E33",
+  "tellings": [
+   "T0502"
+  ]
+ },
+ {
+  "entry": "JU207",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E33",
+  "tellings": [
+   "T0503"
+  ]
+ },
+ {
+  "entry": "JU208",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E33",
+  "tellings": [
+   "T0504"
+  ]
+ },
+ {
+  "entry": "JU209",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E03",
+  "tellings": [
+   "T0505"
+  ]
+ },
+ {
+  "entry": "JU210",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E03",
+  "tellings": [
+   "T0506"
+  ]
+ },
+ {
+  "entry": "JT279",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E15",
+  "tellings": [
+   "T0507"
+  ]
+ },
+ {
+  "entry": "JT280",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E15",
+  "tellings": [
+   "T0508"
+  ]
+ },
+ {
+  "entry": "JT281",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E28",
+  "tellings": [
+   "T0509"
+  ]
+ },
+ {
+  "entry": "JU211",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-OFF-Madina-01-E10",
+  "tellings": [
+   "T0510"
+  ]
+ },
+ {
+  "entry": "JU212",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-02-E04",
+  "tellings": [
+   "T0511"
+  ]
+ },
+ {
+  "entry": "JU213",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E16",
+  "tellings": [
+   "T0512"
+  ]
+ },
+ {
+  "entry": "JU214",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E16",
+  "tellings": [
+   "T0513"
+  ]
+ },
+ {
+  "entry": "JU215",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E16",
+  "tellings": [
+   "T0514"
+  ]
+ },
+ {
+  "entry": "JU216",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E02",
+  "tellings": [
+   "T0515",
+   "T0516"
+  ]
+ },
+ {
+  "entry": "JU217",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E02",
+  "tellings": [
+   "T0517"
+  ]
+ },
+ {
+  "entry": "JT282",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E45",
+  "tellings": [
+   "T0518"
+  ]
+ },
+ {
+  "entry": "JT283",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E45",
+  "tellings": [
+   "T0519"
+  ]
+ },
+ {
+  "entry": "JU218",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E72",
+  "tellings": [
+   "T0520"
+  ]
+ },
+ {
+  "entry": "JT284",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E31",
+  "tellings": [
+   "T0521"
+  ]
+ },
+ {
+  "entry": "JT285",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E31",
+  "tellings": [
+   "T0522"
+  ]
+ },
+ {
+  "entry": "JU219",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E67",
+  "tellings": [
+   "T0523"
+  ]
+ },
+ {
+  "entry": "JT286",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E22",
+  "tellings": [
+   "T0524"
+  ]
+ },
+ {
+  "entry": "JT287",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E22",
+  "tellings": [
+   "T0525"
+  ]
+ },
+ {
+  "entry": "JU220",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-01-E05",
+  "tellings": [
+   "T0526"
+  ]
+ },
+ {
+  "entry": "JT288",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E19",
+  "tellings": [
+   "T0527"
+  ]
+ },
+ {
+  "entry": "JT289",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E19",
+  "tellings": [
+   "T0528"
+  ]
+ },
+ {
+  "entry": "JT290",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E65",
+  "tellings": [
+   "T0529",
+   "T0530"
+  ]
+ },
+ {
+  "entry": "JT291",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E65",
+  "tellings": [
+   "T0531"
+  ]
+ },
+ {
+  "entry": "JT292",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E65",
+  "tellings": [
+   "T0532"
+  ]
+ },
+ {
+  "entry": "JT293",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E65",
+  "tellings": [
+   "T0533"
+  ]
+ },
+ {
+  "entry": "JT294",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E65",
+  "tellings": [
+   "T0534"
+  ]
+ },
+ {
+  "entry": "JT295",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E47",
+  "tellings": [
+   "T0535"
+  ]
+ },
+ {
+  "entry": "JT296",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E72",
+  "tellings": [
+   "T0536"
+  ]
+ },
+ {
+  "entry": "JT297",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E72",
+  "tellings": [
+   "T0537"
+  ]
+ },
+ {
+  "entry": "JT298",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E72",
+  "tellings": [
+   "T0538"
+  ]
+ },
+ {
+  "entry": "JU221",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E71",
+  "tellings": [
+   "T0539"
+  ]
+ },
+ {
+  "entry": "JT299",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Basra-01-E02",
+  "tellings": [
+   "T0540"
+  ]
+ },
+ {
+  "entry": "JT300",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Basra-01-E02",
+  "tellings": [
+   "T0541"
+  ]
+ },
+ {
+  "entry": "JT301",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Kufa-01-E13",
+  "tellings": [
+   "T0542"
+  ]
+ },
+ {
+  "entry": "JU222",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E32",
+  "tellings": [
+   "T0543"
+  ]
+ },
+ {
+  "entry": "JU223",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E32",
+  "tellings": [
+   "T0544"
+  ]
+ },
+ {
+  "entry": "JU224",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E32",
+  "tellings": [
+   "T0545"
+  ]
+ },
+ {
+  "entry": "JU225",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E32",
+  "tellings": [
+   "T0546"
+  ]
+ },
+ {
+  "entry": "JU226",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E32",
+  "tellings": [
+   "T0547"
+  ]
+ },
+ {
+  "entry": "JU227",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E10",
+  "tellings": [
+   "T0548",
+   "T0549"
+  ]
+ },
+ {
+  "entry": "JU228",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E10",
+  "tellings": [
+   "T0550",
+   "T0551"
+  ]
+ },
+ {
+  "entry": "JU229",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E10",
+  "tellings": [
+   "T0552"
+  ]
+ },
+ {
+  "entry": "JT302",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E05",
+  "tellings": [
+   "T0553"
+  ]
+ },
+ {
+  "entry": "JT303",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E05",
+  "tellings": [
+   "T0554"
+  ]
+ },
+ {
+  "entry": "JT304",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E05",
+  "tellings": [
+   "T0555"
+  ]
+ },
+ {
+  "entry": "JT305",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E05",
+  "tellings": [
+   "T0556"
+  ]
+ },
+ {
+  "entry": "JT306",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E05",
+  "tellings": [
+   "T0557"
+  ]
+ },
+ {
+  "entry": "JU230",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E04",
+  "tellings": [
+   "T0558"
+  ]
+ },
+ {
+  "entry": "JU231",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E55",
+  "tellings": [
+   "T0559"
+  ]
+ },
+ {
+  "entry": "JU232",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E06",
+  "tellings": [
+   "T0560"
+  ]
+ },
+ {
+  "entry": "JU233",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E06",
+  "tellings": [
+   "T0561"
+  ]
+ },
+ {
+  "entry": "JU234",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E06",
+  "tellings": [
+   "T0562"
+  ]
+ },
+ {
+  "entry": "JU235",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E06",
+  "tellings": [
+   "T0563"
+  ]
+ },
+ {
+  "entry": "JT307",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E57",
+  "tellings": [
+   "T0564"
+  ]
+ },
+ {
+  "entry": "JU236",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Egypt-01-E16",
+  "tellings": [
+   "T0565"
+  ]
+ },
+ {
+  "entry": "JU237",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Egypt-01-E16",
+  "tellings": [
+   "T0566"
+  ]
+ },
+ {
+  "entry": "JT308",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E04",
+  "tellings": [
+   "T0567"
+  ]
+ },
+ {
+  "entry": "JT309",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E04",
+  "tellings": [
+   "T0568"
+  ]
+ },
+ {
+  "entry": "JT310",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E04",
+  "tellings": [
+   "T0569"
+  ]
+ },
+ {
+  "entry": "JT311",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E45",
+  "tellings": [
+   "T0570"
+  ]
+ },
+ {
+  "entry": "JT312",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E20",
+  "tellings": [
+   "T0571"
+  ]
+ },
+ {
+  "entry": "JT313",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E03",
+  "tellings": [
+   "T0572"
+  ]
+ },
+ {
+  "entry": "JT314",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E03",
+  "tellings": [
+   "T0573"
+  ]
+ },
+ {
+  "entry": "JT315",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E90",
+  "tellings": [
+   "T0574"
+  ]
+ },
+ {
+  "entry": "JT316",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E90",
+  "tellings": [
+   "T0575"
+  ]
+ },
+ {
+  "entry": "JU238",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-04-E21",
+  "tellings": [
+   "T0576"
+  ]
+ },
+ {
+  "entry": "JT317",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E58",
+  "tellings": [
+   "T0577"
+  ]
+ },
+ {
+  "entry": "JT318",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E58",
+  "tellings": [
+   "T0578"
+  ]
+ },
+ {
+  "entry": "JU239",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-01-E07",
+  "tellings": [
+   "T0579"
+  ]
+ },
+ {
+  "entry": "JU240",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E34",
+  "tellings": [
+   "T0580"
+  ]
+ },
+ {
+  "entry": "JU241",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E45",
+  "tellings": [
+   "T0581"
+  ]
+ },
+ {
+  "entry": "JT319",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Basra-01-E01",
+  "tellings": [
+   "T0582"
+  ]
+ },
+ {
+  "entry": "JT320",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E07",
+  "tellings": [
+   "T0583"
+  ]
+ },
+ {
+  "entry": "JT321",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E48",
+  "tellings": [
+   "T0584"
+  ]
+ },
+ {
+  "entry": "JT322",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0585"
+  ]
+ },
+ {
+  "entry": "JT323",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0586"
+  ]
+ },
+ {
+  "entry": "JT324",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0587"
+  ]
+ },
+ {
+  "entry": "JT325",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0588"
+  ]
+ },
+ {
+  "entry": "JT326",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0589"
+  ]
+ },
+ {
+  "entry": "JT327",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0590"
+  ]
+ },
+ {
+  "entry": "JT328",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0591"
+  ]
+ },
+ {
+  "entry": "JT329",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0592"
+  ]
+ },
+ {
+  "entry": "JT330",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E10",
+  "tellings": [
+   "T0593"
+  ]
+ },
+ {
+  "entry": "JU242",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E11",
+  "tellings": [
+   "T0594"
+  ]
+ },
+ {
+  "entry": "JT331",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E05",
+  "tellings": [
+   "T0595"
+  ]
+ },
+ {
+  "entry": "JT332",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E05",
+  "tellings": [
+   "T0596"
+  ]
+ },
+ {
+  "entry": "JU243",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E15",
+  "tellings": [
+   "T0597"
+  ]
+ },
+ {
+  "entry": "JT333",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E26",
+  "tellings": [
+   "T0598"
+  ]
+ },
+ {
+  "entry": "JT334",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E25",
+  "tellings": [
+   "T0599"
+  ]
+ },
+ {
+  "entry": "JT335",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E25",
+  "tellings": [
+   "T0600"
+  ]
+ },
+ {
+  "entry": "JT336",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E23",
+  "tellings": [
+   "T0601"
+  ]
+ },
+ {
+  "entry": "JU244",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E20",
+  "tellings": [
+   "T0602"
+  ]
+ },
+ {
+  "entry": "JU245",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E20",
+  "tellings": [
+   "T0603"
+  ]
+ },
+ {
+  "entry": "JT337",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E06",
+  "tellings": [
+   "T0604"
+  ]
+ },
+ {
+  "entry": "JT338",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Arabia-01-E01",
+  "tellings": [
+   "T0605"
+  ]
+ },
+ {
+  "entry": "JT339",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Arabia-01-E01",
+  "tellings": [
+   "T0606"
+  ]
+ },
+ {
+  "entry": "JT340",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Arabia-01-E01",
+  "tellings": [
+   "T0607"
+  ]
+ },
+ {
+  "entry": "JT341",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E15",
+  "tellings": [
+   "T0608"
+  ]
+ },
+ {
+  "entry": "JU246",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E16",
+  "tellings": [
+   "T0609"
+  ]
+ },
+ {
+  "entry": "JU247",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E16",
+  "tellings": [
+   "T0610"
+  ]
+ },
+ {
+  "entry": "JT342",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E27",
+  "tellings": [
+   "T0611"
+  ]
+ },
+ {
+  "entry": "JT343",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E27",
+  "tellings": [
+   "T0612"
+  ]
+ },
+ {
+  "entry": "JU248",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E28",
+  "tellings": [
+   "T0613"
+  ]
+ },
+ {
+  "entry": "JU249",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E29",
+  "tellings": [
+   "T0614"
+  ]
+ },
+ {
+  "entry": "JU250",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Syria-01-E05",
+  "tellings": [
+   "T0615"
+  ]
+ },
+ {
+  "entry": "JT344",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E34",
+  "tellings": [
+   "T0616"
+  ]
+ },
+ {
+  "entry": "JT345",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E34",
+  "tellings": [
+   "T0617"
+  ]
+ },
+ {
+  "entry": "JU251",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E03",
+  "tellings": [
+   "T0618"
+  ]
+ },
+ {
+  "entry": "JU252",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E24",
+  "tellings": [
+   "T0619"
+  ]
+ },
+ {
+  "entry": "JU253",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E24",
+  "tellings": [
+   "T0620"
+  ]
+ },
+ {
+  "entry": "JU254",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E24",
+  "tellings": [
+   "T0621"
+  ]
+ },
+ {
+  "entry": "JT346",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E49",
+  "tellings": [
+   "T0622"
+  ]
+ },
+ {
+  "entry": "JT347",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E36",
+  "tellings": [
+   "T0623"
+  ]
+ },
+ {
+  "entry": "JT348",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E12",
+  "tellings": [
+   "T0624"
+  ]
+ },
+ {
+  "entry": "JU255",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E25",
+  "tellings": [
+   "T0625"
+  ]
+ },
+ {
+  "entry": "JU256",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-03-E25",
+  "tellings": [
+   "T0626"
+  ]
+ },
+ {
+  "entry": "JU257",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0627"
+  ]
+ },
+ {
+  "entry": "JU258",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0628"
+  ]
+ },
+ {
+  "entry": "JU259",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0629"
+  ]
+ },
+ {
+  "entry": "JU260",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0630"
+  ]
+ },
+ {
+  "entry": "JU261",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0631"
+  ]
+ },
+ {
+  "entry": "JU262",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0632"
+  ]
+ },
+ {
+  "entry": "JU263",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0633"
+  ]
+ },
+ {
+  "entry": "JU264",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Basra-01-E19",
+  "tellings": [
+   "T0634"
+  ]
+ },
+ {
+  "entry": "JU265",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E12",
+  "tellings": [
+   "T0635"
+  ]
+ },
+ {
+  "entry": "JU266",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E28",
+  "tellings": [
+   "T0636"
+  ]
+ },
+ {
+  "entry": "JU267",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E28",
+  "tellings": [
+   "T0637"
+  ]
+ },
+ {
+  "entry": "JU268",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E28",
+  "tellings": [
+   "T0638"
+  ]
+ },
+ {
+  "entry": "JU269",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E28",
+  "tellings": [
+   "T0639"
+  ]
+ },
+ {
+  "entry": "JU270",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E16",
+  "tellings": [
+   "T0640"
+  ]
+ },
+ {
+  "entry": "JU271",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E30",
+  "tellings": [
+   "T0641"
+  ]
+ },
+ {
+  "entry": "JU272",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E30",
+  "tellings": [
+   "T0642"
+  ]
+ },
+ {
+  "entry": "JU273",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E30",
+  "tellings": [
+   "T0643"
+  ]
+ },
+ {
+  "entry": "JU274",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E30",
+  "tellings": [
+   "T0644"
+  ]
+ },
+ {
+  "entry": "JU275",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E37",
+  "tellings": [
+   "T0645"
+  ]
+ },
+ {
+  "entry": "JU276",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-04-E29",
+  "tellings": [
+   "T0646"
+  ]
+ },
+ {
+  "entry": "JU277",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E11",
+  "tellings": [
+   "T0647"
+  ]
+ },
+ {
+  "entry": "JU278",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E11",
+  "tellings": [
+   "T0648"
+  ]
+ },
+ {
+  "entry": "JU279",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E11",
+  "tellings": [
+   "T0649"
+  ]
+ },
+ {
+  "entry": "JT349",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E16",
+  "tellings": [
+   "T0650"
+  ]
+ },
+ {
+  "entry": "JT350",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E16",
+  "tellings": [
+   "T0651"
+  ]
+ },
+ {
+  "entry": "JT351",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E09",
+  "tellings": [
+   "T0652"
+  ]
+ },
+ {
+  "entry": "JT352",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E56",
+  "tellings": [
+   "T0653"
+  ]
+ },
+ {
+  "entry": "JT353",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E56",
+  "tellings": [
+   "T0654"
+  ]
+ },
+ {
+  "entry": "JT354",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E56",
+  "tellings": [
+   "T0655"
+  ]
+ },
+ {
+  "entry": "JT355",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E56",
+  "tellings": [
+   "T0656"
+  ]
+ },
+ {
+  "entry": "JT356",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E56",
+  "tellings": [
+   "T0657"
+  ]
+ },
+ {
+  "entry": "JT357",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E56",
+  "tellings": [
+   "T0658"
+  ]
+ },
+ {
+  "entry": "JT358",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E56",
+  "tellings": [
+   "T0659"
+  ]
+ },
+ {
+  "entry": "JU280",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E39",
+  "tellings": [
+   "T0660"
+  ]
+ },
+ {
+  "entry": "JU281",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E27",
+  "tellings": [
+   "T0661"
+  ]
+ },
+ {
+  "entry": "JU282",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E36",
+  "tellings": [
+   "T0662"
+  ]
+ },
+ {
+  "entry": "JU283",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E27",
+  "tellings": [
+   "T0663"
+  ]
+ },
+ {
+  "entry": "JU284",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E60",
+  "tellings": [
+   "T0664"
+  ]
+ },
+ {
+  "entry": "JU285",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-genera-01-E34",
+  "tellings": [
+   "T0665"
+  ]
+ },
+ {
+  "entry": "JU286",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E17",
+  "tellings": [
+   "T0666"
+  ]
+ },
+ {
+  "entry": "JT359",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Arabia-01-E09",
+  "tellings": [
+   "T0667"
+  ]
+ },
+ {
+  "entry": "JT360",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Arabia-01-E09",
+  "tellings": [
+   "T0668"
+  ]
+ },
+ {
+  "entry": "JT361",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E66",
+  "tellings": [
+   "T0669"
+  ]
+ },
+ {
+  "entry": "JT362",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E66",
+  "tellings": [
+   "T0670"
+  ]
+ },
+ {
+  "entry": "JT363",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E66",
+  "tellings": [
+   "T0671"
+  ]
+ },
+ {
+  "entry": "JT364",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E66",
+  "tellings": [
+   "T0672"
+  ]
+ },
+ {
+  "entry": "JU287",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E88",
+  "tellings": [
+   "T0673"
+  ]
+ },
+ {
+  "entry": "JU288",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E88",
+  "tellings": [
+   "T0674"
+  ]
+ },
+ {
+  "entry": "JU289",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E88",
+  "tellings": [
+   "T0675"
+  ]
+ },
+ {
+  "entry": "JU290",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E63",
+  "tellings": [
+   "T0676"
+  ]
+ },
+ {
+  "entry": "JT365",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E39",
+  "tellings": [
+   "T0677"
+  ]
+ },
+ {
+  "entry": "JT366",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E39",
+  "tellings": [
+   "T0678"
+  ]
+ },
+ {
+  "entry": "JT367",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0679"
+  ]
+ },
+ {
+  "entry": "JT368",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0680"
+  ]
+ },
+ {
+  "entry": "JT369",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0681"
+  ]
+ },
+ {
+  "entry": "JT370",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0682"
+  ]
+ },
+ {
+  "entry": "JT371",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0683"
+  ]
+ },
+ {
+  "entry": "JT372",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0684"
+  ]
+ },
+ {
+  "entry": "JT373",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0685"
+  ]
+ },
+ {
+  "entry": "JT374",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0686"
+  ]
+ },
+ {
+  "entry": "JT375",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E02",
+  "tellings": [
+   "T0687"
+  ]
+ },
+ {
+  "entry": "JT376",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E51",
+  "tellings": [
+   "T0688"
+  ]
+ },
+ {
+  "entry": "JU291",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E24",
+  "tellings": [
+   "T0689"
+  ]
+ },
+ {
+  "entry": "JU292",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E24",
+  "tellings": [
+   "T0690"
+  ]
+ },
+ {
+  "entry": "JU293",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E24",
+  "tellings": [
+   "T0691"
+  ]
+ },
+ {
+  "entry": "JU294",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E24",
+  "tellings": [
+   "T0692"
+  ]
+ },
+ {
+  "entry": "JU295",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E24",
+  "tellings": [
+   "T0693"
+  ]
+ },
+ {
+  "entry": "JU296",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E24",
+  "tellings": [
+   "T0694"
+  ]
+ },
+ {
+  "entry": "JT377",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E70",
+  "tellings": [
+   "T0695"
+  ]
+ },
+ {
+  "entry": "JT378",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E70",
+  "tellings": [
+   "T0696"
+  ]
+ },
+ {
+  "entry": "JU297",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E01",
+  "tellings": [
+   "T0697"
+  ]
+ },
+ {
+  "entry": "JT379",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E40",
+  "tellings": [
+   "T0698"
+  ]
+ },
+ {
+  "entry": "JT380",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E32",
+  "tellings": [
+   "T0699"
+  ]
+ },
+ {
+  "entry": "JT381",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E32",
+  "tellings": [
+   "T0700"
+  ]
+ },
+ {
+  "entry": "JT382",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E32",
+  "tellings": [
+   "T0701"
+  ]
+ },
+ {
+  "entry": "JT383",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E42",
+  "tellings": [
+   "T0702"
+  ]
+ },
+ {
+  "entry": "JU298",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E20",
+  "tellings": [
+   "T0703"
+  ]
+ },
+ {
+  "entry": "JU299",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E20",
+  "tellings": [
+   "T0704"
+  ]
+ },
+ {
+  "entry": "JU300",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E03",
+  "tellings": [
+   "T0705"
+  ]
+ },
+ {
+  "entry": "JU301",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E73",
+  "tellings": [
+   "T0706"
+  ]
+ },
+ {
+  "entry": "JU302",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E73",
+  "tellings": [
+   "T0707"
+  ]
+ },
+ {
+  "entry": "JU303",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E73",
+  "tellings": [
+   "T0708"
+  ]
+ },
+ {
+  "entry": "JU304",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E73",
+  "tellings": [
+   "T0709"
+  ]
+ },
+ {
+  "entry": "JU305",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E58",
+  "tellings": [
+   "T0710"
+  ]
+ },
+ {
+  "entry": "JU306",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E58",
+  "tellings": [
+   "T0711"
+  ]
+ },
+ {
+  "entry": "JU307",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E12",
+  "tellings": [
+   "T0712"
+  ]
+ },
+ {
+  "entry": "JT384",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E52",
+  "tellings": [
+   "T0713",
+   "T0714"
+  ]
+ },
+ {
+  "entry": "JU308",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E16",
+  "tellings": [
+   "T0715"
+  ]
+ },
+ {
+  "entry": "JU309",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E04",
+  "tellings": [
+   "T0716"
+  ]
+ },
+ {
+  "entry": "JT385",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E01",
+  "tellings": [
+   "T0717"
+  ]
+ },
+ {
+  "entry": "JT386",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Basra-01-E01",
+  "tellings": [
+   "T0718"
+  ]
+ },
+ {
+  "entry": "JT387",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E49",
+  "tellings": [
+   "T0719"
+  ]
+ },
+ {
+  "entry": "JT388",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E49",
+  "tellings": [
+   "T0720"
+  ]
+ },
+ {
+  "entry": "JU310",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E33",
+  "tellings": [
+   "T0721"
+  ]
+ },
+ {
+  "entry": "JU311",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E34",
+  "tellings": [
+   "T0722"
+  ]
+ },
+ {
+  "entry": "JT389",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E01",
+  "tellings": [
+   "T0723"
+  ]
+ },
+ {
+  "entry": "JT390",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E01",
+  "tellings": [
+   "T0724"
+  ]
+ },
+ {
+  "entry": "JT391",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E68",
+  "tellings": [
+   "T0725"
+  ]
+ },
+ {
+  "entry": "JT392",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E25",
+  "tellings": [
+   "T0726"
+  ]
+ },
+ {
+  "entry": "JT393",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E25",
+  "tellings": [
+   "T0727"
+  ]
+ },
+ {
+  "entry": "JT394",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E25",
+  "tellings": [
+   "T0728"
+  ]
+ },
+ {
+  "entry": "JU312",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-05-E25",
+  "tellings": [
+   "T0729"
+  ]
+ },
+ {
+  "entry": "JT395",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E24",
+  "tellings": [
+   "T0730"
+  ]
+ },
+ {
+  "entry": "JT396",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E26",
+  "tellings": [
+   "T0731"
+  ]
+ },
+ {
+  "entry": "JT397",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E21",
+  "tellings": [
+   "T0732"
+  ]
+ },
+ {
+  "entry": "JT398",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E24",
+  "tellings": [
+   "T0733"
+  ]
+ },
+ {
+  "entry": "JU313",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E59",
+  "tellings": [
+   "T0734"
+  ]
+ },
+ {
+  "entry": "JT399",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E11",
+  "tellings": [
+   "T0735"
+  ]
+ },
+ {
+  "entry": "JT400",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E56",
+  "tellings": [
+   "T0736"
+  ]
+ },
+ {
+  "entry": "JT401",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E01",
+  "tellings": [
+   "T0737"
+  ]
+ },
+ {
+  "entry": "JT402",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E01",
+  "tellings": [
+   "T0738"
+  ]
+ },
+ {
+  "entry": "JU314",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E05",
+  "tellings": [
+   "T0739"
+  ]
+ },
+ {
+  "entry": "JU315",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E05",
+  "tellings": [
+   "T0740"
+  ]
+ },
+ {
+  "entry": "JU316",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E05",
+  "tellings": [
+   "T0741"
+  ]
+ },
+ {
+  "entry": "JU317",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E05",
+  "tellings": [
+   "T0742"
+  ]
+ },
+ {
+  "entry": "JT403",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E11",
+  "tellings": [
+   "T0743"
+  ]
+ },
+ {
+  "entry": "JT404",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E11",
+  "tellings": [
+   "T0744"
+  ]
+ },
+ {
+  "entry": "JT405",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E11",
+  "tellings": [
+   "T0745"
+  ]
+ },
+ {
+  "entry": "JU318",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-02-E01",
+  "tellings": [
+   "T0746"
+  ]
+ },
+ {
+  "entry": "JT406",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E02",
+  "tellings": [
+   "T0747"
+  ]
+ },
+ {
+  "entry": "JT407",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E45",
+  "tellings": [
+   "T0748"
+  ]
+ },
+ {
+  "entry": "JU319",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E11",
+  "tellings": [
+   "T0749"
+  ]
+ },
+ {
+  "entry": "JT408",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E20",
+  "tellings": [
+   "T0750"
+  ]
+ },
+ {
+  "entry": "JT409",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E54",
+  "tellings": [
+   "T0751"
+  ]
+ },
+ {
+  "entry": "JU320",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E44",
+  "tellings": [
+   "T0752"
+  ]
+ },
+ {
+  "entry": "JU321",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E44",
+  "tellings": [
+   "T0753"
+  ]
+ },
+ {
+  "entry": "JU322",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E44",
+  "tellings": [
+   "T0754"
+  ]
+ },
+ {
+  "entry": "JU323",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E44",
+  "tellings": [
+   "T0755"
+  ]
+ },
+ {
+  "entry": "JT410",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E22",
+  "tellings": [
+   "T0756"
+  ]
+ },
+ {
+  "entry": "JT411",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E32",
+  "tellings": [
+   "T0757"
+  ]
+ },
+ {
+  "entry": "JU324",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E61",
+  "tellings": [
+   "T0758"
+  ]
+ },
+ {
+  "entry": "JT412",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E05",
+  "tellings": [
+   "T0759"
+  ]
+ },
+ {
+  "entry": "JU325",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-03-E85",
+  "tellings": [
+   "T0760"
+  ]
+ },
+ {
+  "entry": "JT413",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Arabia-01-E02",
+  "tellings": [
+   "T0761"
+  ]
+ },
+ {
+  "entry": "JT414",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Arabia-01-E02",
+  "tellings": [
+   "T0762"
+  ]
+ },
+ {
+  "entry": "JU326",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E60",
+  "tellings": [
+   "T0763"
+  ]
+ },
+ {
+  "entry": "JU327",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E34",
+  "tellings": [
+   "T0764"
+  ]
+ },
+ {
+  "entry": "JU328",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E62",
+  "tellings": [
+   "T0765"
+  ]
+ },
+ {
+  "entry": "JU329",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E62",
+  "tellings": [
+   "T0766"
+  ]
+ },
+ {
+  "entry": "JU330",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E60",
+  "tellings": [
+   "T0767"
+  ]
+ },
+ {
+  "entry": "JT415",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0768"
+  ]
+ },
+ {
+  "entry": "JT416",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0769"
+  ]
+ },
+ {
+  "entry": "JT417",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0770"
+  ]
+ },
+ {
+  "entry": "JT418",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0771",
+   "T0773"
+  ]
+ },
+ {
+  "entry": "JT419",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0772",
+   "T0775"
+  ]
+ },
+ {
+  "entry": "JT420",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0774"
+  ]
+ },
+ {
+  "entry": "JT421",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0776"
+  ]
+ },
+ {
+  "entry": "JT422",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0777"
+  ]
+ },
+ {
+  "entry": "JT423",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0778"
+  ]
+ },
+ {
+  "entry": "JT424",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0779"
+  ]
+ },
+ {
+  "entry": "JT425",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-03-E35",
+  "tellings": [
+   "T0780"
+  ]
+ },
+ {
+  "entry": "JT426",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Arabia-01-E10",
+  "tellings": [
+   "T0781"
+  ]
+ },
+ {
+  "entry": "JT427",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E41",
+  "tellings": [
+   "T0782"
+  ]
+ },
+ {
+  "entry": "JT428",
+  "caliph": "Uthman",
+  "event_id": "EV-BOT-ALL-01-E41",
+  "tellings": [
+   "T0783"
+  ]
+ },
+ {
+  "entry": "JT429",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E08",
+  "tellings": [
+   "T0784"
+  ]
+ },
+ {
+  "entry": "JT430",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E31",
+  "tellings": [
+   "T0785"
+  ]
+ },
+ {
+  "entry": "JU331",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E20",
+  "tellings": [
+   "T0786",
+   "T0787",
+   "T0788"
+  ]
+ },
+ {
+  "entry": "JU332",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E20",
+  "tellings": [
+   "T0789"
+  ]
+ },
+ {
+  "entry": "JU333",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E20",
+  "tellings": [
+   "T0790"
+  ]
+ },
+ {
+  "entry": "JU334",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E20",
+  "tellings": [
+   "T0791"
+  ]
+ },
+ {
+  "entry": "JU335",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E20",
+  "tellings": [
+   "T0792"
+  ]
+ },
+ {
+  "entry": "JU336",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E20",
+  "tellings": [
+   "T0793"
+  ]
+ },
+ {
+  "entry": "JT431",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E17",
+  "tellings": [
+   "T0794"
+  ]
+ },
+ {
+  "entry": "JT432",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E17",
+  "tellings": [
+   "T0795"
+  ]
+ },
+ {
+  "entry": "JU337",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E75",
+  "tellings": [
+   "T0796"
+  ]
+ },
+ {
+  "entry": "JT433",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E33",
+  "tellings": [
+   "T0797"
+  ]
+ },
+ {
+  "entry": "JU338",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E36",
+  "tellings": [
+   "T0798"
+  ]
+ },
+ {
+  "entry": "JT434",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E31",
+  "tellings": [
+   "T0799"
+  ]
+ },
+ {
+  "entry": "JT435",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E07",
+  "tellings": [
+   "T0800"
+  ]
+ },
+ {
+  "entry": "JU339",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E24",
+  "tellings": [
+   "T0801"
+  ]
+ },
+ {
+  "entry": "JU340",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E21",
+  "tellings": [
+   "T0802"
+  ]
+ },
+ {
+  "entry": "JT436",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E22",
+  "tellings": [
+   "T0803"
+  ]
+ },
+ {
+  "entry": "JT437",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E22",
+  "tellings": [
+   "T0804"
+  ]
+ },
+ {
+  "entry": "JU341",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E48",
+  "tellings": [
+   "T0805"
+  ]
+ },
+ {
+  "entry": "JU342",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E48",
+  "tellings": [
+   "T0806"
+  ]
+ },
+ {
+  "entry": "JT438",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E03",
+  "tellings": [
+   "T0807"
+  ]
+ },
+ {
+  "entry": "JT439",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Egypt-01-E03",
+  "tellings": [
+   "T0808"
+  ]
+ },
+ {
+  "entry": "JU343",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E33",
+  "tellings": [
+   "T0809"
+  ]
+ },
+ {
+  "entry": "JU344",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Madina-01-E33",
+  "tellings": [
+   "T0810"
+  ]
+ },
+ {
+  "entry": "JU345",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E08",
+  "tellings": [
+   "T0811"
+  ]
+ },
+ {
+  "entry": "JT440",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E05",
+  "tellings": [
+   "T0812"
+  ]
+ },
+ {
+  "entry": "JT441",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E05",
+  "tellings": [
+   "T0813"
+  ]
+ },
+ {
+  "entry": "JT442",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E05",
+  "tellings": [
+   "T0814"
+  ]
+ },
+ {
+  "entry": "JU346",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Syria-01-E04",
+  "tellings": [
+   "T0815"
+  ]
+ },
+ {
+  "entry": "JU347",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E03",
+  "tellings": [
+   "T0816"
+  ]
+ },
+ {
+  "entry": "JU348",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-03-E03",
+  "tellings": [
+   "T0817"
+  ]
+ },
+ {
+  "entry": "JU349",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-02-E41",
+  "tellings": [
+   "T0818"
+  ]
+ },
+ {
+  "entry": "JT443",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E49",
+  "tellings": [
+   "T0819"
+  ]
+ },
+ {
+  "entry": "JT444",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E49",
+  "tellings": [
+   "T0820"
+  ]
+ },
+ {
+  "entry": "JT445",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E49",
+  "tellings": [
+   "T0821"
+  ]
+ },
+ {
+  "entry": "JT446",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E65",
+  "tellings": [
+   "T0822"
+  ]
+ },
+ {
+  "entry": "JT447",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E65",
+  "tellings": [
+   "T0823"
+  ]
+ },
+ {
+  "entry": "JT448",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E20",
+  "tellings": [
+   "T0824"
+  ]
+ },
+ {
+  "entry": "JT449",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E29",
+  "tellings": [
+   "T0825"
+  ]
+ },
+ {
+  "entry": "JT450",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E65",
+  "tellings": [
+   "T0826"
+  ]
+ },
+ {
+  "entry": "JT451",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-LEAD-01-E65",
+  "tellings": [
+   "T0827"
+  ]
+ },
+ {
+  "entry": "JU350",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E05",
+  "tellings": [
+   "T0828"
+  ]
+ },
+ {
+  "entry": "JU351",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E05",
+  "tellings": [
+   "T0829"
+  ]
+ },
+ {
+  "entry": "JT452",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E17",
+  "tellings": [
+   "T0830"
+  ]
+ },
+ {
+  "entry": "JT453",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E66",
+  "tellings": [
+   "T0831"
+  ]
+ },
+ {
+  "entry": "JT454",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E66",
+  "tellings": [
+   "T0832"
+  ]
+ },
+ {
+  "entry": "JT455",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E66",
+  "tellings": [
+   "T0833"
+  ]
+ },
+ {
+  "entry": "JT456",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E35",
+  "tellings": [
+   "T0834"
+  ]
+ },
+ {
+  "entry": "JT457",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E35",
+  "tellings": [
+   "T0835"
+  ]
+ },
+ {
+  "entry": "JT458",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E35",
+  "tellings": [
+   "T0836"
+  ]
+ },
+ {
+  "entry": "JU352",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-06-E109",
+  "tellings": [
+   "T0837"
+  ]
+ },
+ {
+  "entry": "JU353",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Arabia-01-E08",
+  "tellings": [
+   "T0838"
+  ]
+ },
+ {
+  "entry": "JT459",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E48",
+  "tellings": [
+   "T0839"
+  ]
+ },
+ {
+  "entry": "JT460",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-02-E48",
+  "tellings": [
+   "T0840"
+  ]
+ },
+ {
+  "entry": "JU354",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Syria-01-E07",
+  "tellings": [
+   "T0841"
+  ]
+ },
+ {
+  "entry": "JT461",
+  "caliph": "Uthman",
+  "event_id": "EV-UMA-OFF-Syria-01-E07",
+  "tellings": [
+   "T0842"
+  ]
+ },
+ {
+  "entry": "JT462",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E06",
+  "tellings": [
+   "T0843"
+  ]
+ },
+ {
+  "entry": "JT463",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E06",
+  "tellings": [
+   "T0844"
+  ]
+ },
+ {
+  "entry": "JT464",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E23",
+  "tellings": [
+   "T0845"
+  ]
+ },
+ {
+  "entry": "JT465",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E23",
+  "tellings": [
+   "T0846"
+  ]
+ },
+ {
+  "entry": "JU355",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-LEAD-05-E27",
+  "tellings": [
+   "T0847"
+  ]
+ },
+ {
+  "entry": "JT466",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E69",
+  "tellings": [
+   "T0848"
+  ]
+ },
+ {
+  "entry": "JU356",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E53",
+  "tellings": [
+   "T0849"
+  ]
+ },
+ {
+  "entry": "JU357",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E53",
+  "tellings": [
+   "T0850"
+  ]
+ },
+ {
+  "entry": "JU358",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-06-E15",
+  "tellings": [
+   "T0851"
+  ]
+ },
+ {
+  "entry": "JT467",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E40",
+  "tellings": [
+   "T0852"
+  ]
+ },
+ {
+  "entry": "JU359",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-OFF-Madina-01-E40",
+  "tellings": [
+   "T0853"
+  ]
+ },
+ {
+  "entry": "JT468",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E45",
+  "tellings": [
+   "T0854"
+  ]
+ },
+ {
+  "entry": "JT469",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E45",
+  "tellings": [
+   "T0855"
+  ]
+ },
+ {
+  "entry": "JT470",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-02-E45",
+  "tellings": [
+   "T0856"
+  ]
+ },
+ {
+  "entry": "JT471",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E20",
+  "tellings": [
+   "T0857"
+  ]
+ },
+ {
+  "entry": "JT472",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E11",
+  "tellings": [
+   "T0858"
+  ]
+ },
+ {
+  "entry": "JT473",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E11",
+  "tellings": [
+   "T0859"
+  ]
+ },
+ {
+  "entry": "JT474",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E11",
+  "tellings": [
+   "T0860"
+  ]
+ },
+ {
+  "entry": "JT475",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E11",
+  "tellings": [
+   "T0861"
+  ]
+ },
+ {
+  "entry": "JU360",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-OFF-Kufa-01-E11",
+  "tellings": [
+   "T0862"
+  ]
+ },
+ {
+  "entry": "JT476",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-genera-01-E48",
+  "tellings": [
+   "T0863"
+  ]
+ },
+ {
+  "entry": "JT477",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-01-E63",
+  "tellings": [
+   "T0864"
+  ]
+ },
+ {
+  "entry": "JU361",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Kufa-01-E35",
+  "tellings": [
+   "T0865"
+  ]
+ },
+ {
+  "entry": "JU362",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Arabia-01-E03",
+  "tellings": [
+   "T0866"
+  ]
+ },
+ {
+  "entry": "JT478",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E41",
+  "tellings": [
+   "T0867"
+  ]
+ },
+ {
+  "entry": "JT479",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E41",
+  "tellings": [
+   "T0868"
+  ]
+ },
+ {
+  "entry": "JT480",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Madina-01-E30",
+  "tellings": [
+   "T0869"
+  ]
+ },
+ {
+  "entry": "JT481",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E08",
+  "tellings": [
+   "T0870"
+  ]
+ },
+ {
+  "entry": "JT482",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E08",
+  "tellings": [
+   "T0871"
+  ]
+ },
+ {
+  "entry": "JT483",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Syria-01-E08",
+  "tellings": [
+   "T0872"
+  ]
+ },
+ {
+  "entry": "JU363",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-01-E46",
+  "tellings": [
+   "T0873"
+  ]
+ },
+ {
+  "entry": "JT484",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E30",
+  "tellings": [
+   "T0874"
+  ]
+ },
+ {
+  "entry": "JU364",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-FIS-01-E77",
+  "tellings": [
+   "T0875"
+  ]
+ },
+ {
+  "entry": "JT485",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-FIS-01-E77",
+  "tellings": [
+   "T0876"
+  ]
+ },
+ {
+  "entry": "JU365",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E16",
+  "tellings": [
+   "T0877"
+  ]
+ },
+ {
+  "entry": "JU366",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E16",
+  "tellings": [
+   "T0878"
+  ]
+ },
+ {
+  "entry": "JU367",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E16",
+  "tellings": [
+   "T0879"
+  ]
+ },
+ {
+  "entry": "JU368",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-Persia-01-E16",
+  "tellings": [
+   "T0880"
+  ]
+ },
+ {
+  "entry": "JU369",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E07",
+  "tellings": [
+   "T0881"
+  ]
+ },
+ {
+  "entry": "JU370",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E07",
+  "tellings": [
+   "T0882"
+  ]
+ },
+ {
+  "entry": "JU371",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-FIS-01-E07",
+  "tellings": [
+   "T0883"
+  ]
+ },
+ {
+  "entry": "JT486",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E11",
+  "tellings": [
+   "T0884"
+  ]
+ },
+ {
+  "entry": "JT487",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E11",
+  "tellings": [
+   "T0885"
+  ]
+ },
+ {
+  "entry": "JU372",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E49",
+  "tellings": [
+   "T0886"
+  ]
+ },
+ {
+  "entry": "JU373",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-OFF-genera-02-E49",
+  "tellings": [
+   "T0887"
+  ]
+ },
+ {
+  "entry": "JT488",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-04-E12",
+  "tellings": [
+   "T0888"
+  ]
+ },
+ {
+  "entry": "JT489",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-DIS-Madina-05-E24",
+  "tellings": [
+   "T0889"
+  ]
+ },
+ {
+  "entry": "JU374",
+  "caliph": "Umar",
+  "event_id": "EV-UMA-DIS-Madina-01-E19",
+  "tellings": [
+   "T0890"
+  ]
+ },
+ {
+  "entry": "JT490",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E18",
+  "tellings": [
+   "T0891"
+  ]
+ },
+ {
+  "entry": "JT491",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E18",
+  "tellings": [
+   "T0892"
+  ]
+ },
+ {
+  "entry": "JT492",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-genera-01-E18",
+  "tellings": [
+   "T0893"
+  ]
+ },
+ {
+  "entry": "JT493",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E03",
+  "tellings": [
+   "T0894"
+  ]
+ },
+ {
+  "entry": "JT494",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E03",
+  "tellings": [
+   "T0895"
+  ]
+ },
+ {
+  "entry": "JT495",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E03",
+  "tellings": [
+   "T0896"
+  ]
+ },
+ {
+  "entry": "JT496",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E03",
+  "tellings": [
+   "T0897"
+  ]
+ },
+ {
+  "entry": "JT497",
+  "caliph": "Uthman",
+  "event_id": "EV-UTH-OFF-Kufa-01-E03",
+  "tellings": [
+   "T0898"
+  ]
+ },
+ {
+  "entry": "JU375",
+  "caliph": "Umar",
+  "event_id": "EV-UTH-OFF-Kufa-01-E03",
+  "tellings": [
+   "T0899"
+  ]
+ }
+]

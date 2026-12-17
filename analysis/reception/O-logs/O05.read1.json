@@ -1,0 +1,18 @@
+{
+ "batch": "O05.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 82,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 55704,
+ "cache_read_input_tokens": 74650,
+ "output_tokens": 13387,
+ "context": 55712,
+ "cost_usd_at_list_price": 0.3643196,
+ "sheet_sha256": "ec850fce35c9089e70275bcfd1186c8a34df2d9e6609fb48fd92dd0d0ee75286",
+ "passages": 58,
+ "written": true,
+ "reply": "I wrote 58 passages (O0233 to O0290) to out.jsonl, and coded 4 of them `report`: O0235, O0236, O0237 and O0238.\n\nThe rest were coded as follows:\n- **`poetry_list`:** 4 (O0233, O0234, O0239, O0281).\n- **`rule`:** 3 (O0261 to O0263).\n- **`not_omission`:** 47.\n\nO0261 to O0263 were a judgement call. They are a transmitted creed line, \"الكف عن مساوئ أصحاب رسول الله\". I coded them `rule` because it is a general rule of holding back. A strict reading of the sheet could make them `not_omission`, since the speaker is not the author talking about his own book."
+}

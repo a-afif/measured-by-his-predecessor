@@ -1,0 +1,21 @@
+R23 read1 | context 57264 | output 27254 | cache read 88643 | turns 6 | seconds 187 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 5 and part 2 has 9. I logged 17 encounters in all: 1 in part 1 and 16 in part 2. I ran no checks.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R23-03:** I logged no encounter. The passage is cut off, and Abu Dharr's reply to Uthman names no matter.
+- **R23-06:**
+  - The four accusers of al-Mughira are a mixed group, with Abu Bakra a Companion. I coded them as `a critic from the provinces`.
+  - R09155 and R09023 do not state al-Mughira's removal. I kept them with the other tellings and noted this in `cautions`.
+  - Umar's closing words to al-Mughira ("had the testimony been complete I would have stoned you") are in the summary, not logged as a second encounter. Umar's remark in R00754 is not logged.
+  - I added three more encounters: the flogging of the witnesses, Ali's advice against a second flogging (coded `no response reported`), and Abu Musa's request for helpers.
+- **R23-07:** The passage says Ibn Masud wished to campaign and Uthman prevented him. I coded this as `a request` with `declines`. Marwan's words are the only reason given.
+- **R23-08:** I took the Egyptian as `brought_by` and logged two encounters: Muhammad ibn Amr and Amr. Retaliation is coded `fixed_penalty: no`.
+- **R23-10:** There are three encounters: the people, the treasurer, and the unnamed alms collector. The two tellings of the keys differ in who the treasurer is and in Uthman's answer, and they may be one happening.
+- **R23-11:** Uthman gave no reply and had the messenger put out of the house. I coded this as `no response reported`, and another reader might code it differently.
+- **R23-12:** The petitioner is Muawiya, the son, and I coded `a request` with `accepts and changes`. The passage is hard to follow in places.
+- **R23-13:** I logged the people and al-Miqdad as two encounters. Uthman sending Ubayd Allah to Kufa is named in the summary, not logged separately. Al-Miqdad's response is coded `declines`.
+- **R23-14:** The passage opens mid-speech and does not say who the group is, so I coded it `other`. I split it into an encounter about the governors, with the governors as the person, and one about the grants.
+--- the check:
+ ~ R23-14, encounter 2: the summary has 50 words (the sheet allows 45)
+R23 read1: OK | events 14 | with an encounter 9 | encounters 17 | quotations exact 17, near 0, not found 0 | warnings 1

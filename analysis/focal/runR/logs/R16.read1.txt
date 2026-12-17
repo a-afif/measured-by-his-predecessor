@@ -1,0 +1,36 @@
+R16 read1 | context 57332 | output 30290 | cache read 87720 | turns 6 | seconds 204 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 6.
+
+Encounters: part 1 has 18 and part 2 has 12, so 30 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R16-02:** The fourth encounter rests on "it was said to Umar", with no speaker named. I logged it as an unnamed group.
+- **R16-03:**
+  - R01180 and R09425 tell Ibn Abi Sarh's request differently, so there are two encounters under one `occasion_key`.
+  - In R01180, "yastadhinuhu" leaves open whether Uthman or Amr is the one asked.
+  - Said ibn Zayd's objection has no reply from Uthman, so I coded it `no response reported`.
+- **R16-04:** The passage breaks off at the delegations' answer.
+- **R16-05:** I split the event into three encounters. The first covers the single reading and the pasture. The second and third treat the two officials the provinces asked to have removed (Kufa's governor, Egypt's governor) as the persons. The narrator doubts whether Kufa's governor was Saeed or al-Walid.
+- **R16-06:**
+  - The text is broken where Abu Abd Allah speaks, so his grievance is unknown and I coded the matter `other`.
+  - I read Umar's confirming him among the Adwan as `accepts and changes`.
+- **R16-09:**
+  - R05310 does not name the governor of Homs or say who reported him to Umar. I coded it `lets pass or pardons`.
+  - I wrote "Hudhaym" in `person` for the R09263 encounter, but the passage reads "Khuraym" (خريم). It is a spelling error in the English `person` field. I could not correct it, because the sheet allows one Write call per part.
+- **R16-10:**
+  - The Abu Dharr story splits into five encounters. The first (the Qurashi man) and the last (Ali) are the loosest.
+  - Uthman's "keep your face from me" is coded `rebukes`, not an exile, and the later sending to al-Rabadha is the exile.
+  - R06933 breaks off before Uthman's answer, so I left it out of the strike encounter's rows.
+- **R16-11:**
+  - I added a second encounter for Umar's remark to Abd al-Rahman ibn Hatib ("the like of you brings no good"), coded `rebukes`.
+  - I coded the flogging `fixed_penalty: yes`, though R02014 says "the lowest of the hundred".
+- **R16-12:** The second encounter, Nasr's poem asking to return, rests on R01868 alone, and the passage says the verses are probably made up.
+- **R16-13:** I split Imran's four complaints into a measure (three points) and a criticism of the caliph himself (the harshness).
+- **R16-14:** The passages contradict each other on whether Uthman sent Abu Dharr out. Only R03260
+--- the check:
+ ~ R16-04, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R16-07, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R16-09, encounter 2: the summary has 50 words (the sheet allows 45)
+ ~ R16-10, encounter 5: the summary has 49 words (the sheet allows 45)
+R16 read1: OK | events 15 | with an encounter 14 | encounters 30 | quotations exact 30, near 0, not found 0 | warnings 4

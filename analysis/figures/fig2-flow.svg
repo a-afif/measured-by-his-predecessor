@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 602 386" width="602" height="386" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>From the early works to the dated events</title><desc>Flow diagram of how the census was built and dated.</desc>
+<rect x="0" y="0" width="602" height="386" fill="#ffffff"/>
+<rect x="150.0" y="8.0" width="300.0" height="36.0" fill="#ffffff" stroke="#c3c2b7" stroke-width="1.00" rx="3.0"/>
+<text x="300.0" y="24.0" font-size="11.0" text-anchor="middle" fill="#0b0b0b" font-weight="bold">22 early Arabic works</text>
+<text x="300.0" y="37.5" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">composed before about 350 AH</text>
+<line x1="300.0" y1="44.0" x2="300.0" y2="58.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M300.0 62.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="150.0" y="62.0" width="300.0" height="36.0" fill="#ffffff" stroke="#c3c2b7" stroke-width="1.00" rx="3.0"/>
+<text x="300.0" y="78.0" font-size="11.0" text-anchor="middle" fill="#0b0b0b" font-weight="bold">9,648 reports recorded</text>
+<text x="300.0" y="91.5" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">one row per report, with its transmitter and Arabic text</text>
+<line x1="450.0" y1="80.0" x2="462.0" y2="80.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="466.0" y="74.5" font-size="9.5" text-anchor="start" fill="#52514e" font-weight="normal">4,280 set aside as outside</text>
+<text x="466.0" y="86.5" font-size="9.5" text-anchor="start" fill="#52514e" font-weight="normal">the question</text>
+<line x1="300.0" y1="98.0" x2="300.0" y2="112.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M300.0 116.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="150.0" y="116.0" width="300.0" height="36.0" fill="#ffffff" stroke="#c3c2b7" stroke-width="1.00" rx="3.0"/>
+<text x="300.0" y="132.0" font-size="11.0" text-anchor="middle" fill="#0b0b0b" font-weight="bold">5,368 reports kept</text>
+<text x="300.0" y="145.5" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">3,924 in which a caliph acts, decides or speaks · 1,444 background</text>
+<line x1="300.0" y1="152.0" x2="300.0" y2="166.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M300.0 170.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="150.0" y="170.0" width="300.0" height="36.0" fill="#ffffff" stroke="#c3c2b7" stroke-width="1.00" rx="3.0"/>
+<text x="300.0" y="186.0" font-size="11.0" text-anchor="middle" fill="#0b0b0b" font-weight="bold">3,188 events</text>
+<text x="300.0" y="199.5" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">parallel reports of the same happening grouped together</text>
+<line x1="300.0" y1="206.0" x2="300.0" y2="220.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M300.0 224.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="150.0" y="224.0" width="300.0" height="36.0" fill="#ffffff" stroke="#c3c2b7" stroke-width="1.00" rx="3.0"/>
+<text x="300.0" y="240.0" font-size="11.0" text-anchor="middle" fill="#0b0b0b" font-weight="bold">2,339 events in which a caliph acts</text>
+<text x="300.0" y="253.5" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">Umar 1,666 · Uthman 633 · both 40</text>
+<line x1="450.0" y1="242.0" x2="462.0" y2="242.0" stroke="#e1e0d9" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="466.0" y="230.5" font-size="9.5" text-anchor="start" fill="#52514e" font-weight="normal">1,486 not placed: no usable</text>
+<text x="466.0" y="242.5" font-size="9.5" text-anchor="start" fill="#52514e" font-weight="normal">date, or a span that</text>
+<text x="466.0" y="254.5" font-size="9.5" text-anchor="start" fill="#52514e" font-weight="normal">crosses two periods</text>
+<line x1="300.0" y1="260.0" x2="300.0" y2="274.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M300.0 278.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="150.0" y="278.0" width="300.0" height="36.0" fill="#ffffff" stroke="#c3c2b7" stroke-width="1.00" rx="3.0"/>
+<text x="300.0" y="294.0" font-size="11.0" text-anchor="middle" fill="#0b0b0b" font-weight="bold">853 events placed in one of four periods</text>
+<text x="300.0" y="307.5" font-size="10.0" text-anchor="middle" fill="#52514e" font-weight="normal">by a stated year 187 · an annal year 340 · a cue in the text 326</text>
+<line x1="300.0" y1="314.0" x2="300.0" y2="324.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<line x1="88.0" y1="324.0" x2="514.0" y2="324.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<line x1="88.0" y1="324.0" x2="88.0" y2="332.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M88.0 336.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="24.0" y="336.0" width="128.0" height="40.0" fill="#ffffff" stroke="#184f95" stroke-width="1.50" rx="3.0"/>
+<text x="88.0" y="352.0" font-size="10.5" text-anchor="middle" fill="#0b0b0b" font-weight="bold">Umar, 13–17 AH</text>
+<text x="88.0" y="367.0" font-size="10.5" text-anchor="middle" fill="#52514e" font-weight="normal">271 events</text>
+<line x1="230.0" y1="324.0" x2="230.0" y2="332.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M230.0 336.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="166.0" y="336.0" width="128.0" height="40.0" fill="#ffffff" stroke="#184f95" stroke-width="1.50" rx="3.0"/>
+<text x="230.0" y="352.0" font-size="10.5" text-anchor="middle" fill="#0b0b0b" font-weight="bold">Umar, 18–23 AH</text>
+<text x="230.0" y="367.0" font-size="10.5" text-anchor="middle" fill="#52514e" font-weight="normal">229 events</text>
+<line x1="372.0" y1="324.0" x2="372.0" y2="332.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M372.0 336.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="308.0" y="336.0" width="128.0" height="40.0" fill="#ffffff" stroke="#eb6834" stroke-width="1.50" rx="3.0"/>
+<text x="372.0" y="352.0" font-size="10.5" text-anchor="middle" fill="#0b0b0b" font-weight="bold">Uthman, 24–29 AH</text>
+<text x="372.0" y="367.0" font-size="10.5" text-anchor="middle" fill="#52514e" font-weight="normal">75 events</text>
+<line x1="514.0" y1="324.0" x2="514.0" y2="332.0" stroke="#898781" stroke-width="1.20" stroke-linecap="butt"/>
+<path d="M514.0 336.0 l-4 -6 h8 z" fill="#898781" stroke="none" stroke-width="0.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="450.0" y="336.0" width="128.0" height="40.0" fill="#ffffff" stroke="#eb6834" stroke-width="1.50" rx="3.0"/>
+<text x="514.0" y="352.0" font-size="10.5" text-anchor="middle" fill="#0b0b0b" font-weight="bold">Uthman, 30–35 AH</text>
+<text x="514.0" y="367.0" font-size="10.5" text-anchor="middle" fill="#52514e" font-weight="normal">278 events</text>
+</svg>

@@ -1,0 +1,26 @@
+R10 read1 | context 53949 | output 30082 | cache read 81275 | turns 6 | seconds 206 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+I wrote 9 lines in part 1 and 9 lines in part 2. They hold 15 encounters in part 1 and 12 in part 2, 27 in all. I ran no check.
+
+Cases I could not place with confidence:
+- **R10-01:** R02398 tells the dagger man set free, then says the sounder report is that he went back to prison. I logged both tellings under one `occasion_key`. The man in R02398 is not named. I also logged a separate "weak sight" excuse of Dabi, which is a single line in R02392.
+- **R10-02:** R05116 has Uthman allow like-for-like retaliation on Said. R09461 has him disclaim a part and then reproach Said by letter. I logged both tellings, plus the Kufan request to remove Said.
+- **R10-03:** Kab's encounter is uncertain. The writer of the letter to Uthman is unclear, and no answer from Uthman is given.
+- **R10-04:** The verse is not quoted, so the matter ("a measure of the caliph") is a guess.
+- **R10-05:** Only Jarir's request (R08963) and Umm Kurz's request are encounters. In the other rows Umar himself proposes that Bajila return the grant, and no one puts anything to him.
+- **R10-06:** I did not log Umar's questioning of al-Mughira, because the accusation is not described.
+- **R10-10:** The word "وحده" for Qudama may mean "flogged him" or something else. I read it as the fixed penalty, so `fixed_penalty` is `yes`. Who accused him is unclear.
+- **R10-11:** I logged no encounter, because the passage is cut off and no one puts anything to Umar.
+- **R10-12:** I logged Umar's prayer to be spared Bilal under "explains or persuades". It could be read as a rebuke.
+- **R10-13:** The quarrel's subject is not stated, because the passage refers to another report.
+- **R10-14:** I did not log Yazid ibn Qays's wish to be relieved of Said's rule, because the passage does not show it reaching Uthman.
+- **R10-15:** Umar's order to retract on the pulpit fits no value exactly, so I logged it with the threat as a rebuke.
+- **R10-16:** The matter ("Fear God") could be read as advice rather than a criticism of the caliph.
+- **R10-17:** I logged three encounters: Iyad, Umar's wife, and Uthman. Umar's answer to Uthman is hard to read, and I chose "rebukes" for Iyad over "lets pass" by the later-in-list rule.
+--- the check:
+ ~ R10-05, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R10-08, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R10-10, encounter 1: fixed penalty marked, but the response is 'removes from office'
+ ~ R10-16, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R10-18, encounter 1: the summary has 49 words (the sheet allows 45)
+R10 read1: OK | events 18 | with an encounter 16 | encounters 27 | quotations exact 27, near 0, not found 0 | warnings 5

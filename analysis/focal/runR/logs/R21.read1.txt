@@ -1,0 +1,24 @@
+R21 read1 | context 55832 | output 25153 | cache read 121432 | turns 6 | seconds 184 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 3 and part 2 has 9.
+
+Encounters: 10 in part 1 (R21-01: 6, R21-02: 2, R21-03: 2) and 13 in part 2, so 23 in all. I ran no check.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R21-01:** The passages differ on what Umar did about Sad. Some say he removed him, and others tell only an inquiry. I wrote two encounters with the same `occasion_key`. Mughira's request to be appointed also drew Umar's "you are a sinful man" before the appointment. I took `rebukes` as the later response, but `accepts and changes` could be argued.
+- **R21-02:** The men who urged Umar not to march in person are unnamed, so I used `other`. The Numan exchange is borderline, since he held no office yet.
+- **R21-03:** Ammar's remark is not said to have been made to Uthman, only that it reached him. The pronoun in "he held back from him" is ambiguous.
+- **R21-04:** The "Sad" here is not identified. The offer of retaliation could be `accepts and changes`.
+- **R21-06:** The only encounter is the earlier request to Umar about al-Hakam. Uthman's later recall of al-Hakam has no one putting anything to him.
+- **R21-07:** The complainers are not named, and the passages open mid-text.
+- **R21-08:** The passage does not say Abu Bakra held an office, so I used Companion.
+- **R21-09:** The tellings differ on Umar's response, so I wrote two encounters for Mughira with the same `occasion_key`. Umar's words to Abu Lulua himself are in the summaries only. Mughira's own request to send the slave to Madinah is a third encounter.
+- **R21-10:** Marwan's matter and kind are hard to place.
+- **R21-11:** Cutting the curtains is not counted as a penalty. The man who speaks in the passage is read as Yazid.
+- **R21-12:** The man in the first part is not named there, and the two parts may be tellings of one happening.
+--- the check:
+ ~ R21-04, encounter 1: the summary has 53 words (the sheet allows 45)
+ ~ R21-08, encounter 1: the summary has 48 words (the sheet allows 45)
+ ~ R21-09, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R21-12, encounter 1: the summary has 48 words (the sheet allows 45)
+R21 read1: OK | events 12 | with an encounter 11 | encounters 24 | quotations exact 23, near 1, not found 0 | warnings 4

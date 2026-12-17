@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the data set below, and the article it belongs to."
+title: "Measured by His Predecessor: census of early reports, readings, decision files and code"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/a-afif/measured-by-his-predecessor"
+authors:
+  - family-names: Afif
+    given-names: Abdulrahman Mohsen
+    affiliation: Islamic University of Madinah
+  - family-names: Afif
+    given-names: Abdulrahim Mohsen
+    affiliation: Islamic University of Madinah
+abstract: >-
+  The data, method documents and code behind the article "Measured by His Predecessor: Leading, Succession and
+  Reputation under Umar ibn al-Khattab and Uthman ibn Affan". A census of 9,648 reports on the two reigns in early
+  Arabic works, grouped into 3,188 events; the automated readings of those reports in Arabic, with their coding
+  sheets and the rules fixed before each reading; a reading of two modern collections of sound reports (1,485
+  reports, 515 occasions); the authors' own coding of 145 cases and their reading of 59 matters of oversight; the
+  decision files; and the Python code that selected, joined, counted and tested the data and drew the figures.
+keywords:
+  - Rightly Guided Caliphs
+  - Umar ibn al-Khattab
+  - Uthman ibn Affan
+  - leadership succession
+  - oversight
+  - hadith criticism
+  - early Islamic history
+  - content analysis
+license:
+  - CC-BY-NC-SA-4.0
+  - MIT
+preferred-citation:
+  type: unpublished
+  title: "Measured by His Predecessor: Leading, Succession and Reputation under Umar ibn al-Khattab and Uthman ibn Affan"
+  authors:
+    - family-names: Afif
+      given-names: Abdulrahman Mohsen
+      affiliation: Islamic University of Madinah
+    - family-names: Afif
+      given-names: Abdulrahim Mohsen
+      affiliation: Islamic University of Madinah
+  year: 2026
+  notes: "Manuscript, Islamic University of Madinah."

@@ -1,0 +1,26 @@
+R05 read1 | context 52773 | output 29025 | cache read 78988 | turns 6 | seconds 193 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9, part 2 has 9.
+
+Encounters: part 1 has 17 and part 2 has 15, so 32 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R05-02:** I logged one exchange as two encounters, Ammar as the man reported and Ibn Abi Sarh as the one asking leave to punish. Uthman's answer to Ibn Abi Sarh is coded `rebukes`.
+- **R05-03:** The removal is read from Uthman appointing a replacement. Talha, Aisha and Ali are a second encounter. R02634 breaks off before the complaint.
+- **R05-04:** I added encounters for an unnamed voice and for Marwan, whose office the passage does not state.
+- **R05-05:** The Banu Adi part is cut off at the start of the passage. The request is inferred from Umar's reply. I also logged "unnamed people" who raised Abu Bakr's equal shares.
+- **R05-07:** The matter ("other") and the response (`accepts and changes`) are uncertain. R01366 and R06176 give no reply.
+- **R05-08:** R06782 is cut off before Umar's response.
+- **R05-09:** In "Umar intended them" (هم بهم), "them" can mean the Ansar or the tribe. I logged the tribe as a second encounter.
+- **R05-10:** The passage does not show that Uthman is caliph, so `while_caliph` is `unclear`.
+- **R05-11:** I split one sitting into a measure and a self-criticism encounter. The "fools of your house" point could be read as a fault of officials.
+- **R05-13:** The passage is fragmentary. It names Umar ibn al-Khattab as a speaker at Uthman's scene. The identity of the men and the charge against them are unclear.
+- **R05-14:** The two tellings differ on whether Sa'd or the Muslims brought the trouble. I logged two encounters under one `occasion_key`. R00659 is not an encounter.
+- **R05-15:** The summons and Uthman's remark are coded `no response reported`.
+- **R05-16:** Who Ka'b is, and what had been done to him, are not stated.
+--- the check:
+ ~ R05-05, encounter 2: the summary has 46 words (the sheet allows 45)
+ ~ R05-10, encounter 1: the summary has 46 words (the sheet allows 45)
+ ~ R05-11, encounter 1: the summary has 49 words (the sheet allows 45)
+ ~ R05-13, encounter 1: the summary has 49 words (the sheet allows 45)
+R05 read1: OK | events 18 | with an encounter 16 | encounters 29 | quotations exact 29, near 0, not found 0 | warnings 4

@@ -1,0 +1,18 @@
+{
+ "batch": "S02.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 110,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 61700,
+ "cache_read_input_tokens": 74435,
+ "output_tokens": 17115,
+ "context": 61708,
+ "cost_usd_at_list_price": 0.4255615,
+ "sheet_sha256": "6c53ae46033829fe9733fca17bea9c951726e6c4424ec5debfad15ff2fbef7c9",
+ "passages": 73,
+ "written": true,
+ "reply": "I wrote 73 reports to out.jsonl. I did not re-check the quotes against the batch file after writing.\n\n- **Umar:** 2 critical (R0060, R0094) and 10 favourable.\n- **Uthman:** 4 critical (R0072, R0081, R0092, R0130) and 3 favourable (R0079, R0086, R0113).\n\nA few calls were judgement calls. I coded R0059, R0077 and R0090 as `neither` because those reports don't say the official acted for a caliph."
+}

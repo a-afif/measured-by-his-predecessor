@@ -1,0 +1,41 @@
+{
+ "batch": "U12",
+ "reading": "read1",
+ "date": "2026-11-29",
+ "seconds": 402,
+ "turns": 31,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 12,
+ "cache_creation_input_tokens": 122144,
+ "cache_read_input_tokens": 300277,
+ "output_tokens": 60038,
+ "context": 122156,
+ "cost_usd_at_list_price": 1.1191982999999999,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1806,
+   "outputTokens": 20,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 60038,
+   "cacheReadInputTokens": 300277,
+   "cacheCreationInputTokens": 122144,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "own_pages": 24,
+ "images": 25,
+ "parts_written": [
+  "U12.p1.jsonl",
+  "U12.p2.jsonl",
+  "U12.p3.jsonl"
+ ],
+ "reply": "All three part files are written. Counts and flags:\n\n**Lines written**\n- Part 1: 23 lines, of which 14 are acts of leading.\n- Part 2: 32 lines, of which 11 are acts of leading.\n- Part 3: 34 lines, of which 9 are acts of leading.\n\nPart 3 also has three full-form lines that are not acts: 372, 376 and 377. They record objections made away from Umar.\n\n**Footnote words I could not read with confidence:** none.\n\n**Things the sheet did not foresee**\n- **Report 332+ (p. 142):** One passage has no printed number. It sits between 332 and 334 and is Umar's account of asking the Prophet about a horse. I logged it as `332+` with a short line. It is not an act of leading, so you may prefer to drop it.\n- **Supplementary numbers:** Some reports carry printed supplementary numbers. I wrote them as printed: `355 (ز)`, `356 (ز - 1)`, `356 (ز - 2)`, `356 (ز - 3)`, `366 (ز)`, `389 (ز)` and `397 (ز)`.\n- **Digits:** Footnote citations are copied with Western digits, as in the sheet's examples, although the book prints Arabic-Indic digits.\n- **Worship rulings:** Many reports mix a worship or private-law ruling with a possible act of leading. Where Umar acts on people before him (349, 354, 358, 362, 363, 365), I took the act and said so in `cautions`. Bare rulings and personal worship I logged as short lines.\n- **Objector tags:** I wrote `(Companion)` only where the page itself says so. No objector here met that test, so all are tagged `(not stated to be a Companion)`.\n- **Judgement calls:** 319, 348, 350, 370 and 373 were close calls between an act and not an act, or between two acts. Each has the doubt in `cautions`."
+}

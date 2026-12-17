@@ -1,0 +1,42 @@
+{
+ "batch": "R01",
+ "stage": "pilot",
+ "reading": "read2",
+ "date": "2026-11-29",
+ "seconds": 330,
+ "turns": 6,
+ "is_error": false,
+ "subtype": "success",
+ "stop_reason": "end_turn",
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 83622,
+ "cache_read_input_tokens": 121735,
+ "output_tokens": 48572,
+ "context": 83630,
+ "cost_usd_at_list_price": 0.8325801999999999,
+ "models": {
+  "claude-haiku-5-5": {
+   "inputTokens": 1737,
+   "outputTokens": 18,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "contextWindow": 1000000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 48572,
+   "cacheReadInputTokens": 121735,
+   "cacheCreationInputTokens": 83622,
+   "contextWindow": 1000000
+  }
+ },
+ "permission_denials": 0,
+ "events": 13,
+ "parts": 2,
+ "characters": 74262,
+ "parts_written": [
+  "R01.part1.jsonl",
+  "R01.part2.jsonl"
+ ],
+ "reply": "Part 1 has 6 lines with 11 encounters. Part 2 has 7 lines with 11 encounters.\n\nCases the sheet did not foresee, or that I could not place with confidence:\n- **R01-01:** The Muhajirun's words to Umar could be an offer, a request or advice. I logged them as a request that Umar accepts.\n- **R01-03:** Al-Abbas and Ali are logged as petitioners with matter \"other\" (a quarrel). The passages stop before any ruling, so I took Umar's reply as \"explains or persuades\". I also logged Malik ibn Aws's request to be excused from the task as a second encounter.\n- **R01-04:** I logged the unnamed man who proposes Muawiya as a doubtful encounter. Al-Mughira's request for Kufa is coded \"rebukes\" under the later-in-list rule, although Umar then appoints him. The Kufans Umar questions about Abu Musa are coded \"no response reported\".\n- **R01-05:** Umar orders retaliation and then lets the governor settle by paying 200 dinars. I coded \"penalises or exiles\". The tellings also differ on whether Umar will retaliate.\n- **R01-07:** R00101 and R06008 give a different cause and an order to share Khalid's wealth. I folded them into the first encounter. R00102 has Umar taking Khalid's wealth with nothing put to him, so I did not log it.\n- **R01-08:** R09477 has Uthman send Sa'id back instead of yielding. I logged it apart, with the same occasion key. Muawiya's urging of Uthman is a further encounter.\n- **R01-09:** The passage does not say who the besiegers are, so I used \"other\".\n- **R01-10:** Ka'b ibn Sur is logged as \"other\" because the passages do not say he was a Companion. His prompting of Umar is a second encounter.\n- **R01-12:** No caliph or person is named, so I logged no encounter.\n- **R01-13:** What al-Mughira asks for is not stated. His encounter is inferred from the outcome, and the two tellings name different first appointees."
+}

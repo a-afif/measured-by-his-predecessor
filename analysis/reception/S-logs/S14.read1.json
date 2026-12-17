@@ -1,0 +1,18 @@
+{
+ "batch": "S14.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 78,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 56517,
+ "cache_read_input_tokens": 75144,
+ "output_tokens": 11816,
+ "context": 56525,
+ "cost_usd_at_list_price": 0.351911,
+ "sheet_sha256": "6c53ae46033829fe9733fca17bea9c951726e6c4424ec5debfad15ff2fbef7c9",
+ "passages": 63,
+ "written": true,
+ "reply": "I wrote 63 reports to out.jsonl. The coding was by my own judgment, and some reports were close calls. I removed all vowel marks from the quotes, including shadda and tanwin, so a few quotes won't match the source character for character.\n\n- **Umar:** 9 favourable and 2 critical.\n- **Uthman:** 5 favourable and 6 critical.\n- **Both caliphs:** 1 report, R0731. I coded it favourable toward Uthman, who was mainly at issue.\n\nI did not count R0731 in either caliph's totals above."
+}

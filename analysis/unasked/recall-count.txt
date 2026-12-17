@@ -1,0 +1,5 @@
+Recall count (1 Dec 2026), events of Uthman's reign in the census (events.csv), by script; no reading.
+Uthman: events in which he acts 633 | in the 555 286 | outside 347 | outside and naming one of his officials 163 | of which coded with an instrument of oversight or penalty 18
+   instruments of those: [('letter of instruction', 45), ('none', 41), ('appointment', 37), ('public address', 26), ('stipend or grant decision', 16), ('consultation', 14), ('fiscal or legal ruling', 11), ('inspection or envoy', 7), ('land grant or reserved pasture', 6), ('punishment', 3)]
+Umar: events in which he acts 1666 | in the 555 267 | outside 1399 | outside and naming one of his officials 708 | of which coded with an instrument of oversight or penalty 89
+   instruments of those: [('letter of instruction', 298), ('fiscal or legal ruling', 139), ('appointment', 135), ('none', 101), ('consultation', 91), ('stipend or grant decision', 64), ('public address', 41), ('punishment', 28), ('appointment terms', 26), ('confiscation or sharing of wealth', 21)]

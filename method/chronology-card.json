@@ -1,0 +1,1331 @@
+{
+ "landmarks": [
+  {
+   "id": "K02",
+   "caliph": "Umar",
+   "landmark": "Abu Ubayd al-Thaqafi sent to Iraq",
+   "year_from": 13,
+   "year_to": 13,
+   "wide_from": 13,
+   "wide_to": 13,
+   "years": {
+    "13": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 1,
+   "events": [
+    "EV-UMA-OFF-Basra-01-E35",
+    "EV-UMA-OFF-Persia-01-E01"
+   ]
+  },
+  {
+   "id": "K01",
+   "caliph": "Umar",
+   "landmark": "Umar becomes caliph; Khalid ibn al-Walid loses the chief command in Syria and Abu Ubaydah ibn al-Jarrah takes it",
+   "year_from": 13,
+   "year_to": 14,
+   "wide_from": 13,
+   "wide_to": 14,
+   "years": {
+    "13": {
+     "Khalifah": "annal",
+     "al-Tabari": "annal",
+     "al-Ya'qubi": "stated",
+     "al-Baladhuri": "stated"
+    },
+    "14": {
+     "Khalifah": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-OFF-Syria-01-E10",
+    "EV-UMA-OFF-Syria-01-E11",
+    "EV-UMA-LEAD-05-E36"
+   ]
+  },
+  {
+   "id": "K03",
+   "caliph": "Umar",
+   "landmark": "Sa'd ibn Abi Waqqas given the command in Iraq; al-Qadisiyyah",
+   "year_from": 13,
+   "year_to": 15,
+   "wide_from": 13,
+   "wide_to": 15,
+   "years": {
+    "13": {
+     "al-Tabari": "annal"
+    },
+    "14": {
+     "al-Tabari": "annal"
+    },
+    "15": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 1,
+   "events": [
+    "EV-UMA-OFF-genera-02-E20",
+    "EV-UMA-OFF-genera-01-E31",
+    "EV-UMA-LEAD-04-E62",
+    "EV-UMA-LEAD-04-E71"
+   ]
+  },
+  {
+   "id": "K09",
+   "caliph": "Umar",
+   "landmark": "Khalid ibn al-Walid's wealth examined and his removal",
+   "year_from": 13,
+   "year_to": 17,
+   "wide_from": 13,
+   "wide_to": 17,
+   "years": {
+    "13": {
+     "al-Tabari": "annal"
+    },
+    "17": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UMA-OFF-Syria-01-E44",
+    "EV-UMA-OFF-Syria-01-E45"
+   ]
+  },
+  {
+   "id": "K05",
+   "caliph": "Umar",
+   "landmark": "Utbah ibn Ghazwan leaves Basra and dies; succession at Basra",
+   "year_from": 14,
+   "year_to": 14,
+   "wide_from": 14,
+   "wide_to": 17,
+   "years": {
+    "14": {
+     "al-Tabari": "annal",
+     "Khalifah": "annal"
+    },
+    "17": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 5,
+   "events": [
+    "EV-UMA-OFF-Basra-01-E19",
+    "EV-UMA-OFF-Basra-01-E20"
+   ]
+  },
+  {
+   "id": "K04",
+   "caliph": "Umar",
+   "landmark": "Utbah ibn Ghazwan sent to Basra and its site settled",
+   "year_from": 14,
+   "year_to": 16,
+   "wide_from": 14,
+   "wide_to": 16,
+   "years": {
+    "14": {
+     "Khalifah": "stated",
+     "al-Tabari": "stated",
+     "al-Mas'udi": "stated",
+     "al-Baladhuri": "stated"
+    },
+    "16": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-OFF-Basra-01-E16",
+    "EV-UMA-LEAD-05-E89"
+   ]
+  },
+  {
+   "id": "K08",
+   "caliph": "Umar",
+   "landmark": "Umar's journeys to Syria: al-Jabiyah, the peace of Jerusalem (Ilya), and the turn back at Sargh because of the plague",
+   "year_from": 15,
+   "year_to": 17,
+   "wide_from": 15,
+   "wide_to": 17,
+   "years": {
+    "15": {
+     "al-Tabari": "annal"
+    },
+    "16": {
+     "al-Ya'qubi": "stated",
+     "Ibn Sa'd": "stated",
+     "Khalifah": "stated",
+     "al-Baladhuri": "stated"
+    },
+    "17": {
+     "Khalifah": "stated",
+     "al-Tabari": "stated",
+     "Ibn Sa'd": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UMA-OFF-Madina-01-E30",
+    "EV-UMA-OFF-Madina-01-E49",
+    "EV-UMA-OFF-Madina-01-E53",
+    "EV-UMA-LEAD-06-E30",
+    "EV-UMA-FIS-01-E42",
+    "EV-UMA-LEAD-01-E21",
+    "EV-UMA-LEAD-02-E10"
+   ]
+  },
+  {
+   "id": "K07",
+   "caliph": "Umar",
+   "landmark": "Army moves from al-Mada'in; Kufa founded",
+   "year_from": 15,
+   "year_to": 18,
+   "wide_from": 14,
+   "wide_to": 18,
+   "years": {
+    "14": {
+     "al-Tabari": "annal"
+    },
+    "15": {
+     "al-Tabari": "stated",
+     "al-Mas'udi": "stated"
+    },
+    "17": {
+     "al-Tabari": "stated",
+     "al-Baladhuri": "stated",
+     "Khalifah": "annal"
+    },
+    "18": {
+     "Khalifah": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 5,
+   "events": [
+    "EV-UMA-LEAD-04-E70",
+    "EV-UMA-OFF-Kufa-01-E30",
+    "EV-UMA-LEAD-02-E61"
+   ]
+  },
+  {
+   "id": "K06",
+   "caliph": "Umar",
+   "landmark": "Accusation against al-Mughirah ibn Shu'bah at Basra; Abu Musa al-Ash'ari replaces him there",
+   "year_from": 16,
+   "year_to": 17,
+   "wide_from": 14,
+   "wide_to": 17,
+   "years": {
+    "14": {
+     "al-Tabari": "annal"
+    },
+    "16": {
+     "al-Baladhuri": "stated"
+    },
+    "17": {
+     "Khalifah": "stated",
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-OFF-Basra-01-E06",
+    "EV-UMA-OFF-Basra-01-E07",
+    "EV-UMA-OFF-Kufa-01-E06"
+   ]
+  },
+  {
+   "id": "K27",
+   "caliph": "Umar",
+   "landmark": "al-Mada'in and Jalula taken; their spoils divided",
+   "year_from": 16,
+   "year_to": 17,
+   "wide_from": 16,
+   "wide_to": 17,
+   "years": {
+    "16": {
+     "al-Tabari": "annal"
+    },
+    "17": {
+     "Khalifah": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 2,
+   "events": [
+    "EV-UMA-FIS-06-E72",
+    "EV-UMA-LEAD-02-E41",
+    "EV-UMA-FIS-05-E15",
+    "EV-UMA-FIS-05-E16"
+   ]
+  },
+  {
+   "id": "K11",
+   "caliph": "Umar",
+   "landmark": "Dating from the Hijrah introduced",
+   "year_from": 16,
+   "year_to": 18,
+   "wide_from": 16,
+   "wide_to": 18,
+   "years": {
+    "16": {
+     "al-Tabari": "stated",
+     "Ibn Sa'd": "stated"
+    },
+    "17": {
+     "al-Jahshiyari": "stated"
+    },
+    "18": {
+     "al-Jahshiyari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UMA-LEAD-06-E29",
+    "EV-UMA-LEAD-01-E28"
+   ]
+  },
+  {
+   "id": "K10",
+   "caliph": "Umar",
+   "landmark": "al-Ala ibn al-Hadrami's raid by sea on Fars and his removal from Bahrain",
+   "year_from": 17,
+   "year_to": 17,
+   "wide_from": 17,
+   "wide_to": 17,
+   "years": {
+    "17": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 1,
+   "events": [
+    "EV-UMA-OFF-Arabia-01-E11",
+    "EV-UMA-OFF-Arabia-01-E10"
+   ]
+  },
+  {
+   "id": "K29",
+   "caliph": "Umar",
+   "landmark": "Umar enlarges the Sacred Mosque at Makkah",
+   "year_from": 17,
+   "year_to": 17,
+   "wide_from": 17,
+   "wide_to": 17,
+   "years": {
+    "17": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 1,
+   "events": [
+    "EV-UMA-OFF-Arabia-01-E26"
+   ]
+  },
+  {
+   "id": "K14",
+   "caliph": "Umar",
+   "landmark": "Iyad ibn Ghanm over the Jazirah",
+   "year_from": 17,
+   "year_to": 19,
+   "wide_from": 17,
+   "wide_to": 19,
+   "years": {
+    "17": {
+     "al-Tabari": "annal"
+    },
+    "18": {
+     "Khalifah": "stated"
+    },
+    "19": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UMA-OFF-Syria-01-E37",
+    "EV-UMA-OFF-Syria-01-E06"
+   ]
+  },
+  {
+   "id": "K28",
+   "caliph": "Umar",
+   "landmark": "al-Hurmuzan brought before Umar at Madinah",
+   "year_from": 17,
+   "year_to": 20,
+   "wide_from": 17,
+   "wide_to": 20,
+   "years": {
+    "17": {
+     "al-Tabari": "annal"
+    },
+    "20": {
+     "Khalifah": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 2,
+   "events": [
+    "EV-UMA-DIS-Persia-01-E01"
+   ]
+  },
+  {
+   "id": "K12",
+   "caliph": "Umar",
+   "landmark": "Year of the Ashes (al-Ramadah): famine at Madinah and relief from the provinces",
+   "year_from": 18,
+   "year_to": 18,
+   "wide_from": 18,
+   "wide_to": 18,
+   "years": {
+    "18": {
+     "al-Tabari": "stated",
+     "al-Baladhuri": "stated",
+     "Ibn Sa'd": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 4,
+   "events": [
+    "EV-UMA-LEAD-06-E38",
+    "EV-UMA-LEAD-05-E14",
+    "EV-UMA-OFF-genera-02-E15"
+   ]
+  },
+  {
+   "id": "K13",
+   "caliph": "Umar",
+   "landmark": "Plague of Amwas and the deaths of officials in Syria (Abu Ubaydah among them)",
+   "year_from": 18,
+   "year_to": 18,
+   "wide_from": 18,
+   "wide_to": 18,
+   "years": {
+    "18": {
+     "Khalifah": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 1,
+   "events": [
+    "EV-UMA-OFF-Syria-01-E14"
+   ]
+  },
+  {
+   "id": "K15",
+   "caliph": "Umar",
+   "landmark": "Amr ibn al-As marches to Egypt",
+   "year_from": 18,
+   "year_to": 20,
+   "wide_from": 18,
+   "wide_to": 20,
+   "years": {
+    "18": {
+     "Ibn Abd al-Hakam": "stated"
+    },
+    "19": {
+     "al-Kindi": "stated"
+    },
+    "20": {
+     "Khalifah": "annal",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-LEAD-03-E11",
+    "EV-UMA-OFF-Egypt-01-E07"
+   ]
+  },
+  {
+   "id": "K16",
+   "caliph": "Umar",
+   "landmark": "The register (diwan) of stipends set up",
+   "year_from": 20,
+   "year_to": 20,
+   "wide_from": 15,
+   "wide_to": 20,
+   "years": {
+    "15": {
+     "al-Tabari": "annal"
+    },
+    "20": {
+     "al-Ya'qubi": "stated",
+     "al-Baladhuri": "stated",
+     "Ibn Sa'd": "stated",
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UMA-FIS-05-E30",
+    "EV-UMA-FIS-02-E15",
+    "EV-UMA-FIS-04-E72",
+    "EV-UMA-FIS-06-E16",
+    "EV-UMA-OFF-genera-01-E36"
+   ]
+  },
+  {
+   "id": "K17",
+   "caliph": "Umar",
+   "landmark": "Abu Hurayrah over Bahrain; Qudamah ibn Maz'un flogged",
+   "year_from": 20,
+   "year_to": 20,
+   "wide_from": 20,
+   "wide_to": 20,
+   "years": {
+    "20": {
+     "al-Baladhuri": "stated",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UMA-OFF-Arabia-01-E07",
+    "EV-UMA-OFF-Arabia-01-E20"
+   ]
+  },
+  {
+   "id": "K19",
+   "caliph": "Umar",
+   "landmark": "Jews of Khaybar removed and the land divided",
+   "year_from": 20,
+   "year_to": 20,
+   "wide_from": 20,
+   "wide_to": 20,
+   "years": {
+    "20": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 3,
+   "events": [
+    "EV-UMA-OFF-genera-01-E09"
+   ]
+  },
+  {
+   "id": "K20",
+   "caliph": "Umar",
+   "landmark": "Kufan complaints against Sa'd ibn Abi Waqqas and the inquiry",
+   "year_from": 20,
+   "year_to": 21,
+   "wide_from": 20,
+   "wide_to": 21,
+   "years": {
+    "20": {
+     "al-Tabari": "annal"
+    },
+    "21": {
+     "al-Mas'udi": "stated",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-OFF-Kufa-01-E33"
+   ]
+  },
+  {
+   "id": "K21",
+   "caliph": "Umar",
+   "landmark": "Ammar ibn Yasir, Abd Allah ibn Mas'ud and Uthman ibn Hunayf sent to Kufa with separate posts",
+   "year_from": 21,
+   "year_to": 21,
+   "wide_from": 21,
+   "wide_to": 21,
+   "years": {
+    "21": {
+     "al-Mas'udi": "stated",
+     "Khalifah": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 11,
+   "events": [
+    "EV-UMA-OFF-Kufa-01-E16"
+   ]
+  },
+  {
+   "id": "K22",
+   "caliph": "Umar",
+   "landmark": "Nihawand; al-Nu'man ibn Muqarrin in command",
+   "year_from": 21,
+   "year_to": 21,
+   "wide_from": 21,
+   "wide_to": 21,
+   "years": {
+    "21": {
+     "Khalifah": "annal",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-OFF-Kufa-01-E10",
+    "EV-UMA-OFF-Persia-01-E03"
+   ]
+  },
+  {
+   "id": "K24",
+   "caliph": "Umar",
+   "landmark": "Alexandria taken",
+   "year_from": 21,
+   "year_to": 21,
+   "wide_from": 21,
+   "wide_to": 21,
+   "years": {
+    "21": {
+     "al-Baladhuri": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UMA-LEAD-03-E15"
+   ]
+  },
+  {
+   "id": "K23",
+   "caliph": "Umar",
+   "landmark": "Ammar ibn Yasir removed from Kufa; al-Mughirah ibn Shu'bah appointed",
+   "year_from": 21,
+   "year_to": 22,
+   "wide_from": 21,
+   "wide_to": 22,
+   "years": {
+    "21": {
+     "Khalifah": "annal"
+    },
+    "22": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-OFF-Kufa-01-E17",
+    "EV-UMA-OFF-Kufa-01-E08"
+   ]
+  },
+  {
+   "id": "K25",
+   "caliph": "Umar",
+   "landmark": "Umar forbids Amr ibn al-As to raid Ifriqiya",
+   "year_from": 22,
+   "year_to": 22,
+   "wide_from": 22,
+   "wide_to": 22,
+   "years": {
+    "22": {
+     "al-Baladhuri": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UMA-LEAD-03-E20"
+   ]
+  },
+  {
+   "id": "K26",
+   "caliph": "Umar",
+   "landmark": "Umar's last Hajj, his killing by Abu Lu'lu'ah, and the council of six",
+   "year_from": 23,
+   "year_to": 23,
+   "wide_from": 23,
+   "wide_to": 23,
+   "years": {
+    "23": {
+     "Ibn Sa'd": "stated",
+     "al-Mas'udi": "stated",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 6,
+   "events": [
+    "EV-UMA-OFF-Arabia-01-E21",
+    "EV-UMA-LEAD-01-E88",
+    "EV-UMA-LEAD-02-E24",
+    "EV-UMA-OFF-Madina-01-E25"
+   ]
+  },
+  {
+   "id": "K30",
+   "caliph": "Uthman",
+   "landmark": "Council, pledge to Uthman and his first address; the case of Ubayd Allah ibn Umar; stipends raised",
+   "year_from": 23,
+   "year_to": 24,
+   "wide_from": 23,
+   "wide_to": 24,
+   "years": {
+    "23": {
+     "Ibn A'tham al-Kufi": "stated",
+     "al-Tabari": "annal",
+     "Ibn Sa'd": "stated"
+    },
+    "24": {
+     "Khalifah": "stated",
+     "Ibn Sa'd": "stated",
+     "al-Ya'qubi": "stated",
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 5,
+   "events": [
+    "EV-UTH-LEAD-01-E01",
+    "EV-UTH-LEAD-02-E27",
+    "EV-UTH-LEAD-02-E28",
+    "EV-UTH-FIS-02-E22",
+    "EV-UTH-FIS-02-E24"
+   ]
+  },
+  {
+   "id": "K32",
+   "caliph": "Uthman",
+   "landmark": "Alexandria revolts and Amr ibn al-As retakes it",
+   "year_from": 25,
+   "year_to": 25,
+   "wide_from": 25,
+   "wide_to": 25,
+   "years": {
+    "25": {
+     "Khalifah": "stated",
+     "al-Ya'qubi": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UTH-LEAD-01-E67",
+    "EV-UTH-FIS-01-E58"
+   ]
+  },
+  {
+   "id": "K33",
+   "caliph": "Uthman",
+   "landmark": "Sa'd ibn Abi Waqqas replaced at Kufa by al-Walid ibn Uqbah",
+   "year_from": 25,
+   "year_to": 26,
+   "wide_from": 25,
+   "wide_to": 30,
+   "years": {
+    "25": {
+     "al-Tabari": "stated",
+     "Khalifah": "annal"
+    },
+    "26": {
+     "al-Tabari": "stated",
+     "al-Ya'qubi": "stated"
+    },
+    "30": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 7,
+   "events": [
+    "EV-UTH-OFF-Kufa-01-E03"
+   ]
+  },
+  {
+   "id": "K31",
+   "caliph": "Uthman",
+   "landmark": "Amr ibn al-As replaced in Egypt by Abd Allah ibn Sa'd ibn Abi Sarh",
+   "year_from": 25,
+   "year_to": 27,
+   "wide_from": 25,
+   "wide_to": 27,
+   "years": {
+    "25": {
+     "al-Ya'qubi": "stated",
+     "al-Baladhuri": "stated",
+     "Ibn Abd al-Hakam": "stated",
+     "al-Kindi": "stated"
+    },
+    "27": {
+     "Khalifah": "annal",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 9,
+   "events": [
+    "EV-UTH-OFF-Egypt-01-E01",
+    "EV-UTH-OFF-Egypt-01-E03"
+   ]
+  },
+  {
+   "id": "K35",
+   "caliph": "Uthman",
+   "landmark": "Ifriqiya expedition under Ibn Abi Sarh; the fifth given to Marwan ibn al-Hakam",
+   "year_from": 25,
+   "year_to": 28,
+   "wide_from": 25,
+   "wide_to": 28,
+   "years": {
+    "25": {
+     "al-Tabari": "stated"
+    },
+    "27": {
+     "al-Ya'qubi": "stated",
+     "al-Baladhuri": "stated"
+    },
+    "28": {
+     "Khalifah": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UTH-OFF-Egypt-01-E12",
+    "EV-UTH-LEAD-01-E13",
+    "EV-UTH-FIS-01-E23",
+    "EV-UTH-FIS-02-E29",
+    "EV-UTH-LEAD-01-E15"
+   ]
+  },
+  {
+   "id": "K34",
+   "caliph": "Uthman",
+   "landmark": "Sacred Mosque at Makkah enlarged; protesting householders imprisoned",
+   "year_from": 26,
+   "year_to": 26,
+   "wide_from": 26,
+   "wide_to": 26,
+   "years": {
+    "26": {
+     "al-Tabari": "stated",
+     "al-Ya'qubi": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UTH-DIS-Arabia-01-E02"
+   ]
+  },
+  {
+   "id": "K36",
+   "caliph": "Uthman",
+   "landmark": "Mu'awiyah's first expedition by sea; Cyprus",
+   "year_from": 27,
+   "year_to": 28,
+   "wide_from": 27,
+   "wide_to": 28,
+   "years": {
+    "27": {
+     "al-Baladhuri": "stated"
+    },
+    "28": {
+     "Khalifah": "annal",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 3,
+   "events": [
+    "EV-UTH-LEAD-02-E01",
+    "EV-UTH-LEAD-01-E75",
+    "EV-UTH-FIS-01-E73"
+   ]
+  },
+  {
+   "id": "K37",
+   "caliph": "Uthman",
+   "landmark": "Abu Musa al-Ash'ari removed from Basra; Abd Allah ibn Amir appointed",
+   "year_from": 28,
+   "year_to": 29,
+   "wide_from": 28,
+   "wide_to": 29,
+   "years": {
+    "28": {
+     "al-Baladhuri": "stated",
+     "Waki'": "stated"
+    },
+    "29": {
+     "al-Jahshiyari": "stated",
+     "al-Tabari": "stated",
+     "Khalifah": "annal",
+     "Waki'": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 9,
+   "events": [
+    "EV-UTH-OFF-Basra-01-E01",
+    "EV-UTH-OFF-Basra-01-E03"
+   ]
+  },
+  {
+   "id": "K38",
+   "caliph": "Uthman",
+   "landmark": "Uthman enlarges the Prophet's mosque and builds al-Zawra",
+   "year_from": 29,
+   "year_to": 29,
+   "wide_from": 29,
+   "wide_to": 29,
+   "years": {
+    "29": {
+     "al-Ya'qubi": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UTH-LEAD-02-E42"
+   ]
+  },
+  {
+   "id": "K39",
+   "caliph": "Uthman",
+   "landmark": "Uthman prays the full prayer at Mina",
+   "year_from": 29,
+   "year_to": 29,
+   "wide_from": 29,
+   "wide_to": 29,
+   "years": {
+    "29": {
+     "al-Baladhuri": "stated",
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UTH-DIS-Arabia-01-E01"
+   ]
+  },
+  {
+   "id": "K40",
+   "caliph": "Uthman",
+   "landmark": "al-Walid ibn Uqbah removed from Kufa after the wine charge; Sa'id ibn al-As appointed",
+   "year_from": 29,
+   "year_to": 30,
+   "wide_from": 26,
+   "wide_to": 30,
+   "years": {
+    "26": {
+     "al-Ya'qubi": "stated"
+    },
+    "29": {
+     "al-Baladhuri": "stated",
+     "Khalifah": "annal"
+    },
+    "30": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 8,
+   "events": [
+    "EV-UTH-OFF-Kufa-01-E11",
+    "EV-UTH-DIS-Kufa-01-E18",
+    "EV-UTH-OFF-Kufa-01-E19"
+   ]
+  },
+  {
+   "id": "K41",
+   "caliph": "Uthman",
+   "landmark": "Abu Dharr: dispute with Mu'awiyah in Syria, summons to Madinah, departure to al-Rabadhah",
+   "year_from": 30,
+   "year_to": 30,
+   "wide_from": 30,
+   "wide_to": 30,
+   "years": {
+    "30": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 7,
+   "events": [
+    "EV-UTH-OFF-Syria-01-E01",
+    "EV-UTH-DIS-Syria-01-E10",
+    "EV-UTH-DIS-Madina-01-E65"
+   ]
+  },
+  {
+   "id": "K43",
+   "caliph": "Uthman",
+   "landmark": "Neighbouring provinces joined to Mu'awiyah's command",
+   "year_from": 31,
+   "year_to": 31,
+   "wide_from": 31,
+   "wide_to": 31,
+   "years": {
+    "31": {
+     "al-Tabari": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UTH-OFF-Syria-01-E04"
+   ]
+  },
+  {
+   "id": "K42",
+   "caliph": "Uthman",
+   "landmark": "Death of Abu Dharr at al-Rabadhah",
+   "year_from": 31,
+   "year_to": 32,
+   "wide_from": 31,
+   "wide_to": 32,
+   "years": {
+    "31": {
+     "al-Tabari": "stated"
+    },
+    "32": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 1,
+   "events": [
+    "EV-UTH-DIS-Madina-01-E67"
+   ]
+  },
+  {
+   "id": "K44",
+   "caliph": "Uthman",
+   "landmark": "Death of Abd al-Rahman ibn Awf",
+   "year_from": 32,
+   "year_to": 32,
+   "wide_from": 32,
+   "wide_to": 32,
+   "years": {
+    "32": {
+     "al-Baladhuri": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 1,
+   "events": [
+    "EV-UTH-DIS-Madina-01-E08"
+   ]
+  },
+  {
+   "id": "K46",
+   "caliph": "Uthman",
+   "landmark": "Humran ibn Aban and Amir ibn Abd Qays sent away from Madinah and Basra",
+   "year_from": 33,
+   "year_to": 33,
+   "wide_from": 33,
+   "wide_to": 33,
+   "years": {
+    "33": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 3,
+   "events": [
+    "EV-UTH-DIS-Basra-01-E01",
+    "EV-UTH-DIS-Basra-01-E02"
+   ]
+  },
+  {
+   "id": "K45",
+   "caliph": "Uthman",
+   "landmark": "Kufan critics (al-Ashtar and others) sent to Syria and then to Hims",
+   "year_from": 33,
+   "year_to": 34,
+   "wide_from": 33,
+   "wide_to": 34,
+   "years": {
+    "33": {
+     "al-Tabari": "annal"
+    },
+    "34": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "annal placement only",
+   "max_sources": 4,
+   "events": [
+    "EV-UTH-DIS-Kufa-01-E09",
+    "EV-UTH-DIS-Syria-01-E01",
+    "EV-UTH-DIS-Syria-01-E05",
+    "EV-UTH-DIS-Syria-01-E06"
+   ]
+  },
+  {
+   "id": "K47",
+   "caliph": "Uthman",
+   "landmark": "Opponents correspond; Ali speaks to Uthman; Uthman consults his summoned governors",
+   "year_from": 34,
+   "year_to": 34,
+   "wide_from": 34,
+   "wide_to": 34,
+   "years": {
+    "34": {
+     "al-Tabari": "annal",
+     "al-Baladhuri": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 4,
+   "events": [
+    "EV-UTH-DIS-genera-01-E05",
+    "EV-BOT-ALL-01-E41",
+    "EV-UTH-OFF-genera-01-E02"
+   ]
+  },
+  {
+   "id": "K50",
+   "caliph": "Uthman",
+   "landmark": "Muhammad ibn Abi Hudhayfah and Muhammad ibn Abi Bakr speak against Uthman in Egypt; the sea battle of Dhat al-Sawari",
+   "year_from": 34,
+   "year_to": 34,
+   "wide_from": 31,
+   "wide_to": 34,
+   "years": {
+    "31": {
+     "al-Tabari": "stated"
+    },
+    "34": {
+     "Khalifah": "annal",
+     "Ibn Shabba": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 2,
+   "events": [
+    "EV-UTH-DIS-Egypt-01-E08",
+    "EV-UTH-DIS-Egypt-01-E07",
+    "EV-UTH-LEAD-01-E18",
+    "EV-UTH-OFF-Egypt-01-E19"
+   ]
+  },
+  {
+   "id": "K48",
+   "caliph": "Uthman",
+   "landmark": "Kufans turn back Sa'id ibn al-As; Abu Musa al-Ash'ari over Kufa",
+   "year_from": 34,
+   "year_to": 35,
+   "wide_from": 34,
+   "wide_to": 35,
+   "years": {
+    "34": {
+     "Khalifah": "stated",
+     "al-Tabari": "annal"
+    },
+    "35": {
+     "al-Tabari": "annal"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 7,
+   "events": [
+    "EV-UTH-OFF-Kufa-01-E26",
+    "EV-UTH-DIS-Kufa-01-E06"
+   ]
+  },
+  {
+   "id": "K49",
+   "caliph": "Uthman",
+   "landmark": "Groups from Egypt, Kufa and Basra come to Madinah; Dhu Khushub; the siege and the killing of Uthman",
+   "year_from": 35,
+   "year_to": 35,
+   "wide_from": 35,
+   "wide_to": 35,
+   "years": {
+    "35": {
+     "Khalifah": "stated",
+     "Ibn Shabba": "stated",
+     "al-Baladhuri": "stated",
+     "al-Tabari": "stated",
+     "Ibn A'tham al-Kufi": "stated",
+     "Ibn Sa'd": "stated"
+    }
+   },
+   "basis": "stated in a report",
+   "max_sources": 5,
+   "events": [
+    "EV-UTH-OFF-Madina-01-E09",
+    "EV-UTH-OFF-Egypt-01-E28",
+    "EV-UTH-OFF-Arabia-01-E02",
+    "EV-UTH-DIS-Syria-01-E14"
+   ]
+  }
+ ],
+ "tenures": [
+  {
+   "id": "B01",
+   "person": "Abu Ubaydah ibn al-Jarrah",
+   "post": "chief command in Syria",
+   "start": "K01",
+   "end": "K13",
+   "year_from": 13,
+   "year_to": 18,
+   "wide_from": 13,
+   "wide_to": 18
+  },
+  {
+   "id": "B02",
+   "person": "Utbah ibn Ghazwan",
+   "post": "Basra",
+   "start": "K04",
+   "end": "K05",
+   "year_from": 14,
+   "year_to": 14,
+   "wide_from": 14,
+   "wide_to": 17
+  },
+  {
+   "id": "B03",
+   "person": "Abu Musa al-Ash'ari",
+   "post": "Basra",
+   "start": "K06",
+   "end": "K37",
+   "year_from": 16,
+   "year_to": 29,
+   "wide_from": 14,
+   "wide_to": 29
+  },
+  {
+   "id": "B04",
+   "person": "Sa'd ibn Abi Waqqas",
+   "post": "Iraq command, then Kufa (first tenure)",
+   "start": "K03",
+   "end": "K20",
+   "year_from": 13,
+   "year_to": 21,
+   "wide_from": 13,
+   "wide_to": 21
+  },
+  {
+   "id": "B05",
+   "person": "Ammar ibn Yasir",
+   "post": "Kufa",
+   "start": "K21",
+   "end": "K23",
+   "year_from": 21,
+   "year_to": 22,
+   "wide_from": 21,
+   "wide_to": 22
+  },
+  {
+   "id": "B06",
+   "person": "Amr ibn al-As",
+   "post": "Egypt",
+   "start": "K15",
+   "end": "K31",
+   "year_from": 18,
+   "year_to": 27,
+   "wide_from": 18,
+   "wide_to": 27
+  },
+  {
+   "id": "B07",
+   "person": "Sa'd ibn Abi Waqqas",
+   "post": "Kufa (second tenure, under Uthman)",
+   "start": "K30",
+   "end": "K33",
+   "year_from": 23,
+   "year_to": 26,
+   "wide_from": 23,
+   "wide_to": 30
+  },
+  {
+   "id": "B08",
+   "person": "al-Walid ibn Uqbah",
+   "post": "Kufa",
+   "start": "K33",
+   "end": "K40",
+   "year_from": 25,
+   "year_to": 30,
+   "wide_from": 25,
+   "wide_to": 30
+  },
+  {
+   "id": "B09",
+   "person": "Sa'id ibn al-As",
+   "post": "Kufa",
+   "start": "K40",
+   "end": "K48",
+   "year_from": 29,
+   "year_to": 35,
+   "wide_from": 26,
+   "wide_to": 35
+  },
+  {
+   "id": "B10",
+   "person": "Abd Allah ibn Amir",
+   "post": "Basra",
+   "start": "K37",
+   "end": "K49",
+   "year_from": 28,
+   "year_to": 35,
+   "wide_from": 28,
+   "wide_to": 35
+  },
+  {
+   "id": "B11",
+   "person": "Abd Allah ibn Sa'd ibn Abi Sarh",
+   "post": "Egypt",
+   "start": "K31",
+   "end": "K49",
+   "year_from": 25,
+   "year_to": 35,
+   "wide_from": 25,
+   "wide_to": 35
+  },
+  {
+   "id": "B12",
+   "person": "Mu'awiyah ibn Abi Sufyan",
+   "post": "Syria under Umar, after the plague of Amwas",
+   "start": "K13",
+   "end": "K26",
+   "year_from": 18,
+   "year_to": 23,
+   "wide_from": 18,
+   "wide_to": 23
+  },
+  {
+   "id": "B13",
+   "person": "al-Mughirah ibn Shu'bah",
+   "post": "Kufa",
+   "start": "K23",
+   "end": "K30",
+   "year_from": 21,
+   "year_to": 24,
+   "wide_from": 21,
+   "wide_to": 24
+  },
+  {
+   "id": "B14",
+   "person": "al-Mughirah ibn Shu'bah",
+   "post": "Basra",
+   "start": "K05",
+   "end": "K06",
+   "year_from": 14,
+   "year_to": 17,
+   "wide_from": 14,
+   "wide_to": 17
+  }
+ ]
+}

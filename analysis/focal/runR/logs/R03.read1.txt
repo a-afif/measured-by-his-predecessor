@@ -1,0 +1,25 @@
+R03 read1 | context 51473 | output 23671 | cache read 83261 | turns 6 | seconds 160 | parts written 2 of 2 | denials 0 | error False
+--- the reader's report:
+Lines written: part 1 has 9 and part 2 has 7.
+
+Encounters: part 1 has 10 and part 2 has 9, so 19 in all.
+
+Cases the sheet did not foresee, or that I could not place with confidence:
+- **R03-02:** Talha's part rests on a passage with gaps, so his own complaint is not fully shown.
+- **R03-03:** The passage is a fragment. It does not name the speaker (I read him as Uthman) or the objectors, so I set their kind as `other`.
+- **R03-05:** Ubada's standing is not stated, so I set him as `other`. R06359 gives only Umar's terms, not Ubada's advice. I listed it in `rows` anyway.
+- **R03-07:** Uthman's reply is a short rebuttal and a question. I coded it `explains or persuades`, but it could be read as `no response reported`.
+- **R03-08:** The request in R01210 is inferred from Umar's letter. R09612 asks leave for Cyprus, while R08850 speaks of sea raiding in general.
+- **R03-09:** R02405 and R02406 may tell one exchange or two. I joined them.
+- **R03-10:** I coded the matter `other` because Abu Dharr's saying does not touch Uthman. The passage does not say who reported it.
+- **R03-11:** I judged the matter and person kind. The man's own act is taken up, and then he objects. I set the matter as `a measure of the caliph` and his kind as `other`.
+- **R03-12:** I added a second encounter, with no response reported, for the delegates' own requests. The delegation's kind is a guess, since some members are called Companions.
+- **R03-13:** The advice comes from the "men of opinion" in one telling and from Abd al-Rahman in the other. I joined them as one group.
+- **R03-14:** I folded Talha, A'isha and Ali into `brought_by`, because the official is the person. The letter found with the slave is not shown reaching Uthman, so I did not log it. R09238 stops before his answer.
+- **R03-16:** R02706 and R01494 may tell one demand for retaliation or two. They name the slain man and the killer differently. I joined them and added a separate encounter for Niyar.
+- **R03-04:** Uthman's other words to the besiegers have no named person or are cut off, so I did not log them.
+- **R03-15:** Uthman's verse to Ali is not logged, because Uthman is the one asking.
+--- the check:
+ ~ R03-11, encounter 1: the summary has 47 words (the sheet allows 45)
+ ~ R03-14, encounter 1: the summary has 49 words (the sheet allows 45)
+R03 read1: OK | events 16 | with an encounter 15 | encounters 19 | quotations exact 18, near 1, not found 0 | warnings 2

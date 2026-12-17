@@ -1,0 +1,18 @@
+{
+ "batch": "O07.txt",
+ "model": "sonnet",
+ "date": "2026-11-29",
+ "seconds": 71,
+ "turns": 5,
+ "is_error": false,
+ "input_tokens": 8,
+ "cache_creation_input_tokens": 53255,
+ "cache_read_input_tokens": 74125,
+ "output_tokens": 10611,
+ "context": 53263,
+ "cost_usd_at_list_price": 0.3267114,
+ "sheet_sha256": "ec850fce35c9089e70275bcfd1186c8a34df2d9e6609fb48fd92dd0d0ee75286",
+ "passages": 58,
+ "written": true,
+ "reply": "I coded 58 passages (O0349–O0406) and wrote them to `out.jsonl`. Eight are `report`.\n\nSeveral of my `quote` fields aren't exact copies of the passage text. I left out the `~~` line-break marks. In some quotes I also joined words across the ⟦ mark, or inserted words from the other side of it. They may not match the batch text character for character."
+}

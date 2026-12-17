@@ -1,0 +1,668 @@
+order,level,printed_page,heading_arabic,heading_english
+1,chapter,3,المقدمة,Introduction
+2,item,5,أسباب جمعي لآثار الخلفاء الراشدين الصحيحة,Reasons for collecting the sound reports
+3,item,6,خطة العمل التي قمت بها ومنهجي في هذا الكتاب,Work plan and method of the book
+4,item,7,أحوال المدلسين,Conditions of the concealers (mudallisin)
+5,item,10,تعريف الصحابي,Definition of a Companion
+6,item,11,أفضل الصحابة,The best of the Companions
+7,item,11,اسم أمير المؤمنين,The name Commander of the Faithful
+8,item,11,أسرة أمير المؤمنين,The family of the Commander of the Faithful
+9,item,,رسم توضيحي,Explanatory diagram
+10,item,12,نموذج (أ),Model (A)
+11,item,13,نموذج (ب),Model (B)
+12,item,14,بعض الإيضاحات عن أسرة عمر,Some clarifications on Umar's family
+13,item,16,بعض صفات عمر,Some of Umar's qualities
+14,item,18,بعض الآيات القرآنية الدالة على مناقب عمر,Qur'anic verses indicating Umar's merits
+15,item,19,بعض الأحاديث الصحيحة في مناقب عمر,Sound hadith on Umar's merits
+16,item,19,أحاديث اختص بها عمر بمفرده,Hadith particular to Umar alone
+17,item,19,أحاديث اختص بها عمر مع غيره من الصحابة,Hadith shared by Umar with other Companions
+18,item,24,حديث الفرقة الناجية من الثلاث وسبعين فرقة,Hadith of the saved sect among seventy-three
+19,item,26,حكم من انتقص أحدا من الصحابة,Ruling on one who disparages a Companion
+20,item,27,مختصر لأهم الأعمال في خلافة عمر,Summary of main acts in Umar's caliphate
+21,part,,الباب الأول: آثار عمر في الجاهلية وعن إسلامه وهجرته إلى المدينة,Part 1: Umar in the pre-Islamic era; his Islam and hijrah
+22,chapter,31,الفصل الأول: آثار عمر في الجاهلية قبل الإسلام,Chapter 1: Umar's reports in pre-Islamic times
+23,chapter,32,الفصل الثاني: عن إسلام عمر بن الخطاب,Chapter 2: On Umar's conversion to Islam
+24,chapter,35,الفصل الثالث: آثار عمر عن هجرته إلى المدينة,Chapter 3: Umar's reports on his migration to Madinah
+25,part,,الباب الثاني: آثار عمر بعد هجرته إلى المدينة في حياة الرسول,Part 2: Umar in Madinah in the Prophet's lifetime
+26,chapter,39,الفصل الأول: وهو ما تكلم به عمر في حضرة الرسول في جميع النواحي ما عدا الغزوات,Chapter 1: What Umar said before the Prophet except on expeditions
+27,item,39,آثاره مع الرسول في العبادات,His reports with the Prophet on worship
+28,item,41,المرأة التي نذرت أن تضرب الدف,The woman who vowed to beat the tambourine
+29,item,41,طاعة ابن عمر لأبيه في تطليق زوجته,Ibn Umar's obedience to his father in divorcing
+30,item,41,سمره مع الرسول في أمور المسلمين,Night talk with the Prophet on Muslims' affairs
+31,item,41,آثاره مع الرسول في جانب العقيدة,His reports with the Prophet on creed
+32,item,44,آثاره مع الرسول في النواحي المالية,His reports with the Prophet on financial matters
+33,item,46,آثاره مع الرسول في الملبس,His reports with the Prophet on clothing
+34,item,46,رسول الله أحق أن يهاب,The Messenger of God is most worthy of awe
+35,item,47,أتصلي عليها يا نبي الله وقد زنت؟!,Will you pray over her though she committed adultery
+36,item,47,الشيخ إذا لم يحصن جلد,The unmarried old man is flogged
+37,item,47,عن المنافق عبد الله بن سلول,On the hypocrite Abdullah ibn Salul
+38,item,48,عن حاطب بن أبي بلتعة,On Hatib ibn Abi Balta'ah
+39,item,48,عن ابن صياد,On Ibn Sayyad
+40,item,49,عن مسكنه في العوالي وتناوبه لأخذ العلم,His home in al-Awali; taking turns to learn
+41,item,49,عن قصة إسلام أحد أحبار اليهود (زيد بن سعنة),Conversion story of a Jewish rabbi (Zayd ibn Sa'nah)
+42,item,50,عن لعب الحبشة في المسجد,On the Abyssinians' play in the mosque
+43,item,50,عن قراءة القرآن,On reciting the Qur'an
+44,item,51,فرحته بذكاء ولده,His joy at his son's intelligence
+45,item,51,وجب الدعاء,Supplication became obligatory
+46,item,51,عن الحجاب,On the veil
+47,item,52,عن ابنته حفصة,On his daughter Hafsah
+48,item,53,عن زواج النبي بأم سلمة,On the Prophet's marriage to Umm Salamah
+49,item,53,عن عائشة بنت الصديق وحفصة,On A'ishah and Hafsah
+50,item,56,عن مرض موت النبي,On the Prophet's final illness
+51,chapter,57,الفصل الثاني: آثاره مع الرسول في الغزوات,Chapter 2: His reports with the Prophet on expeditions
+52,item,57,غزوة بدر,Expedition of Badr
+53,item,58,غزوة أحد,Expedition of Uhud
+54,item,58,غزوة الأحزاب,Expedition of the Confederates
+55,item,59,صلح الحديبية,Treaty of al-Hudaybiyyah
+56,item,60,غزوة خيبر,Expedition of Khaybar
+57,item,61,غزوة فتح مكة,Conquest of Makkah
+58,item,62,غزوة حنين,Expedition of Hunayn
+59,item,63,غزوة تبوك,Expedition of Tabuk
+60,part,,الباب الثالث: آثار عمر حين وفاة الرسول وفي عهد أبي بكر وعند استخلافه بعد وفاة الصديق,Part 3: Umar at the Prophet's death; Abu Bakr's reign; his accession
+61,chapter,67,الفصل الأول: آثاره عند وفاة الرسول وفي عهد الصديق,Chapter 1: At the Prophet's death and Abu Bakr's reign
+62,item,67,عند وفاة الرسول,At the Prophet's death
+63,item,67,عن حديث السقيفة لبيعة الصديق,On the Saqifah account and Abu Bakr's pledge
+64,item,70,حوار عمر مع أبي بكر عن محاربته لمانعي الزكاة,Umar and Abu Bakr on fighting zakat refusers
+65,item,70,عدم تأليف القلوب بعد أن أعز الله الإسلام,No winning of hearts after Islam was strengthened
+66,item,70,حوار عمر مع أبي بكر نحو جمع القرآن,Umar and Abu Bakr on compiling the Qur'an
+67,item,71,لمن تكون الخلافة بعد أبي بكر,To whom the caliphate passes after Abu Bakr
+68,item,71,النهي عن البكاء,Prohibition of weeping
+69,chapter,73,الفصل الثاني: آثار عمر عند استخلافه بعد وفاة الصديق,Chapter 2: Umar on his succession after Abu Bakr
+70,item,74,السبب في تلقيبه أمير المؤمنين,Reason he was titled Commander of the Faithful
+71,part,,الباب الرابع: آثار عمر في العلم والإيمان,Part 4: Umar on knowledge and faith
+72,chapter,79,الفصل الأول: آثاره في العلم,Chapter 1: His reports on knowledge
+73,item,79,تزكية الصحابة والتابعين في علم عمر,Companions and Followers attest Umar's knowledge
+74,item,79,نهي عمر عن الكذب,Umar's prohibition of lying
+75,item,80,يطلب العلم من كبار العلماء,He seeks knowledge from senior scholars
+76,item,80,خوف عمر من الغلو,Umar's fear of excess
+77,item,81,عليكم بأصحاب السنن العارفين بها,Keep to the masters of the sunan who know them
+78,item,82,ما يهدم الإسلام,What destroys Islam
+79,item,82,صلاح الأئمة,The righteousness of leaders
+80,item,82,الحب والبغض,Love and hate
+81,item,82,تعلموا من أنسابكم ما تصلون به أرحامكم,Learn genealogy enough to keep kinship ties
+82,item,83,فضل الصلاة على النبي,Merit of blessing the Prophet
+83,item,83,كراهية عمر للشعر,Umar's dislike of poetry
+84,item,83,النهي عن الغيبة,Prohibition of backbiting
+85,item,83,من أحوال النساء,Some conditions of women
+86,item,84,التوقي في الحديث عن رسول الله,Caution in narrating from the Messenger
+87,item,84,فراسة عمر,Umar's insight
+88,item,85,لا تتعلم العلم لثلاث,Do not learn knowledge for three reasons
+89,item,85,ما معنى يرفع العلم؟,What does the lifting of knowledge mean
+90,item,85,تغيير الاسم القبيح,Changing an ugly name
+91,item,86,أول من دون الدواوين,First to record the registers (diwans)
+92,item,86,إصلاح المنازل,Repairing dwellings
+93,item,86,من لا يرحم لا يرحم,He who shows no mercy receives none
+94,item,87,إطفاء النار قبل المبيت,Putting out the fire before sleeping
+95,item,87,صاحب الحاجة أحق أن يذهب إلى حاجته من الاستغفار,The needy should seek his need before forgiveness
+96,item,87,من قطع فرعا أو غصنا من شجر الحرم,Cutting a branch of Haram trees
+97,item,88,الفتنة التي تموج موج البحر,The trial that surges like the sea
+98,item,88,أخرى في الفتن,Other reports on trials
+99,chapter,89,الفصل الثاني: آثاره في الإيمان,Chapter 2: His reports on faith
+100,item,89,الإيمان بالقضاء والقدر,Belief in divine decree
+101,item,90,نفر من قدر الله إلى قدر الله,We flee from God's decree to God's decree
+102,item,90,من ترك الصلاة فلا حظ له في الإسلام,One who abandons prayer has no share in Islam
+103,item,90,الصلاة إلى القبر,Praying towards a grave
+104,item,90,دمي دون ديني,My blood before my religion
+105,item,90,من ادعي إلى غير أبيه,One who claims another father
+106,item,92,إن صبيغا ابتغى العلم للتعنت,Subaygh sought knowledge to cavil
+107,item,92,لا تنصرون من قبل أنفسكم ولكن النصر من الله,Victory is from God not from yourselves
+108,item,93,قطع شجرة بيعة الرضوان,Cutting down the tree of the pledge of Ridwan
+109,item,93,التحذير من تعظيم الآثار غير المشروعة,Warning against venerating unlawful relics
+110,item,93,التوسل بالأحياء وعدم التوسل بالأموات,Seeking intercession through the living not the dead
+111,item,94,لا يرتد المهاجر عن هجرته,The emigrant must not revert from his hijrah
+112,item,94,تحريم الحلف بغير الله,Prohibition of swearing by other than God
+113,item,94,الدين مقدم على الرأي,Religion takes precedence over opinion
+114,item,95,الخير في عدم مخالطة أهل الشرك,Good in not mixing with polytheists
+115,item,95,قتل الساحر,Killing the sorcerer
+116,item,95,عند حدوث الآيات,At the occurrence of signs
+117,part,,الباب الخامس: آثار عمر في معاملة أهل الذمة والعبيد والإماء,Part 5: Umar on dealing with dhimmis slaves and maids
+118,chapter,99,الفصل الأول: آثاره في معاملة أهل الذمة من النصارى,Chapter 1: His dealings with Christian dhimmis
+119,item,99,عنايته بأهل الذمة ومعرفة حوائجهم,His care for dhimmis and knowing their needs
+120,item,100,دعوة أهل الذمة للإسلام,Inviting dhimmis to Islam
+121,item,100,وصيته لأهل الذمة,His bequest concerning dhimmis
+122,item,100,لا يرفعن بين ظهرانيكم الصليب,No cross raised among you
+123,item,100,النزول على أهل الذمة,Lodging with dhimmis
+124,item,101,إجلاء اليهود والنصارى من أرض الحجاز,Expelling Jews and Christians from the Hijaz
+125,item,101,إعطاء الذمي الكبير الذي عجز عن العمل من بيت المال,Aged incapable dhimmi paid from the treasury
+126,chapter,102,الفصل الثاني: آثاره في معاملة الرقيق,Chapter 2: His treatment of slaves
+127,item,102,دعوة العبيد إلى الإسلام,Inviting slaves to Islam
+128,item,102,عدم الإساءة للعبيد,Not mistreating slaves
+129,item,102,من صلى من سبي العرب,Arab captives who prayed
+130,item,102,لا تجلبوا العبيد البالغين إلى المدينة,Do not bring adult slaves to Madinah
+131,chapter,104,الفصل الثالث: آثاره في معاملة الإماء,Chapter 3: His treatment of maids
+132,item,104,بيع إمهات الأولاد,Selling umm walad women
+133,item,104,عتق أمهات الأولاد بموت سادتهن,Freeing umm walad women at their masters' death
+134,item,104,العتق تناله العفيفة المسلمة فقط ولا تناله الكافرة,Freedom for chaste Muslim not unbelieving women
+135,item,104,الأكل مع الرقيق,Eating with slaves
+136,part,,الباب السادس: آثار عمر في فقه العبادات,Part 6: Umar on the jurisprudence of worship
+137,chapter,109,الفصل الأول: آثاره في الطهارة,Chapter 1: His reports on purification
+138,item,109,ذكر الوضوء من الماء الساخن,Ablution with heated water
+139,item,109,ذكر الوضوء من ماء أهل الكتاب,Ablution with the water of the People of the Book
+140,item,109,ذكر المني يصيب الثوب,Semen on the garment
+141,item,110,ذكر سؤر السباع,Leftover water of predators
+142,item,110,ذكر جلود السباع,Hides of predators
+143,item,110,ذكر التبول قائما,Urinating standing
+144,item,111,ذكر الاستجمار,Cleaning with stones
+145,item,111,ذكر الوضوء من المذي,Ablution after madhy
+146,item,112,ذكر الجرح يثعب دما في الصلاة,Wound bleeding during prayer
+147,item,112,ذكر ما جاء في الجماع,Reports on intercourse
+148,item,112,ذكر التيمم,Dry ablution
+149,item,113,ذكر المسح على الخفين,Wiping over leather socks
+150,item,114,ذكر ابتداء مدة المسح,Start of the wiping period
+151,item,114,ذكر المسح على العمامة,Wiping over the turban
+152,item,114,ذكر إعادة الجنب الصلاة,Repeating prayer after janabah
+153,item,115,ذكر الاغتسال من الجنابة,Washing after janabah
+154,item,115,ذكر القبلة للصائم,Kissing while fasting
+155,item,115,ذكر الجنابة وقراءة القرآن,Janabah and reciting the Qur'an
+156,chapter,116,الفصل الثاني: آثاره في الأذان,Chapter 2: His reports on the call to prayer
+157,chapter,117,الفصل الثالث: آثاره في المساجد,Chapter 3: His reports on mosques
+158,item,117,ذكر بناء المساجد,Building mosques
+159,item,117,ذكر عدم رفع الصوت في المسجد,Not raising the voice in the mosque
+160,item,118,أخرى في المساجد,Other reports on mosques
+161,chapter,119,الفصل الرابع: آثاره في الصلاة,Chapter 4: His reports on prayer
+162,item,119,ذكر أهمية الصلاة,Importance of prayer
+163,item,120,ذكر ما جاء في صفة الصلاة,Description of prayer
+164,item,121,ذكر التعوذ قبل القراءة,Seeking refuge before recitation
+165,item,121,ذكر وجوب قراءة أم الكتاب في الصلاة خلف الإمام,Reciting al-Fatihah behind the imam
+166,item,121,ذكر الجهر بالقراءة,Reciting aloud
+167,item,121,ذكر الإمساك بالركب في الركوع,Gripping the knees in bowing
+168,item,122,ذكر ما جاء في السجود,Reports on prostration
+169,item,122,ذكر تعليم الناس التشهد,Teaching people the tashahhud
+170,item,122,ذكر هذه الصلوات ركعتان بدون قصر,These prayers are two units without shortening
+171,item,122,ذكر تفكر الرجل الشيء في الصلاة,A man's thinking of something in prayer
+172,item,122,ذكر أن إطالة الصلاة فتنة,Prolonging prayer is a trial
+173,item,123,ذكر تسوية الصفوف,Straightening the rows
+174,item,123,ذكر ما يستر به المصلي في الصلاة,What screens the worshipper
+175,item,124,ذكر مواقيت الصلاة,Prayer times
+176,item,124,ذكر ما جاء في صلاة الصبح,Dawn prayer
+177,item,125,ذكر ما فعله عمر إذا كانت السجدة في نهاية السورة,Umar's act when the prostration ends a surah
+178,item,126,ذكر صلاة الصبح جماعة أهم من قيام الليل,Dawn congregation outweighs night prayer
+179,item,126,ذكر قنوت عمر في صلاة الصبح,Umar's qunut in dawn prayer
+180,item,126,ذكر ما جاء في صلاة الظهر,Noon prayer
+181,item,126,ذكر ما جاء في صلاة العصر,Afternoon prayer
+182,item,128,ذكر ما جاء في صلاة المغرب,Sunset prayer
+183,item,128,ذكر ما جاء في صلاة العشاء,Night prayer
+184,item,128,ذكر ما جاء في صلاة الجمعة,Friday prayer
+185,item,130,ذكر ما جاء في صلاة التطوع,Voluntary prayer
+186,item,131,ذكر متى يقضي من نام عن حزبه من الليل,Making up a missed night portion
+187,item,131,ذكر القائلة,The midday rest
+188,item,131,ذكر النهي عن الصلاة بعد الصبح وبعد العصر,Prohibition of prayer after dawn and afternoon
+189,item,132,ذكر الصلاة بعد العصر وصلاة المرأة جماعة,Prayer after afternoon; women's congregation
+190,item,132,ذكر صلاة المسافر,Traveller's prayer
+191,item,133,ذكر البكاء في الصلاة,Weeping in prayer
+192,item,133,ذكر صلاة التراويح,Tarawih prayer
+193,item,134,ذكر صلاة الاستسقاء,Prayer for rain
+194,item,134,ذكر الصلاة على الجنائز,Funeral prayer
+195,item,135,ذكر صلاته في بيت المقدس,His prayer in Jerusalem
+196,chapter,136,الفصل الخامس: آثاره في الزكاة والصدقات,Chapter 5: His reports on zakat and charity
+197,item,136,ذكر إعطاء العامل على الصدقة منها رزقه,Zakat collector paid from it
+198,item,136,ذكر نصاب المال الذي يؤدي عنه الزكاة,Threshold of wealth liable to zakat
+199,item,136,ذكر ما تسقي السماء,What rain waters
+200,item,136,ذكر ما للعامل على الصدقة من الأجر,Reward of the charity collector
+201,item,137,ذكر ما جاء فيما يعتد من السخل في الصدقة,Counting lambs in charity
+202,item,137,ذكر زكاة الغنم والإبل,Zakat on sheep and camels
+203,item,138,ذكر زكاة الإبل ما فيها,Zakat on camels what it comprises
+204,item,138,ذكر ليس فيما دون خمس من الإبل زكاة,No zakat below five camels
+205,item,138,ذكر النهي عن التضييق على الناس في الصدقة,Not burdening people in charity
+206,item,139,ذكر صدقة الخيل والرقيق غير واجبة يجوز للإمام أخذها إذا طابت نفس المعطي,Zakat on horses and slaves not obligatory
+207,item,139,ذكر الإمام يعطي الصدقة لمن أراد ليقسمها على المساكين,Imam gives charity to one who will distribute it
+208,item,140,ذكر خرص النخل,Estimating date palm yield
+209,item,140,ذكر صدقة مال اليتيم,Zakat on orphan's wealth
+210,item,141,ذكر العطاء إذا أخذ لا يزكى,Stipend taken is not zakatable
+211,item,141,ذكر المال الذي تؤدي زكاته ليس بكنز,Wealth whose zakat is paid is not hoarded
+212,item,141,ذكر الركوب على إبل الصدقة,Riding charity camels
+213,item,142,ذكر حمى الكلأ,Protected pasture
+214,item,142,ذكر العشور,Tithes
+215,item,142,الصدقات والمحابس,Charities and endowments
+216,item,142,أ. اشتراء الصدقة والعود فيها,A. Buying back a charity
+217,item,142,ب. أول صدقة محبسة تصدق بها في الإسلام,B. First endowment given in Islam
+218,item,143,ج. ما أعطى الرجل امرأته فهو صدقة,C. What a man gives his wife is charity
+219,chapter,144,الفصل السادس: آثاره في الصوم والاعتكاف,Chapter 6: His reports on fasting and retreat
+220,item,144,ذكر استقبال شهر رمضان بالموعظة,Welcoming Ramadan with exhortation
+221,item,144,ذكر تعجيل الفطر,Hastening the breaking of the fast
+222,item,145,ذكر فيمن أكل قبل الغروب,One who ate before sunset
+223,item,145,ذكر السواك للصائم,Toothstick for the fasting
+224,item,145,ذكر القبلة للصائم,Kissing for the fasting
+225,item,146,ذكر هلال العيد يرى نهارا,Eid crescent seen by day
+226,item,146,ذكر مسافة السفر التي يقصر الصلاة فيها ويفطر,Distance allowing shortening and breaking fast
+227,item,146,ذكر صيام النوافل ومنها,Voluntary fasts
+228,item,146,أ. صيام يوم عرفة,A. Fasting the day of Arafah
+229,item,146,ب. من يصوم الدهر,B. Perpetual fasting
+230,item,147,ج. الصوم في شهر رجب,C. Fasting in Rajab
+231,item,147,د. صيام أيام البيض,D. Fasting the white days
+232,item,147,هـ. أخرى في سرد الصوم,E. Other on continuous fasting
+233,item,147,ذكر الاعتكاف,Retreat in the mosque
+234,chapter,149,الفصل السابع: آثاره في الحج والعمرة,Chapter 7: His reports on hajj and umrah
+235,item,149,ذكر الحث على الحج والعمرة وفضلهما,Urging hajj and umrah and their merit
+236,item,150,ذكر ميقات أهل العراق,Miqat of the people of Iraq
+237,item,150,ذكر كراهية الإحرام قبل الميقات,Dislike of entering ihram before the miqat
+238,item,151,ذكر ما يباح للمحرم وما لا يباح هل يقرد بعيره؟,What is permitted to the pilgrim; removing ticks
+239,item,151,ذكر الاغتسال للمحرم,Washing for the pilgrim
+240,item,151,ذكر ما جاء في الطيب,Perfume
+241,item,152,ذكر لباس الثياب المصبغة للمحرم,Dyed garments for the pilgrim
+242,item,152,ذكر لم يقرن الطواف حول الكعبة,Not joining circuits
+243,item,152,ذكر الحج على الإبل الجلالة,Hajj on filth-eating camels
+244,item,152,ذكر نكاح المحرم,Marriage of the pilgrim
+245,item,153,ذكر قتل الحية وغيرها,Killing snakes and others
+246,item,153,ذكر قضائه في صيد المحرم,His judgments on the pilgrim's hunting
+247,item,155,ذكر آثار عمر في الإفراد,Umar on ifrad
+248,item,156,ذكر آثار عمر في التمتع,Umar on tamattu
+249,item,157,ذكر التلبية,The talbiyah
+250,item,157,ذكر تقبيل الحجر,Kissing the Black Stone
+251,item,157,ذكر الرملان وكشف المناكب,Brisk walking and uncovering shoulders
+252,item,158,ذكر دعائه في الطواف,His supplication in tawaf
+253,item,158,ذكر ما يستلم من الأركان,Which corners are touched
+254,item,158,ذكر ركعتي الطواف,Two units after tawaf
+255,item,159,ذكر الصفا والمروة,Safa and Marwah
+256,item,159,ذكر صلاته في مكة ومنى,His prayer in Makkah and Mina
+257,item,159,ذكر صلاته في عرفة,His prayer at Arafah
+258,item,159,ذكر صلاته في المزدلفة,His prayer at Muzdalifah
+259,item,160,ذكر ما يحل به التحلل الأول,What ends the first release
+260,item,160,ذكر تلبيد أو تضفير الشعر,Matting or braiding hair
+261,item,160,ذكر طواف الإفاضة,Tawaf al-ifadah
+262,item,160,ذكر المبيت أيام منى,Spending nights in Mina
+263,item,161,ذكر الاستحباب بالنزول بالأبطح يوم النفر,Halting at al-Abtah on departure day
+264,item,161,ذكر طواف الوداع,Farewell tawaf
+265,item,161,ذكر حجة أزواج النبي في آخر خلافة عمر,Prophet's wives' hajj in Umar's last years
+266,item,161,ذكر كسوة الكعبة,Covering of the Ka'bah
+267,item,162,ذكر فيما جدده عمر عند الكعبة,What Umar renewed at the Ka'bah
+268,item,162,ذكر بناء الكعبة,Building the Ka'bah
+269,item,162,ذكر احتكار الطعام بمكة,Hoarding food in Makkah
+270,item,163,ذكر مكة خير من المدينة,Makkah is better than Madinah
+271,part,,الباب السابع: آثار عمر في البيوع,Part 7: Umar on sales
+272,item,167,التفقه في البيع,Understanding the law of sale
+273,item,167,بيع الخمر,Selling wine
+274,item,167,البيوع الربوية,Usurious sales
+275,item,169,بيع الصك,Selling the cheque (sakk)
+276,item,169,بيع السيف المحلى بالفضة بالدراهم,Selling a silver-trimmed sword for dirhams
+277,item,169,الترغيب في التجارة,Encouraging trade
+278,item,169,الإفلاس والدين,Bankruptcy and debt
+279,item,170,إحياء الأرض,Reviving land
+280,item,170,القراض,Partnership financing (qirad)
+281,item,171,الشفعة,Pre-emption
+282,item,171,الهبة,Gift
+283,item,172,الضالة واللقطة,Stray animals and found items
+284,item,173,بيع أمهات الأولاد,Selling umm walad women
+285,item,173,مال المملوك,A slave's property
+286,item,173,إعادة تقويم بيوع الجاهلية,Re-evaluating pre-Islamic sales
+287,part,,الباب الثامن: آثاره في الأشربة والأطعمة واللباس,Part 8: His reports on drinks food and clothing
+288,chapter,177,الفصل الأول: آثاره في الأشربة,Chapter 1: His reports on drinks
+289,item,177,الخمر ما خامر العقل,Wine is what clouds the mind
+290,item,177,ما يجوز شربه من الطلاء وما لا يجوز,Permitted and forbidden boiled grape juice
+291,item,178,الأخبار التي اعتل بها من أباح شرب المسكر,Reports used by those permitting intoxicants
+292,chapter,179,الفصل الثاني: آثاره في الأطعمة,Chapter 2: His reports on foods
+293,item,179,ذبيحة أهل الكتاب,Slaughter by the People of the Book
+294,item,179,توجيه عمر في الذبيحة,Umar's guidance on slaughter
+295,item,179,الخوف من المشابهة,Fear of resemblance
+296,item,179,الأطعمة المشبوهة,Doubtful foods
+297,item,180,ما جاء في الجبن,Cheese
+298,item,180,ما جاء في الضب,The lizard (dabb)
+299,item,180,ما جاء في الجراد,Locusts
+300,item,181,ما جاء في الأرنب,The hare
+301,item,181,ما جاء في الخل,Vinegar
+302,item,181,الدقيق مع نخالته,Flour with its bran
+303,chapter,182,الفصل الثالث: آثاره في اللباس,Chapter 3: His reports on clothing
+304,item,182,لبس الحرير,Wearing silk
+305,item,183,الثوب أسفل الكعبين,Garment below the ankles
+306,item,183,الثوب طويل الكم,Long-sleeved garment
+307,item,184,النهي عن لبس النساء ما يصف بشرتهن,Women's clothing that shows the skin
+308,item,184,حكم لباس الإماء,Ruling on maids' clothing
+309,part,,الباب التاسع: آثاره في النكاح والطلاق,Part 9: His reports on marriage and divorce
+310,chapter,187,الفصل الأول: آثاره في النكاح,Chapter 1: His reports on marriage
+311,item,187,نكاح عمر من أم كلثوم ابنة علي,Umar's marriage to Umm Kulthum bint Ali
+312,item,187,إعلان النكاح,Announcing the marriage
+313,item,187,ما جاء في الصداق,Dowry
+314,item,187,إذا أغلق الباب وأرخى الستر,When he closes the door and draws the curtain
+315,item,188,حثه على نكاح الودود الولود,Urging marriage to loving fertile women
+316,item,188,الرغبة في ذات الدين والورع,Preferring the pious
+317,item,189,عرض الرجل ابنته على أهل الخير والصلاح,Offering one's daughter to the righteous
+318,item,190,لا نكاح إلا بولي أو سلطان,No marriage without a guardian or ruler
+319,item,190,الشروط في النكاح,Conditions in marriage
+320,item,190,الرضاع غير المحرم للنكاح,Non-prohibiting suckling
+321,item,191,النكاح من أهل الكتاب,Marriage with People of the Book
+322,item,191,نكاح التائبة,Marrying a repentant woman
+323,item,191,العزل,Coitus interruptus
+324,item,191,كم يؤجل العنين,Delay granted to the impotent
+325,item,192,الحقوق والعشرة بين الزوجين,Spouses' rights and companionship
+326,item,193,تحديد مدة غيبة المجاهد عن زوجته,Limit on a fighter's absence from his wife
+327,item,193,امرأة المفقود,The missing man's wife
+328,item,194,نفقة الزوجة في ذمة الزوج إذا تغيب عنها,Wife's maintenance when husband is absent
+329,item,194,المرأة تزوج في عدتها,Woman married in her waiting period
+330,item,195,نكاح المتعة وحرمتها,Temporary marriage and its prohibition
+331,item,196,الرجل يطلق امرأته فيتزوجها رجل ليحلها له,Marrying a divorcee to make her lawful
+332,item,196,المرأة أحلت جاريتها لزوجها,Wife made her maid lawful to husband
+333,item,196,النهي عن الجمع بين المرأة وابنتها بملك اليمين,Not combining woman and daughter by ownership
+334,item,196,تحريم نكاح المحرم,Prohibition of the pilgrim's marriage
+335,chapter,197,الفصل الثاني: آثاره في الطلاق,Chapter 2: His reports on divorce
+336,item,197,إذا طلقت الحائض وقع الطلاق ويؤمر برجعتها,Divorce in menses takes effect; take her back
+337,item,197,الطلاق ثلاثا,Triple divorce
+338,item,198,طلق امرأته فتزوجت بآخر ثم رجعت إلى الأول كم بقي لها من عدد الطلقات؟,Remaining divorces after remarriage to first husband
+339,item,198,من طلق امرأته فهو أحق برجعتها ما لم تغتسل من حيضتها الثالثة,Right of return until the third menses ends
+340,item,199,الرجل يسأل ابنه أن يطلق امرأته,Man asks his son to divorce his wife
+341,item,199,من ألفاظ الطلاق البتة,Divorce wording al-battah
+342,item,199,الرجل يجعل أمر امرأته بيدها فتطلق نفسها,Wife given the choice divorces herself
+343,item,200,الخلع,Khul (divorce by redemption)
+344,item,200,عمر جعل للمطلقة ثلاثا السكنى والنفقة,Umar gave the thrice-divorced housing and maintenance
+345,item,200,عدة المتوفى عنها زوجها إذا كانت حاملا,Waiting period of a pregnant widow
+346,item,200,الظهار من جميع النساء,Zihar from all wives
+347,item,201,الغلام بين الأبوين أيهما أحق بحضانته,Boy's custody between parents
+348,item,201,دخول الرجل على امرأة رجل غائب,Man entering an absent man's wife's quarters
+349,item,201,الرجل يطأ أمته وينتفي من حملها,Man denies the pregnancy of his maid
+350,item,202,نكاح العبد وطلاقه وعدة الأمة,Slave's marriage and divorce; maid's waiting period
+351,item,202,بيع أمهات الأولاد,Selling umm walad women
+352,part,,الباب العاشر: آثاره في الفرائض والوصايا,Part 10: His reports on inheritance and bequests
+353,item,205,تعليم الفرائض,Teaching the inheritance shares
+354,item,205,في امرأة وأبوين من كم هي,Case of a wife and two parents
+355,item,206,المشركة (وسميت الحمارية أو الحجرية),The shared case (al-Mushtarakah)
+356,item,206,ميراث ذوي الأرحام,Inheritance of distant kin
+357,item,206,ميراث الجد,Grandfather's inheritance
+358,item,207,ميراث أهل الملل (لا يرث المسلم الكافر),Inheritance across religions
+359,item,208,الكلالة من هم؟,Who are the kalalah
+360,item,208,أول من أعال الفرائض عمر,Umar first applied awl to shares
+361,item,208,ميراث المرأة من دية زوجها,Wife's inheritance from husband's blood money
+362,item,209,فيمن طلق نساءه خشية الميراث,One who divorced wives fearing inheritance
+363,item,209,ميراث السائبة,Inheritance of the freed slave sa'ibah
+364,item,209,الميراث بالولاء,Inheritance by clientage
+365,item,210,العصبة,Agnatic heirs
+366,item,210,العصبة أقرب للأم,Agnates nearer on the mother's side
+367,item,210,جواز وصيته الصغير,Validity of a minor's bequest
+368,part,,الباب الحادي عشر: آثاره في القضاء والحدود والديات,Part 11: His reports on judiciary penalties and blood money
+369,chapter,213,الفصل الأول: آثاره في القضاء,Chapter 1: His reports on the judiciary
+370,item,213,من توجيهات عمر في القضاء,Umar's directions on judging
+371,item,214,تعيين شريح قاضيا,Appointing Shurayh as judge
+372,item,215,دعوة عمر لشرحبيل إلى سماحة الإسلام,Umar calls Shurahbil to Islam's tolerance
+373,item,215,قضاء عمر في اللقيط,His ruling on the foundling
+374,item,215,قضاء عمر فيما سبت العرب بعضها من بعض في الجاهلية,Ruling on Arabs' pre-Islamic captives of each other
+375,item,215,من قضايا عمر في المساقاة,His rulings on sharecropping orchards
+376,item,216,من قضايا عمر إلحاق الولد بأبيه,His rulings on affiliating a child to the father
+377,item,216,قضاء عمر فيمن أنكر ثم اعترف,Ruling on one who denied then confessed
+378,item,217,قضاؤه في عمارة الموات,Ruling on cultivating barren land
+379,item,217,قضاؤه في تجويع الرقيق (تضعيف الغرامة),Ruling on starving slaves (doubled fine)
+380,item,217,قضاؤه في ما لا يجوز من النحل,Ruling on invalid gifts
+381,item,217,قضاؤه في الضوال,Ruling on strays
+382,item,218,قضاؤه في المكاتب,Ruling on the contracted slave
+383,item,218,قضاؤه في المرأة التي تضع لستة أشهر,Ruling on the woman who delivers at six months
+384,chapter,219,الفصل الثاني: آثاره في الحدود,Chapter 2: His reports on fixed penalties
+385,item,219,درء الحدود بالشبهات,Averting penalties through doubts
+386,item,219,المرأة المعتوهة هل عليها حد,Does a mentally impaired woman incur a penalty
+387,item,220,لا حد إلا على من علمه,No penalty except on one who knew
+388,item,220,إذا استكرهت المرأة فلا حد عليها,Coerced woman bears no penalty
+389,item,221,المرأة المضطرة هل عليها حد؟,Does a woman under necessity incur a penalty
+390,item,221,ما جاء في الرجم,Stoning
+391,item,221,الرجم والإحصان,Stoning and chastity status
+392,item,222,من أتى على جارية امرأته,One who approached his wife's maid
+393,item,222,المرأة تقذف زوجها بأمتها,Wife accuses husband over her maid
+394,item,223,حد زنى الأمة,Penalty for a maid's adultery
+395,item,113,تربص الحد بالحبلى حتى تضع,Delaying penalty for the pregnant until delivery
+396,item,223,جلد البكر ونفيه,Flogging and exile of the unmarried
+397,item,224,في الشهادة على الزنى كيف هي؟,How testimony on adultery is given
+398,item,224,الحد خارج المسجد,Penalty outside the mosque
+399,item,224,صفة السوط,Description of the whip
+400,item,224,القذف والتعريض,Slander and insinuation
+401,item,225,قتل الساحر,Killing the sorcerer
+402,item,225,الرجل يقتله النفر هل يقتص منهم كلهم؟,Retaliation against a group that killed one man
+403,item,225,العفو,Pardon
+404,item,226,ما لا يقطع فيه من جهة الخيانة,Breach of trust not punished by amputation
+405,item,226,قطع السارق,Amputation for theft
+406,item,226,حكم من ارتد عن الإسلام,Ruling on the apostate
+407,item,228,جامع أبواب ما جاء في شرب الخمر,Collected chapters on drinking wine
+408,item,228,الضرب بالجريد والنعال,Beating with palm fronds and sandals
+409,item,228,زيادة عمر في حد الخمر,Umar's increase in the wine penalty
+410,item,229,الرجل يوجد منه ريح الخمر,Man found smelling of wine
+411,item,229,الرجل يوجد شاربا في رمضان,Man found drinking in Ramadan
+412,item,229,الحد على من أخطأ التأويل وشرب الخمر,Penalty for one who misinterpreted and drank wine
+413,item,230,المبالغة في إقامة الحد على ولده,Excess in applying the penalty on his son
+414,item,230,إحراق حانوت الشراب,Burning the wine shop
+415,item,231,الغضب على الزيادة في الحد التي أقرها عمر,Anger over the added penalty Umar approved
+416,item,232,التجسس على شارب الخمر؟!,Spying on the wine drinker
+417,chapter,233,الفصل الثالث: الديات,Chapter 3: Blood money
+418,item,233,الرجل يريد أن يستكره المرأة فتقتله,Woman kills the man who tries to force her
+419,item,233,شروط استيفاء القصاص,Conditions for exacting retaliation
+420,item,234,الموضحة في الوجه,Bone-exposing wound in the face
+421,item,234,موضع عقل الموضحة,Place of the blood price for that wound
+422,item,234,الترقوة ما فيها,Collarbone compensation
+423,item,234,الضلع إذا كسر,Broken rib
+424,item,234,ما جاء في الضرس,The molar
+425,item,235,الأعور تفقأ عينه,One-eyed man whose eye is gouged
+426,item,235,عين الدابة,Animal's eye
+427,item,235,في جراحات الرجال والنساء,Wounds of men and women
+428,item,236,كسر اليد والرجل,Broken hand or foot
+429,item,236,جنين المرأة,A woman's fetus
+430,item,236,الدية كم هي؟,How much is the blood money
+431,item,236,القود من السلطان,Retaliation against the ruler
+432,item,236,من له أكثر من دية,One owed more than one blood price
+433,part,,الباب الثاني عشر: آثاره في الجهاد والسير,Part 12: His reports on jihad and campaigns
+434,item,241,تعلم الرمي,Learning archery
+435,item,241,من الشهيد,Who is the martyr
+436,item,241,تعقيب الجيوش,Following up armies
+437,item,241,الغازي لا يطيل الغيبة,The fighter should not stay away long
+438,item,242,المال لمن يجاهد,Wealth for those who fight
+439,item,242,يا عمراه!,O Umar's people (cry)
+440,item,243,الذي يعطي ويحمل في سبيل الله,One who gives and equips in God's cause
+441,item,243,إذا أسلم قوم في دار الحرب ولهم مال وأرضون فهي لهم,Converts in enemy land keep property and land
+442,item,243,تشييع الغزاة,Seeing off fighters
+443,item,243,الدعوة للإسلام قبل القتال,Inviting to Islam before fighting
+444,item,244,أمان العبد المملوك,A slave's grant of safe-conduct
+445,item,244,إذا قال مترس فقد آمنه,If he says 'matrus' he has granted safety
+446,item,245,الغنيمة لمن شهد الواقعة,Spoils for those present at the battle
+447,item,245,الغلول,Misappropriation of spoils
+448,item,245,ما يكره في تفريق السبي,Disliked separation of captives
+449,item,245,فيمن يؤيد بهم الإسلام من الأشرار,Evil men by whom Islam is supported
+450,item,246,الإمام فئة لجنوده,The imam is a refuge for his troops
+451,item,246,إخراج اليهود والنصارى من جزيرة العرب,Expelling Jews and Christians from Arabia
+452,item,247,يقاتل عن أهل الذمة ولا يسترقون,Fighting for dhimmis; no enslaving them
+453,item,247,الجهاد وخوارق العادات,Jihad and extraordinary events
+454,item,248,جامع الشهادات,Collected testimonies
+455,item,248,يعطي سلبه ويؤخذ منه الخمس,Killer given the plunder; fifth taken
+456,item,249,ذكر بعض المدن في فتوحات عمر ابن الخطاب,Some cities in Umar's conquests
+457,chapter,249,أولا: بلاد الشام,First: the Levant
+458,item,249,اليرموك,Yarmuk
+459,item,249,ذكر ما جاء عن الشام,Reports on al-Sham
+460,item,251,إيلياء (اسم مدينة القدس),Ilya (name of Jerusalem)
+461,item,251,الجابية,Al-Jabiyah
+462,item,251,سرغ,Sargh
+463,chapter,252,ثانيا: بلاد العراق وفارس,Second: Iraq and Persia
+464,item,252,البصرة,Basrah
+465,item,252,الكوفة,Kufah
+466,item,253,أمر القادسية وجلولاء,Al-Qadisiyyah and Jalula
+467,item,257,السواد ودجلة والفرات,The Sawad Tigris and Euphrates
+468,item,257,المدائن,Al-Mada'in
+469,item,258,تستر,Tustar
+470,item,259,مناذر,Manadhir
+471,item,259,فتح نهاوند,Conquest of Nahawand
+472,item,261,تابع لفتح نهاوند,Continuation on Nahawand
+473,item,262,أصبهان,Isfahan
+474,item,263,أذربيجان,Azerbaijan
+475,item,264,خانقين,Khaniqin
+476,chapter,264,ثالثا: بلاد مصر,Third: Egypt
+477,item,264,فتح الإسكندرية,Conquest of Alexandria
+478,item,267,مصر,Egypt
+479,part,,الباب الثالث عشر: آثاره في الإمارة,Part 13: His reports on governance
+480,item,271,بيعة الإمام,The pledge to the imam
+481,item,271,الإمارة شورى,Rule is by consultation
+482,item,271,ذاك أمير,That is an amir
+483,item,271,الأمير لا يخاف في الله لومة لائم,The amir fears no blame in God's cause
+484,item,271,لا أرضى له عملا,I am not satisfied with his work
+485,item,272,عزل الوالي إذا اعتذر للخليفة بعذر شرعي,Removing a governor who gives a lawful excuse
+486,item,272,الخليفة يعزل الوالي لمسببات يراها,Caliph removes a governor for causes he sees
+487,item,273,إلزام عمر عماله بأخذ الأجر على عملهم,Umar required officials to take pay for work
+488,item,273,استخلاف الوالي من ينوب عنه في غيابه,Governor appoints a deputy in his absence
+489,item,273,مراقبة عمر على الولاة ومحاسبتهم,Umar's oversight and reckoning of governors
+490,part,,الباب الرابع عشر: آثاره في الخراج والجزية,Part 14: His reports on land tax and poll tax
+491,item,277,تعريف,Definition
+492,item,277,الفيء,Fay (booty without battle)
+493,item,277,حكم الفيء في صفايا رسول الله من الأموال,Ruling on the Prophet's chosen portions of fay
+494,item,279,أرض الخراج,Kharaj land
+495,item,280,أرض الخراج من العنوة يسلم صاحبها,Kharaj land taken by force; owner converts
+496,item,281,الجزية: جزية أهل الكتاب والمجوس ومبلغها,Jizyah on People of the Book and Magians; amount
+497,item,281,الجزية لا تؤخذ من النساء والصبيان,Jizyah not taken from women and boys
+498,item,282,الجزية لا تؤخذ من الذمي الهرم الضرير,Jizyah not taken from the aged blind dhimmi
+499,item,282,الجزية لا تؤخذ من الذمي إذا أسلم,Jizyah not taken from a dhimmi who converts
+500,item,282,ختم رقاب أهل الذمة,Sealing the necks of dhimmis
+501,item,283,أخذ الجزية من ثمن الخمر والخنازير,Taking jizyah from the price of wine and pigs
+502,item,283,تدوين العطاء,Recording the stipends
+503,item,284,تفضيل عمر أهل الفضل على غيرهم,Umar favoured people of merit over others
+504,item,285,فيما يلزم الإمام من أمر الرعية,What the imam owes the flock
+505,item,286,معاقبة عمر بتأخير العطاء لمن دعا إلى عصبية,Punishing by delaying stipend for tribal appeals
+506,item,287,إجراء الطعام على الناس,Providing food to the people
+507,item,287,عطاؤه للعمران,His grants for building
+508,item,288,عطاؤه لإحياء الأرض,His grants for reviving land
+509,item,288,ما يتمناه عمر آخر حياته في العطاء,What Umar wished late in life regarding stipends
+510,item,289,عشور التجارة لأهل الذمة,Trade tithes on dhimmis
+511,part,,الباب الخامس عشر: آثاره في معرفة الصحابة والتابعين,Part 15: His reports on knowing Companions and Followers
+512,chapter,291,الفصل الأول: في معرفة الصحابة,Chapter 1: On knowing the Companions
+513,item,293,1. أبو بكر الصديق,Abu Bakr al-Siddiq
+514,item,294,2. عمر بن الخطاب,Umar ibn al-Khattab
+515,item,295,3. عثمان بن عفان,Uthman ibn Affan
+516,item,296,4. علي بن أبي طالب,Ali ibn Abi Talib
+517,item,297,5. أبو عبيدة عامر بن الجراح,Abu Ubaydah ibn al-Jarrah
+518,item,297,6. الزبير بن العوام,Al-Zubayr ibn al-Awwam
+519,item,298,7. سعد بن أبي وقاص,Sa'd ibn Abi Waqqas
+520,item,298,8. عبد الرحمن بن عوف,Abd al-Rahman ibn Awf
+521,item,298,9. طلحة بن عبيد الله,Talhah ibn Ubaydullah
+522,item,299,10. سعيد بن زيد,Sa'id ibn Zayd
+523,item,299,11. عبد الله بن عمر,Abdullah ibn Umar
+524,item,300,12. عبد الله بن مسعود,Abdullah ibn Mas'ud
+525,item,300,13. أبو الدرداء,Abu al-Darda
+526,item,301,14. أبو ذر الغفاري,Abu Dharr al-Ghifari
+527,item,301,15. العباس بن عبد المطلب,Al-Abbas ibn Abd al-Muttalib
+528,item,301,16. أبو سفيان بن حرب,Abu Sufyan ibn Harb
+529,item,301,17. حكيم بن حزام,Hakim ibn Hizam
+530,item,301,18. بديل بن ورقاء,Budayl ibn Warqa
+531,item,303,19. عبد الله بن عباس,Abdullah ibn Abbas
+532,item,303,20. خالد بن الوليد,Khalid ibn al-Walid
+533,item,304,21. معاذ بن جبل,Mu'adh ibn Jabal
+534,item,305,22. أبو هريرة,Abu Hurayrah
+535,item,305,23. معاوية بن أبي سفيان,Mu'awiyah ibn Abi Sufyan
+536,item,306,24. عبادة بن الصامت,Ubadah ibn al-Samit
+537,item,307,25. صهيب بن سنان,Suhayb ibn Sinan
+538,item,307,26. محمد بن مسلمة,Muhammad ibn Maslamah
+539,item,308,27. عمار بن ياسر,Ammar ibn Yasir
+540,item,308,28. المغيرة بن شعبة,Al-Mughirah ibn Shu'bah
+541,item,308,29. جرير بن عبد الله البجلي,Jarir ibn Abdullah al-Bajali
+542,item,308,30. حاطب بن أبي بلتعة,Hatib ibn Abi Balta'ah
+543,item,309,31. شرحبيل ابن حسنة,Shurahbil ibn Hasanah
+544,item,309,32. زيد بن حارثة,Zayd ibn Harithah
+545,item,309,33. أسامة بن زيد,Usamah ibn Zayd
+546,item,310,34. أنس بن مالك,Anas ibn Malik
+547,item,310,35. عدي بن حاتم,Adi ibn Hatim
+548,item,311,36. عتبة بن فرقد,Utbah ibn Farqad
+549,item,311,36. عمران بن الحصين,Imran ibn Husayn (numbered 36 again as printed)
+550,item,312,37. أبو موسى الأشعري,Abu Musa al-Ash'ari
+551,item,313,38. أبي بن كعب,Ubayy ibn Ka'b
+552,item,313,39. حذيفة بن اليمان,Hudhayfah ibn al-Yaman
+553,item,314,40. النعمان بن مقرن,Al-Nu'man ibn Muqarrin
+554,item,314,41. المسور بن مخرمة,Al-Miswar ibn Makhramah
+555,item,315,42. بلال بن رباح,Bilal ibn Rabah
+556,item,315,43. تميم الداري,Tamim al-Dari
+557,item,315,44. الحسين بن علي,Al-Husayn ibn Ali
+558,item,316,45. عثمان بن حنيف,Uthman ibn Hunayf
+559,item,316,46. البراء بن عازب,Al-Bara ibn Azib
+560,item,316,47. عائشة بنت أبي بكر الصديق,A'ishah bint Abi Bakr
+561,item,317,48. فاطمة الزهراء بنت رسول الله,Fatimah al-Zahra
+562,item,317,49. حفصة بنت عمر بن الخطاب,Hafsah bint Umar
+563,item,317,50. سودة بنت زمعة,Sawdah bint Zam'ah
+564,item,318,51. زينب بنت جحش,Zaynab bint Jahsh
+565,item,318,52. جويرية بنت الحارث,Juwayriyah bint al-Harith
+566,item,318,53. صفية بنت حيي بن أخطب,Safiyyah bint Huyayy
+567,item,319,54. ميمونة بنت الحارث,Maymunah bint al-Harith
+568,item,319,55. أم سلمة,Umm Salamah
+569,item,320,56. أسماء بنت عميس,Asma bint Umays
+570,item,321,57. أم كلثوم بنت علي بن أبي طالب,Umm Kulthum bint Ali
+571,chapter,322,الفصل الثاني: في معرفة التابعين,Chapter 2: On knowing the Followers
+572,item,322,1. أويس القرني,Uways al-Qarani
+573,item,322,2. أبو مسلم الخولاني,Abu Muslim al-Khawlani
+574,item,323,3. أبو عثمان النهدي,Abu Uthman al-Nahdi
+575,item,323,4. سويد بن غفلة,Suwayd ibn Ghaflah
+576,item,323,5. كعب الأحبار,Ka'b al-Ahbar
+577,item,324,6. شقيق بن سلمة,Shaqiq ibn Salamah
+578,item,324,7. طارق بن شهاب,Tariq ibn Shihab
+579,item,325,8. شريح القاضي,Shurayh the judge
+580,item,325,9. عمرو بن ميمون,Amr ibn Maymun
+581,item,325,11. مسروق بن الأجدع,Masruq ibn al-Ajda (numbering skips 10)
+582,item,326,12. علقمة بن قيس,Alqamah ibn Qays
+583,item,326,13. الأسود بن يزيد,Al-Aswad ibn Yazid
+584,item,327,14. الهرمزان,Al-Hurmuzan
+585,item,327,15. أسلم مولى عمر,Aslam the freedman of Umar
+586,item,328,16. زياد بن أبيه,Ziyad ibn Abihi
+587,part,,الباب السادس عشر: آثاره في علوم القرآن وتفسيره,Part 16: His reports on Qur'anic sciences and exegesis
+588,chapter,331,الفصل الأول: علوم القرآن,Chapter 1: Qur'anic sciences
+589,item,331,إعراب القرآن,Grammatical analysis of the Qur'an
+590,item,331,أي العرب نزل القرآن بلغته,Whose Arabic dialect the Qur'an came in
+591,item,332,اقرؤوا القرآن ما ائتلفت عليه قلوبكم,Recite the Qur'an while hearts agree
+592,item,332,أنزل القرآن على سبعة أحرف,Qur'an revealed in seven modes
+593,item,332,القارئ يستأكل بالقرآن ويرزأ عليه الأموال وما في ذلك من الكراهة,Reciter who earns by the Qur'an; disliked
+594,item,333,القارئ يحافظ على ورده من القرآن بالليل والنهار في الصلاة وغيرها,Reciter keeping his daily portion
+595,item,333,الجهر بالقراءة,Reciting aloud
+596,item,333,قراءة القرآن غيبا على غير وضوء,Reciting from memory without ablution
+597,item,334,كره للجنب أن يقرأ القرآن,Disliked for the janib to recite
+598,item,334,فضل بعض السور,Merit of certain surahs
+599,item,334,تأليف القرآن وجمعه ومواضع حروفه وسوره,Compilation and arrangement of the Qur'an
+600,item,335,ما رفع من القرآن بعد نزوله ولم يثبت في المصحف,Lifted after revelation and not in the codex
+601,item,335,القرآن كلام الله وأن كلامه ليس مخلوق,The Qur'an is God's speech and uncreated
+602,chapter,337,الفصل الثاني: تفسير القرآن,Chapter 2: Qur'anic exegesis
+603,item,337,سورة الفاتحة,Surah al-Fatihah
+604,item,337,سورة البقرة,Surah al-Baqarah
+605,item,342,سورة آل عمران,Surah Al Imran
+606,item,344,سورة النساء,Surah al-Nisa
+607,item,347,سورة المائدة,Surah al-Ma'idah
+608,item,350,سورة الأعراف,Surah al-A'raf
+609,item,351,سورة الأنفال,Surah al-Anfal
+610,item,352,سورة التوبة,Surah al-Tawbah
+611,item,355,سورة هود,Surah Hud
+612,item,355,سورة يوسف,Surah Yusuf
+613,item,356,سورة الرعد,Surah al-Ra'd
+614,item,356,سورة الإسراء,Surah al-Isra
+615,item,357,سورة مريم,Surah Maryam
+616,item,357,سورة طه,Surah Ta Ha
+617,item,357,سورة النور,Surah al-Nur
+618,item,359,سورة القصص,Surah al-Qasas
+619,item,360,سورة الروم,Surah al-Rum
+620,item,361,سورة الأحزاب,Surah al-Ahzab
+621,item,361,سورة الصافات,Surah al-Saffat
+622,item,362,سورة الزمر,Surah al-Zumar
+623,item,362,سورة الشورى,Surah al-Shura
+624,item,363,سورة الأحقاف,Surah al-Ahqaf
+625,item,364,سورة الحجرات,Surah al-Hujurat
+626,item,365,سورة ق,Surah Qaf
+627,item,365,سورة النجم,Surah al-Najm
+628,item,366,سورة المجادلة,Surah al-Mujadilah
+629,item,366,سورة الحشر,Surah al-Hashr
+630,item,368,سورة الممتحنة,Surah al-Mumtahanah
+631,item,368,سورة المنافقون,Surah al-Munafiqun
+632,item,369,سورة الطلاق,Surah al-Talaq
+633,item,369,سورة التحريم,Surah al-Tahrim
+634,item,370,سورة عبس,Surah Abasa
+635,item,370,سورة التكوير,Surah al-Takwir
+636,item,371,سورة الانشقاق,Surah al-Inshiqaq
+637,item,371,سورة القدر,Surah al-Qadr
+638,item,372,سورة التكاثر,Surah al-Takathur
+639,item,373,سورة النصر,Surah al-Nasr
+640,part,,الباب السابع عشر: آثاره في الزهد والرقائق,Part 17: His reports on asceticism and heart-softening
+641,item,377,عفافه عن المال وخشونة عيشه,His abstention from wealth and rough living
+642,item,381,مناصحته للرعية وتأديبهم في أمر دينهم ودنياهم,His counsel and discipline of the flock
+643,item,387,خشيته وشفقته على الرعية,His fear of God and compassion for the flock
+644,item,391,طعام عمر,Umar's food
+645,item,393,لباس عمر,Umar's clothing
+646,item,393,مركب عمر,Umar's mount
+647,item,394,زهد عمر عام الرمادة,Umar's austerity in the Year of Ashes
+648,part,,الباب الثامن عشر: آثاره في آخر حياته واستشهاده,Part 18: His reports on his last days and martyrdom
+649,item,399,طلب عمر الموت خوف العجز عن الرعية,Umar sought death fearing inability to tend the flock
+650,item,400,إرهاصات بموت عمر,Omens of Umar's death
+651,item,401,توقع الفتنة بعد عمر,Expectation of trial after Umar
+652,item,402,طلبه للشهادة وحبه لها,His seeking and love of martyrdom
+653,item,402,دعوات عمر,Umar's supplications
+654,item,403,فراسة عمر (لم أشك أنه أراد قتلي),Umar's insight (I did not doubt he meant to kill me)
+655,item,403,الرؤيا التي رآها عمر في منامه,Umar's dream
+656,item,403,اغتيال شهيد المحراب عمر,Assassination of the martyr of the mihrab
+657,item,408,إظهار الذل لله تعالى عند موته,Showing humility to God at his death
+658,item,409,نهيه عن النوح والندب عليه,His ban on wailing for him
+659,item,409,وصيته لحفصة,His bequest to Hafsah
+660,item,410,وصيته لعبد الله بن عمر,His bequest to Abdullah ibn Umar
+661,item,410,وصاياه لاستخلافه وغيرها,His instructions for succession and others
+662,item,414,اكتشاف خيوط المؤامرة,Uncovering the strands of the plot
+663,item,414,غسله وكفنه والصلاة عليه,His washing shrouding and funeral prayer
+664,item,415,عظم موت عمر وثناء الصحابة عليه,Gravity of Umar's death; Companions' praise
+665,chapter,420,الخاتمة,Conclusion
+666,chapter,421,المصادر والمراجع,Sources and references
+667,chapter,427,فهرس الموضوعات,Index of contents

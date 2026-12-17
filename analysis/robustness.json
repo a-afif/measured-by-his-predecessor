@@ -1,0 +1,175 @@
+{
+ "share_Uthman": 0.2753,
+ "confronting, all": {
+  "Umar": 23,
+  "Uthman": 2,
+  "expected_Uthman": 6.9,
+  "p_one_sided": 0.017
+ },
+ "confronting, two or more works": {
+  "Umar": 15,
+  "Uthman": 2,
+  "expected_Uthman": 4.7,
+  "p_one_sided": 0.114
+ },
+ "confronting, without legal-only": {
+  "Umar": 19,
+  "Uthman": 2,
+  "expected_Uthman": 5.8,
+  "p_one_sided": 0.045
+ },
+ "confronting, without legal-only and Ibn A'tham-only": {
+  "Umar": 18,
+  "Uthman": 2,
+  "expected_Uthman": 5.5,
+  "p_one_sided": 0.057
+ },
+ "confronting, without any occasion told by Ibn A'tham": {
+  "Umar": 19,
+  "Uthman": 0,
+  "expected_Uthman": 5.2,
+  "p_one_sided": 0.002
+ },
+ "confronting_by_period": {
+  "Umar U1": 4,
+  "Umar U2": 6,
+  "Umar not placed": 13,
+  "Uthman T1": 1,
+  "Uthman T2": 1
+ },
+ "act_complaint": {
+  "Umar": 23,
+  "Uthman": 12,
+  "expected_Uthman": 9.6,
+  "p_fewer": 0.86,
+  "p_more": 0.236
+ },
+ "act_envoy": {
+  "Umar": 5,
+  "Uthman": 2,
+  "expected_Uthman": 1.9,
+  "p_fewer": 0.702,
+  "p_more": 0.616
+ },
+ "act_summons": {
+  "Umar": 14,
+  "Uthman": 2,
+  "expected_Uthman": 4.4,
+  "p_fewer": 0.141,
+  "p_more": 0.959
+ },
+ "act_removed": {
+  "Umar": 22,
+  "Uthman": 13,
+  "expected_Uthman": 9.6,
+  "p_fewer": 0.925,
+  "p_more": 0.14
+ },
+ "act_penalty": {
+  "Umar": 6,
+  "Uthman": 1,
+  "expected_Uthman": 1.9,
+  "p_fewer": 0.384,
+  "p_more": 0.895
+ },
+ "late_period_without_35": {
+  "handling of a critic": {
+   "T1": [
+    6,
+    75
+   ],
+   "T2": [
+    87,
+    278
+   ],
+   "T2_without_35": [
+    30,
+    95
+   ]
+  },
+  "public address": {
+   "T1": [
+    11,
+    75
+   ],
+   "T2": [
+    76,
+    278
+   ],
+   "T2_without_35": [
+    15,
+    95
+   ]
+  },
+  "appointment": {
+   "T1": [
+    22,
+    75
+   ],
+   "T2": [
+    29,
+    278
+   ],
+   "T2_without_35": [
+    13,
+    95
+   ]
+  },
+  "consultation": {
+   "T1": [
+    8,
+    75
+   ],
+   "T2": [
+    32,
+    278
+   ],
+   "T2_without_35": [
+    11,
+    95
+   ]
+  },
+  "letter of instruction": {
+   "T1": [
+    26,
+    75
+   ],
+   "T2": [
+    57,
+    278
+   ],
+   "T2_without_35": [
+    37,
+    95
+   ]
+  },
+  "fiscal or legal ruling": {
+   "T1": [
+    6,
+    75
+   ],
+   "T2": [
+    2,
+    278
+   ],
+   "T2_without_35": [
+    1,
+    95
+   ]
+  },
+  "centre": {
+   "T1": [
+    21,
+    75
+   ],
+   "T2": [
+    161,
+    278
+   ],
+   "T2_without_35": [
+    24,
+    95
+   ]
+  }
+ }
+}

@@ -1,0 +1,60 @@
+﻿case,group,id,caliph,official,class,answer,response,side,report_unit,story_unit,official_unit,rows_shown,rows_left_out,note,place_in_sheet_1,place_in_sheet_2
+V01,D,DUW5,Umar,Abu Ubaydah ibn al-Jarrah and the army of Syria,doubtful,1,rebukes,firmer,R06013,R06013,Abu Ubaydah ibn al-Jarrah,R06013,,,1,4
+V02,S,OU059,Umar,Amr ibn al-As,case,1,penalises or exiles,firmer,R01986,R01986,Amr ibn al-As,R01986 R01985,,,2,23
+V03,D,DUW2,Umar,Amr ibn al-As,doubtful,1,explains or persuades,gentler,R06078,R06078,Amr ibn al-As,R06078,,,3,27
+V04,S,OU188,Umar,Yazid ibn Abi Sufyan,case,1,rebukes,firmer,R01983,R01983,Yazid ibn Abi Sufyan,R01983,,borderline between answers,4,47
+V05,S,OU011,Umar,Khalid ibn al-Walid,case,2,removes from office,firmer,R00744,R00744,Khalid ibn al-Walid,R00744 R00745 R00101 R06008,,,5,19
+V06,S,OU038,Umar,a judge of Syria,case,1,removes from office,firmer,R08114,R08114,a judge of Syria (OU038),R08114 R08480,,,6,48
+V07,S,OU228,Umar,al-Walid over the Taghlib,case,2,removes from office,firmer,R00708,R00708,al-Walid ibn Uqbah,R00708,,,7,32
+V08,S,OU039,Umar,the commander sent towards the Jabal,case,2,removes from office,firmer,R01958,R01958,the commander sent towards the Jabal (OU039),R01958,,,8,2
+V09,D,DUW10,Umar,Utbah ibn Farqad,doubtful,2,explains or persuades,gentler,R07760,R07760,Utbah ibn Farqad,R07760,,,9,38
+V10,S,OU138,Umar,the author of the verses,case,2,removes from office,firmer,R09066,R09066,the author of the verses (OU138),R09066,,,10,17
+V11,F,NU4,Umar,Amr ibn al-As,case,1,rebukes,firmer,R05819,R05819,Amr ibn al-As,R05819,,,11,18
+V12,F,NU1,Umar,Mu'adh ibn Jabal,case,1,rebukes,firmer,R06638,R06638,Mu'adh ibn Jabal,R06638,,,12,36
+V13,S,OU161,Umar,Abu Bakrah and other officials,"case, teller named",3,penalises or exiles,firmer,R09065,R09065,Abu Bakrah,R09065,,,13,16
+V14,F,BW3,Uthman,Abd al-Rahman ibn Rabi'ah,borderline,4,explains or persuades,gentler,R01332,R01332,Abd al-Rahman ibn Rabi'ah,R01332,,,14,26
+V15,S,OT337,Uthman,Sa'd ibn Abi Waqqas,case,2,removes from office,firmer,R01190,R01190,Sa'd ibn Abi Waqqas,R01190 R01189 R01248,,,15,42
+V16,D,DUW11,Umar,Utbah ibn Ghazwan,doubtful,4,removes from office,firmer,R05350,R05350,Utbah ibn Ghazwan,R05350,,,16,46
+V17,S,OU247,Umar,Sharhabil ibn al-Simt,case,2,rebukes,firmer,R01964,R01964,Sharhabil ibn al-Simt,R01964 R07259,,,17,52
+V18,S,OU114,Umar,Utbah ibn Abi Sufyan,case,1,penalises or exiles,firmer,R01121,R01121,Utbah ibn Abi Sufyan,R01121,,,18,34
+V19,S,OU185,Umar,Yazid ibn Abi Sufyan,case,1,rebukes,firmer,R01984,R01984,Yazid ibn Abi Sufyan,R01984,,,19,30
+V20,S,OU219,Umar,al-Ala ibn al-Hadrami,case,2,removes from office,firmer,R00787,R00787,al-Ala ibn al-Hadrami,R00787 R00784,,,20,15
+V21,D,DUW6,Umar,Abd Allah ibn Mas'ud,doubtful,1,explains or persuades,gentler,R02345,R02345,Abd Allah ibn Mas'ud,R02345,,,21,31
+V22,F,TU2,Umar,Jarir ibn Abd Allah,"case, teller named",3,explains or persuades,gentler,R00196,R00196,Jarir ibn Abd Allah,R00196,,,22,11
+V23,F,BU1,Umar,the leader of a foot expedition under Abu Musa,borderline,2,removes from office,firmer,R01957,R01958,the commander sent towards the Jabal (OU039),R01957,,,23,39
+V24,S,OU120,Umar,Utbah ibn Ghazwan,"case, teller named",3,rebukes,firmer,R09022,R09022,Utbah ibn Ghazwan,R09022 R00468 R06027,,,24,3
+V25,S,OU151,Umar,Khalid ibn al-Walid,case,2,removes from office,firmer,R00739,R00739,Khalid ibn al-Walid,R00739 R08887,,,25,20
+V26,S,OU287,Umar,the messenger of Sariyah ibn Zunaym,case,1,rebukes,firmer,R01004,CASKET,the messenger of Sariyah ibn Zunaym,R01004,,,26,57
+V27,S,OU239,Umar,Abu Musa al-Ash'ari,case,1,penalises or exiles,firmer,R03783,R03783,Abu Musa al-Ash'ari,R03783 R04374,,,27,24
+V28,F,TU1,Umar,Sa'd ibn Abi Waqqas,"case, teller named",3,lets pass or pardons,gentler,R01966,R01966,Sa'd ibn Abi Waqqas,R01966,,,28,54
+V29,S,OU285,Umar,the messenger of Salamah ibn Qays,case,1,penalises or exiles,firmer,R01021,CASKET,the messenger of Salamah ibn Qays,R01021 R01022,,,29,13
+V30,S,OU249,Umar,Sa'id ibn Amir ibn Hudhaym,case,1,penalises or exiles,firmer,R06684,R06684,Sa'id ibn Amir ibn Hudhaym,R06684 R06425,,,30,37
+V31,F,TU3,Umar,Sa'd ibn Abi Waqqas,"case, teller named",3,rebukes,firmer,R00387,R00387,Sa'd ibn Abi Waqqas,R00387,,,31,44
+V32,D,DUW4,Umar,Abu Ubaydah ibn al-Jarrah,doubtful,1,declines,neither,R09560,R09560,Abu Ubaydah ibn al-Jarrah,R09560,,,32,41
+V33,S,OU137,Umar,Utbah ibn Farqad,case,1,rebukes,firmer,R09012,R09012,Utbah ibn Farqad,R09012 R09009 R08233 R03589,,,33,21
+V34,D,DUW8,Umar,Amr ibn al-As,doubtful,2,declines,neither,R05719,R05719,Amr ibn al-As,R05719,,,34,45
+V35,F,BT1,Uthman,Abd Allah ibn Amir,borderline,4,rebukes,firmer,R05143,R05143,Abd Allah ibn Amir,R05143,,,35,58
+V36,S,OU029,Umar,a judge (Abu Maryam al-Hanafi),case,2,removes from office,firmer,R07967,R07967,Abu Maryam al-Hanafi,R07967 R08499 R08536 R08542 R08545,,,36,50
+V37,F,TT1,Uthman,Humran ibn Aban,"case, teller named",3,penalises or exiles,firmer,R02401,R02401,Humran ibn Aban,R02401,,,37,28
+V38,D,DUW1,Umar,"those addressed after the stabbing, as a group",doubtful,1,rebukes,firmer,R02078,R02078,those addressed after the stabbing (DUW1),R02078 R04535,,,38,5
+V39,D,DUW7,Umar,Urwah ibn Zayd al-Khayl,doubtful,1,lets pass or pardons,gentler,R09002,R09002,Urwah ibn Zayd al-Khayl,R09002,,,39,6
+V40,S,OU170,Umar,Sa'd ibn Abi Waqqas,case,2,rebukes,firmer,R00679,R00679,Sa'd ibn Abi Waqqas,R00679 R09164,,,40,49
+V41,D,DUW9,Umar,Mujashi' ibn Mas'ud,doubtful,2,declines,neither,R01965,R01965,Mujashi' ibn Mas'ud,R01965,,,41,55
+V42,S,OU096,Umar,Abu Hurayrah,case,1,removes from office,firmer,R03798,R03798,Abu Hurayrah,R03798 R08820 R08821 R03800 R03801 R06878 R06879 R08822 R08823 R05063 R05065 R05066 R05776 R06563,,,42,40
+V43,S,OU058,Umar,Yazid ibn Abi Sufyan,case,1,penalises or exiles,firmer,R01986,R01986,Yazid ibn Abi Sufyan,R01986 R01985,,,43,29
+V44,S,OU262,Umar,Qudamah ibn Maz'un,"case, teller named",3,rebukes,firmer,R02008,R02008,Qudamah ibn Maz'un,R02008,,,44,9
+V45,S,OU054,Umar,Khalid ibn al-Walid,case,2,rebukes,firmer,R06380,R06380,Khalid ibn al-Walid,R06380,,,45,43
+V46,F,NUW1,Umar,Hurqus ibn Zuhayr,case,2,rebukes,firmer,R00778,R00778,Hurqus ibn Zuhayr,R00778,,,46,1
+V47,F,BW1,Uthman,Abd Allah ibn Amir,borderline,2,rebukes,firmer,R05144,R05144,Abd Allah ibn Amir,R05144,,,47,25
+V48,S,OU242,Umar,Abu Musa al-Ash'ari,case,1,penalises or exiles,firmer,R01986,R01986,Abu Musa al-Ash'ari,R01986,,,48,12
+V49,F,NU2,Umar,Uthman ibn Abi al-As,case,1,rebukes,firmer,R09088,R09088,Uthman ibn Abi al-As,R09088 R09087,,,49,8
+V50,F,BU2,Umar,the scribe of Abu Musa,borderline,1,removes from office,firmer,R03590,R03590,the scribe of Abu Musa,R03592 R09028 R03590,,,50,53
+V51,S,OU233,Umar,Utbah ibn Farqad,case,1,removes from office,firmer,R06701,R06701,Utbah ibn Farqad,R06701,,,51,22
+V52,D,DUW3,Umar,Utbah ibn Ghazwan,doubtful,1,declines,neither,R00457,R00457,Utbah ibn Ghazwan,R00457,,,52,35
+V53,S,OT213,Uthman,al-Harith ibn al-Hakam over the market,"case, teller named",3,lets pass or pardons,gentler,R03239,R03239,al-Harith ibn al-Hakam,R03239,,,53,59
+V54,F,NT1,Uthman,Mu'awiyah ibn Abi Sufyan,case,1,rebukes,firmer,R06165,R06165,Mu'awiyah ibn Abi Sufyan,R06165 R06166 R01471,,,54,51
+V55,F,BU3,Umar,Mu'adh ibn Jabal,borderline,1,lets pass or pardons,gentler,R03802,R03802,Mu'adh ibn Jabal,R03802,,,55,14
+V56,S,OT230,Uthman,Marwan ibn al-Hakam,case,1,rebukes,firmer,R05124,R05124,Marwan ibn al-Hakam,R05124,,,56,33
+V57,F,NU3,Umar,Amr ibn al-As,case,1,rebukes,firmer,R05840,R05840,Amr ibn al-As,R05840 R05831,,,57,7
+V58,S,OU119,Umar,Amr ibn al-As,case,1,penalises or exiles,firmer,R03803,R03803,Amr ibn al-As,R03803 R03804 R08922 R05771 R05772,,borderline between answers,58,56
+V59,F,BW2,Uthman,Abd Allah ibn Sa'd ibn Abi Sarh,borderline,1,rebukes,firmer,R03251,R03251,Abd Allah ibn Sa'd ibn Abi Sarh,R03251,,,59,10

@@ -1,0 +1,256 @@
+{
+ "caliph": "umar",
+ "reading": "read1",
+ "groups": [
+  {
+   "person": "Abd Allah ibn Umar",
+   "group": [
+    "OU128",
+    "OU244"
+   ],
+   "why": "Ibn Umar urges the dying, stabbed Umar to name a successor."
+  },
+  {
+   "person": "a bedouin of Banu Tha'laba / men of Banu Thalaba",
+   "group": [
+    "OU105",
+    "OU173"
+   ],
+   "why": "Objection to Umar closing their tribal land as protected pasture."
+  },
+  {
+   "person": "Abu Maryam al-Hanafi, judge",
+   "group": [
+    "OU029",
+    "OU211"
+   ],
+   "why": "Judge paid disputed dinar from his own money; Umar removed him."
+  },
+  {
+   "person": "Khalid ibn al-Walid",
+   "group": [
+    "OU012",
+    "OU013"
+   ],
+   "why": "Umar values Khalid's goods and takes part into the treasury."
+  },
+  {
+   "person": "Ammar ibn Yasir, governor of Kufa",
+   "group": [
+    "OU005",
+    "OU159"
+   ],
+   "why": "Kufans with Jarir say governor unskilled in governing; Umar removes him."
+  },
+  {
+   "person": "Amr ibn al-As",
+   "group": [
+    "OU010",
+    "OU023"
+   ],
+   "why": "Amr objects to retaliation against governors; Umar cites the Prophet."
+  },
+  {
+   "person": "Iyad ibn Ghanm",
+   "group": [
+    "OU099",
+    "OU168"
+   ],
+   "why": "Fine living and doorkeepers; Umar sets him herding sheep, then restores him."
+  },
+  {
+   "person": "Ziyad ibn Hudayr, tithe collector",
+   "group": [
+    "OU071",
+    "OU245"
+   ],
+   "why": "Christian shaykh complains of tithe taken twice a year; Umar forbids it."
+  },
+  {
+   "person": "Said ibn Amir ibn Hudaym, governor of Homs",
+   "group": [
+    "OU140",
+    "OU141"
+   ],
+   "why": "Homs people complain of their governor, including his fits; Umar finds him excused."
+  },
+  {
+   "person": "Imran ibn Suwada",
+   "group": [
+    "OU146",
+    "OU147"
+   ],
+   "why": "One counsel listing what people hold against Umar, with his answers."
+  },
+  {
+   "person": "Utba ibn Ghazwan",
+   "group": [
+    "OU217",
+    "OU224"
+   ],
+   "why": "Utba asks leave to come for pilgrimage; Umar grants it."
+  },
+  {
+   "person": "Uthman ibn Affan (with Banu Umayya)",
+   "group": [
+    "OU062",
+    "OU179"
+   ],
+   "why": "Request that the banished al-Hakam be brought back; Umar refuses."
+  },
+  {
+   "person": "those who wished to divide the conquered land",
+   "group": [
+    "OU060",
+    "OU289"
+   ],
+   "why": "In the consultation they urge dividing the land; Umar keeps it for later Muslims."
+  },
+  {
+   "person": "those urging Abdullah ibn Umar as successor",
+   "group": [
+    "OU251",
+    "OU252"
+   ],
+   "why": "Abdullah proposed as successor; Umar: he could not divorce his wife rightly."
+  }
+ ],
+ "maybe": [
+  {
+   "maybe": [
+    "OU128",
+    "OU236"
+   ],
+   "why": "Same urging by Ibn Umar, but different answer; may be another occasion."
+  },
+  {
+   "maybe": [
+    "OU081",
+    "OU131",
+    "OU253"
+   ],
+   "why": "People urge wounded Umar to name successor; answers differ, maybe separate occasions."
+  },
+  {
+   "maybe": [
+    "OU235",
+    "OU252"
+   ],
+   "why": "Council men asking for Abdullah; unclear whether same speakers and occasion."
+  },
+  {
+   "maybe": [
+    "OU028",
+    "OU212"
+   ],
+   "why": "Same advice on Taghlib, but Ubada ibn al-Nu'man vs al-Nu'man/Zur'a uncertain."
+  },
+  {
+   "maybe": [
+    "OU212",
+    "OU213"
+   ],
+   "why": "Taghlib spokesman's advice and delegation's refusal; persons and stage unclear."
+  },
+  {
+   "maybe": [
+    "OU180",
+    "OU161"
+   ],
+   "why": "Abu Bakra's wealth shared; one names a group, details differ."
+  },
+  {
+   "maybe": [
+    "OU220",
+    "OU232"
+   ],
+   "why": "Abu Bakra's repeated charge; OU232 names Shibl, a different person."
+  },
+  {
+   "maybe": [
+    "OU095",
+    "OU262"
+   ],
+   "why": "Qudama's admission may be part of wine case or his own exchange."
+  },
+  {
+   "maybe": [
+    "OU121",
+    "OU217",
+    "OU224"
+   ],
+   "why": "OU121 mainly his request to be excused, an exchange of its own."
+  },
+  {
+   "maybe": [
+    "OU012",
+    "OU013",
+    "OU011"
+   ],
+   "why": "Khalid's questioning in Syria may be an earlier separate stage or matter."
+  },
+  {
+   "maybe": [
+    "OU089",
+    "OU090"
+   ],
+   "why": "Leave asked for Egypt versus going without leave; different matters possibly."
+  },
+  {
+   "maybe": [
+    "OU021",
+    "OU284"
+   ],
+   "why": "Muawiya's coast letter may be another request than sea raiding."
+  },
+  {
+   "maybe": [
+    "OU034",
+    "OU275"
+   ],
+   "why": "Same whip story; unsure narrator's grandfather is Malik al-Dar."
+  },
+  {
+   "maybe": [
+    "OU027",
+    "OU241"
+   ],
+   "why": "Same jizya-refuge story; Najran man versus non-Arab, identity unsure."
+  },
+  {
+   "maybe": [
+    "OU074",
+    "OU238"
+   ],
+   "why": "Objection on Lakhm and Judham shares; unnamed man may be Abu Hudayr."
+  },
+  {
+   "maybe": [
+    "OU255",
+    "OU112"
+   ],
+   "why": "Similar camel request with verses; different descriptions of the man."
+  },
+  {
+   "maybe": [
+    "OU040",
+    "OU181"
+   ],
+   "why": "Quraysh held back; complaint versus leave request, maybe separate proceedings."
+  },
+  {
+   "maybe": [
+    "OU156",
+    "OU157"
+   ],
+   "why": "OU157 is Hutay'a's plea for pardon, an exchange of its own."
+  },
+  {
+   "maybe": [
+    "OU082",
+    "OU154"
+   ],
+   "why": "Prophet's wives' stipends; different persons named, matter may differ."
+  }
+ ]
+}
