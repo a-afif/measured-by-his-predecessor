@@ -8,7 +8,8 @@ This repository holds the data, the method documents and the code behind the art
 The article compares how the early Arabic tradition tells the leading of two Rightly Guided Caliphs, Umar ibn
 al-Khattab and Uthman ibn Affan, may God be pleased with them. It keeps what the tradition tells apart from what is
 established by reports graded sound. This repository is for a reader who wants to check a number, read the passage
-behind a claim, or use the data for other work.
+behind a claim, or use the data for other work. Its release v1.0.0, the version that matches the article, is
+archived at Zenodo: https://doi.org/10.5281/zenodo.25331239.
 
 ## What is here
 
@@ -129,7 +130,9 @@ corpus, which is under that licence. Material of others stays under its own term
 
 ## How to cite
 
-Cite the article, and this repository as `CITATION.cff` sets out.
+Cite the article, and this data set as `CITATION.cff` sets out. The data set is archived at Zenodo:
+https://doi.org/10.5281/zenodo.25331238 for all versions; the version that matches the article is v1.0.0,
+https://doi.org/10.5281/zenodo.25331239.
 
 ## Questions and corrections
 

@@ -5,6 +5,14 @@ type: dataset
 version: "1.0.0"
 date-released: "2026-12-17"
 repository-code: "https://github.com/a-afif/measured-by-his-predecessor"
+doi: "10.5281/zenodo.25331238"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25331238"
+    description: "All versions of the data set, archived at Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25331239"
+    description: "Version 1.0.0, the version that matches the article"
 authors:
   - family-names: Afif
     given-names: Abdulrahman Mohsen
